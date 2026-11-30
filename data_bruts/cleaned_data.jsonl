@@ -4519,3 +4519,787 @@
 {"content": "Je débute en PHP, qu'est-ce que Composer ?"}
 {"content": "Polymorphisme : Le polymorphisme permet d'utiliser des objets différents via une interface ou un comportement commun."}
 {"content": "Donne-moi un exemple simple en Python : Comment gérer une exception en Python ?"}
+{"content": "Apprends-moi les bases de Python."}
+{"content": "Python est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple Python — Afficher du texte:\nprint('Bonjour le monde !')"}
+{"content": "En Python, afficher du texte : La fonction print affiche du texte dans la sortie."}
+{"content": "Que fait cet exemple Python ?\nprint('Bonjour le monde !')\nLa fonction print affiche du texte dans la sortie."}
+{"content": "Exemple Python — Créer une variable:\nnom = 'Alice'\nage = 25"}
+{"content": "En Python, créer une variable : Les variables nom et age stockent respectivement du texte et un entier."}
+{"content": "Que fait cet exemple Python ?\nnom = 'Alice'\nage = 25\nLes variables nom et age stockent respectivement du texte et un entier."}
+{"content": "Exemple Python — Créer une fonction:\ndef addition(a, b):\n    return a + b\n\nprint(addition(2, 3))"}
+{"content": "En Python, créer une fonction : def définit une fonction. return renvoie le résultat."}
+{"content": "Que fait cet exemple Python ?\ndef addition(a, b):\n    return a + b\n\nprint(addition(2, 3))\ndef définit une fonction. return renvoie le résultat."}
+{"content": "Exemple Python — Condition:\nage = 18\nif age >= 18:\n    print('Majeur')\nelse:\n    print('Mineur')"}
+{"content": "En Python, condition : if vérifie une condition et else définit le cas alternatif."}
+{"content": "Que fait cet exemple Python ?\nage = 18\nif age >= 18:\n    print('Majeur')\nelse:\n    print('Mineur')\nif vérifie une condition et else définit le cas alternatif."}
+{"content": "Exemple Python — Boucle for:\nfor i in range(5):\n    print(i)"}
+{"content": "En Python, boucle for : range(5) produit les valeurs 0 à 4."}
+{"content": "Que fait cet exemple Python ?\nfor i in range(5):\n    print(i)\nrange(5) produit les valeurs 0 à 4."}
+{"content": "Exemple Python — Boucle while:\ncompteur = 0\nwhile compteur < 3:\n    print(compteur)\n    compteur += 1"}
+{"content": "En Python, boucle while : La boucle continue tant que compteur est inférieur à 3."}
+{"content": "Que fait cet exemple Python ?\ncompteur = 0\nwhile compteur < 3:\n    print(compteur)\n    compteur += 1\nLa boucle continue tant que compteur est inférieur à 3."}
+{"content": "Exemple Python — Liste:\nfruits = ['pomme', 'poire', 'kiwi']\nprint(fruits[0])"}
+{"content": "En Python, liste : Une liste est indexée à partir de zéro."}
+{"content": "Que fait cet exemple Python ?\nfruits = ['pomme', 'poire', 'kiwi']\nprint(fruits[0])\nUne liste est indexée à partir de zéro."}
+{"content": "Exemple Python — Dictionnaire:\npersonne = {'nom': 'Alice', 'age': 25}\nprint(personne['nom'])"}
+{"content": "En Python, dictionnaire : Un dictionnaire associe des clés à des valeurs."}
+{"content": "Que fait cet exemple Python ?\npersonne = {'nom': 'Alice', 'age': 25}\nprint(personne['nom'])\nUn dictionnaire associe des clés à des valeurs."}
+{"content": "Exemple Python — Gestion d'erreur:\ntry:\n    nombre = int('42')\nexcept ValueError:\n    print('Conversion impossible')"}
+{"content": "En Python, gestion d'erreur : try/except permet de traiter une exception."}
+{"content": "Que fait cet exemple Python ?\ntry:\n    nombre = int('42')\nexcept ValueError:\n    print('Conversion impossible')\ntry/except permet de traiter une exception."}
+{"content": "Exemple Python — Classe:\nclass Animal:\n    def __init__(self, nom):\n        self.nom = nom\n\n    def parler(self):\n        return '...'\n\nchat = Animal('Mimi')"}
+{"content": "En Python, classe : Une classe définit un type d'objet et __init__ initialise une instance."}
+{"content": "Que fait cet exemple Python ?\nclass Animal:\n    def __init__(self, nom):\n        self.nom = nom\n\n    def parler(self):\n        return '...'\n\nchat = Animal('Mimi')\nUne classe définit un type d'objet et __init__ initialise une instance."}
+{"content": "Exemple Python — Compréhension de liste:\ncarres = [x * x for x in range(5)]"}
+{"content": "En Python, compréhension de liste : Une compréhension de liste construit une liste à partir d'une expression et d'un parcours."}
+{"content": "Que fait cet exemple Python ?\ncarres = [x * x for x in range(5)]\nUne compréhension de liste construit une liste à partir d'une expression et d'un parcours."}
+{"content": "Exemple Python — Lire un fichier:\nwith open('notes.txt', 'r', encoding='utf-8') as fichier:\n    contenu = fichier.read()"}
+{"content": "En Python, lire un fichier : with ferme automatiquement le fichier quand le bloc se termine."}
+{"content": "Que fait cet exemple Python ?\nwith open('notes.txt', 'r', encoding='utf-8') as fichier:\n    contenu = fichier.read()\nwith ferme automatiquement le fichier quand le bloc se termine."}
+{"content": "Exemple Python — Module:\nimport math\nprint(math.sqrt(16))"}
+{"content": "En Python, module : import permet d'utiliser les fonctionnalités d'un module."}
+{"content": "Que fait cet exemple Python ?\nimport math\nprint(math.sqrt(16))\nimport permet d'utiliser les fonctionnalités d'un module."}
+{"content": "Exemple Python — Fonction avec valeur par défaut:\ndef saluer(nom='ami'):\n    return f'Bonjour {nom}'"}
+{"content": "En Python, fonction avec valeur par défaut : Un paramètre peut avoir une valeur par défaut."}
+{"content": "Que fait cet exemple Python ?\ndef saluer(nom='ami'):\n    return f'Bonjour {nom}'\nUn paramètre peut avoir une valeur par défaut."}
+{"content": "Exemple Python — Ensemble:\nnombres = {1, 2, 3}\nnombres.add(4)"}
+{"content": "En Python, ensemble : set stocke des éléments uniques."}
+{"content": "Que fait cet exemple Python ?\nnombres = {1, 2, 3}\nnombres.add(4)\nset stocke des éléments uniques."}
+{"content": "Apprends-moi les bases de JavaScript."}
+{"content": "JavaScript est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple JavaScript — Afficher du texte:\nconsole.log('Bonjour le monde !');"}
+{"content": "En JavaScript, afficher du texte : console.log affiche une valeur dans la console."}
+{"content": "Que fait cet exemple JavaScript ?\nconsole.log('Bonjour le monde !');\nconsole.log affiche une valeur dans la console."}
+{"content": "Exemple JavaScript — Variables:\nconst nom = 'Alice';\nlet age = 25;"}
+{"content": "En JavaScript, variables : const empêche la réassignation de la variable et let autorise la réassignation."}
+{"content": "Que fait cet exemple JavaScript ?\nconst nom = 'Alice';\nlet age = 25;\nconst empêche la réassignation de la variable et let autorise la réassignation."}
+{"content": "Exemple JavaScript — Fonction:\nfunction addition(a, b) {\n  return a + b;\n}\nconsole.log(addition(2, 3));"}
+{"content": "En JavaScript, fonction : function déclare une fonction."}
+{"content": "Que fait cet exemple JavaScript ?\nfunction addition(a, b) {\n  return a + b;\n}\nconsole.log(addition(2, 3));\nfunction déclare une fonction."}
+{"content": "Exemple JavaScript — Fonction fléchée:\nconst addition = (a, b) => a + b;"}
+{"content": "En JavaScript, fonction fléchée : Une fonction fléchée offre une syntaxe compacte."}
+{"content": "Que fait cet exemple JavaScript ?\nconst addition = (a, b) => a + b;\nUne fonction fléchée offre une syntaxe compacte."}
+{"content": "Exemple JavaScript — Condition:\nconst age = 18;\nif (age >= 18) {\n  console.log('Majeur');\n} else {\n  console.log('Mineur');\n}"}
+{"content": "En JavaScript, condition : if et else permettent de choisir un chemin d'exécution."}
+{"content": "Que fait cet exemple JavaScript ?\nconst age = 18;\nif (age >= 18) {\n  console.log('Majeur');\n} else {\n  console.log('Mineur');\n}\nif et else permettent de choisir un chemin d'exécution."}
+{"content": "Exemple JavaScript — Boucle:\nfor (let i = 0; i < 5; i++) {\n  console.log(i);\n}"}
+{"content": "En JavaScript, boucle : La boucle for répète le bloc en faisant évoluer i."}
+{"content": "Que fait cet exemple JavaScript ?\nfor (let i = 0; i < 5; i++) {\n  console.log(i);\n}\nLa boucle for répète le bloc en faisant évoluer i."}
+{"content": "Exemple JavaScript — Tableau:\nconst fruits = ['pomme', 'poire', 'kiwi'];\nconsole.log(fruits[0]);"}
+{"content": "En JavaScript, tableau : Les tableaux JavaScript sont indexés à partir de zéro."}
+{"content": "Que fait cet exemple JavaScript ?\nconst fruits = ['pomme', 'poire', 'kiwi'];\nconsole.log(fruits[0]);\nLes tableaux JavaScript sont indexés à partir de zéro."}
+{"content": "Exemple JavaScript — Objet:\nconst personne = { nom: 'Alice', age: 25 };\nconsole.log(personne.nom);"}
+{"content": "En JavaScript, objet : Un objet regroupe des propriétés."}
+{"content": "Que fait cet exemple JavaScript ?\nconst personne = { nom: 'Alice', age: 25 };\nconsole.log(personne.nom);\nUn objet regroupe des propriétés."}
+{"content": "Exemple JavaScript — Filtrer un tableau:\nconst nombres = [1, 2, 3, 4];\nconst pairs = nombres.filter(n => n % 2 === 0);"}
+{"content": "En JavaScript, filtrer un tableau : filter crée un nouveau tableau avec les éléments qui satisfont le test."}
+{"content": "Que fait cet exemple JavaScript ?\nconst nombres = [1, 2, 3, 4];\nconst pairs = nombres.filter(n => n % 2 === 0);\nfilter crée un nouveau tableau avec les éléments qui satisfont le test."}
+{"content": "Exemple JavaScript — Promesse:\nfetch('/api/donnees')\n  .then(reponse => reponse.json())\n  .then(donnees => console.log(donnees));"}
+{"content": "En JavaScript, promesse : then permet de chaîner les étapes d'une opération asynchrone."}
+{"content": "Que fait cet exemple JavaScript ?\nfetch('/api/donnees')\n  .then(reponse => reponse.json())\n  .then(donnees => console.log(donnees));\nthen permet de chaîner les étapes d'une opération asynchrone."}
+{"content": "Exemple JavaScript — Async await:\nasync function charger() {\n  const reponse = await fetch('/api/donnees');\n  const donnees = await reponse.json();\n  return donnees;\n}"}
+{"content": "En JavaScript, async await : await attend le résultat d'une promesse dans une fonction async."}
+{"content": "Que fait cet exemple JavaScript ?\nasync function charger() {\n  const reponse = await fetch('/api/donnees');\n  const donnees = await reponse.json();\n  return donnees;\n}\nawait attend le résultat d'une promesse dans une fonction async."}
+{"content": "Exemple JavaScript — Événement:\ndocument.querySelector('button').addEventListener('click', () => {\n  console.log('Bouton cliqué');\n});"}
+{"content": "En JavaScript, événement : addEventListener associe un gestionnaire à un événement."}
+{"content": "Que fait cet exemple JavaScript ?\ndocument.querySelector('button').addEventListener('click', () => {\n  console.log('Bouton cliqué');\n});\naddEventListener associe un gestionnaire à un événement."}
+{"content": "Exemple JavaScript — Classe:\nclass Animal {\n  constructor(nom) {\n    this.nom = nom;\n  }\n  parler() {\n    return '...';\n  }\n}"}
+{"content": "En JavaScript, classe : Une classe définit un constructeur et des méthodes."}
+{"content": "Que fait cet exemple JavaScript ?\nclass Animal {\n  constructor(nom) {\n    this.nom = nom;\n  }\n  parler() {\n    return '...';\n  }\n}\nUne classe définit un constructeur et des méthodes."}
+{"content": "Exemple JavaScript — JSON:\nconst texte = '{\"nom\":\"Alice\"}';\nconst objet = JSON.parse(texte);"}
+{"content": "En JavaScript, json : JSON.parse convertit une chaîne JSON en valeur JavaScript."}
+{"content": "Que fait cet exemple JavaScript ?\nconst texte = '{\"nom\":\"Alice\"}';\nconst objet = JSON.parse(texte);\nJSON.parse convertit une chaîne JSON en valeur JavaScript."}
+{"content": "Exemple JavaScript — Exception:\ntry {\n  const resultat = JSON.parse('{');\n} catch (erreur) {\n  console.error(erreur.message);\n}"}
+{"content": "En JavaScript, exception : try/catch permet de traiter les erreurs."}
+{"content": "Que fait cet exemple JavaScript ?\ntry {\n  const resultat = JSON.parse('{');\n} catch (erreur) {\n  console.error(erreur.message);\n}\ntry/catch permet de traiter les erreurs."}
+{"content": "Apprends-moi les bases de HTML."}
+{"content": "HTML est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple HTML — Document minimal:\n<!doctype html>\n<html lang=\"fr\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>Ma page</title>\n</head>\n<body>\n  <h1>Bonjour</h1>\n</body>\n</html>"}
+{"content": "En HTML, document minimal : Un document HTML possède une structure de base."}
+{"content": "Que fait cet exemple HTML ?\n<!doctype html>\n<html lang=\"fr\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>Ma page</title>\n</head>\n<body>\n  <h1>Bonjour</h1>\n</body>\n</html>\nUn document HTML possède une structure de base."}
+{"content": "Exemple HTML — Lien:\n<a href=\"https://example.com\">Visiter le site</a>"}
+{"content": "En HTML, lien : a crée un lien et href indique sa destination."}
+{"content": "Que fait cet exemple HTML ?\n<a href=\"https://example.com\">Visiter le site</a>\na crée un lien et href indique sa destination."}
+{"content": "Exemple HTML — Image:\n<img src=\"image.jpg\" alt=\"Description de l'image\">"}
+{"content": "En HTML, image : img affiche une image. alt fournit une alternative textuelle."}
+{"content": "Que fait cet exemple HTML ?\n<img src=\"image.jpg\" alt=\"Description de l'image\">\nimg affiche une image. alt fournit une alternative textuelle."}
+{"content": "Exemple HTML — Liste:\n<ul>\n  <li>Pomme</li>\n  <li>Poire</li>\n</ul>"}
+{"content": "En HTML, liste : ul crée une liste non ordonnée et li une entrée."}
+{"content": "Que fait cet exemple HTML ?\n<ul>\n  <li>Pomme</li>\n  <li>Poire</li>\n</ul>\nul crée une liste non ordonnée et li une entrée."}
+{"content": "Exemple HTML — Formulaire:\n<form>\n  <label for=\"email\">Courriel</label>\n  <input id=\"email\" type=\"email\">\n  <button type=\"submit\">Envoyer</button>\n</form>"}
+{"content": "En HTML, formulaire : Un formulaire regroupe des champs et des contrôles de saisie."}
+{"content": "Que fait cet exemple HTML ?\n<form>\n  <label for=\"email\">Courriel</label>\n  <input id=\"email\" type=\"email\">\n  <button type=\"submit\">Envoyer</button>\n</form>\nUn formulaire regroupe des champs et des contrôles de saisie."}
+{"content": "Exemple HTML — Table:\n<table>\n  <tr><th>Nom</th><th>Age</th></tr>\n  <tr><td>Alice</td><td>25</td></tr>\n</table>"}
+{"content": "En HTML, table : table, tr, th et td construisent une table."}
+{"content": "Que fait cet exemple HTML ?\n<table>\n  <tr><th>Nom</th><th>Age</th></tr>\n  <tr><td>Alice</td><td>25</td></tr>\n</table>\ntable, tr, th et td construisent une table."}
+{"content": "Exemple HTML — Section:\n<main>\n  <section>\n    <h2>Présentation</h2>\n    <p>Un paragraphe.</p>\n  </section>\n</main>"}
+{"content": "En HTML, section : Les balises sémantiques indiquent le rôle des parties de la page."}
+{"content": "Que fait cet exemple HTML ?\n<main>\n  <section>\n    <h2>Présentation</h2>\n    <p>Un paragraphe.</p>\n  </section>\n</main>\nLes balises sémantiques indiquent le rôle des parties de la page."}
+{"content": "Exemple HTML — Bouton:\n<button type=\"button\">Cliquer</button>"}
+{"content": "En HTML, bouton : button représente un bouton interactif."}
+{"content": "Que fait cet exemple HTML ?\n<button type=\"button\">Cliquer</button>\nbutton représente un bouton interactif."}
+{"content": "Exemple HTML — Attribut:\n<input type=\"text\" placeholder=\"Votre nom\" required>"}
+{"content": "En HTML, attribut : Les attributs configurent le comportement ou les informations d'un élément."}
+{"content": "Que fait cet exemple HTML ?\n<input type=\"text\" placeholder=\"Votre nom\" required>\nLes attributs configurent le comportement ou les informations d'un élément."}
+{"content": "Exemple HTML — Script:\n<script src=\"app.js\" defer></script>"}
+{"content": "En HTML, script : script charge du code JavaScript. defer retarde l'exécution jusqu'au traitement du document."}
+{"content": "Que fait cet exemple HTML ?\n<script src=\"app.js\" defer></script>\nscript charge du code JavaScript. defer retarde l'exécution jusqu'au traitement du document."}
+{"content": "Apprends-moi les bases de CSS."}
+{"content": "CSS est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple CSS — Sélecteur:\np {\n  color: blue;\n}"}
+{"content": "En CSS, sélecteur : Ce sélecteur applique une couleur aux paragraphes."}
+{"content": "Que fait cet exemple CSS ?\np {\n  color: blue;\n}\nCe sélecteur applique une couleur aux paragraphes."}
+{"content": "Exemple CSS — Classe:\n.carte {\n  padding: 16px;\n  border-radius: 8px;\n}"}
+{"content": "En CSS, classe : Un sélecteur de classe commence par un point."}
+{"content": "Que fait cet exemple CSS ?\n.carte {\n  padding: 16px;\n  border-radius: 8px;\n}\nUn sélecteur de classe commence par un point."}
+{"content": "Exemple CSS — ID:\n#titre {\n  font-size: 2rem;\n}"}
+{"content": "En CSS, id : Un sélecteur d'identifiant commence par #."}
+{"content": "Que fait cet exemple CSS ?\n#titre {\n  font-size: 2rem;\n}\nUn sélecteur d'identifiant commence par #."}
+{"content": "Exemple CSS — Flexbox:\n.conteneur {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}"}
+{"content": "En CSS, flexbox : Flexbox organise les éléments selon un axe."}
+{"content": "Que fait cet exemple CSS ?\n.conteneur {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}\nFlexbox organise les éléments selon un axe."}
+{"content": "Exemple CSS — Grid:\n.grille {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 12px;\n}"}
+{"content": "En CSS, grid : Grid organise les éléments en grille."}
+{"content": "Que fait cet exemple CSS ?\n.grille {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 12px;\n}\nGrid organise les éléments en grille."}
+{"content": "Exemple CSS — Media query:\n@media (max-width: 600px) {\n  .menu { display: none; }\n}"}
+{"content": "En CSS, media query : Une media query adapte les styles à certaines conditions."}
+{"content": "Que fait cet exemple CSS ?\n@media (max-width: 600px) {\n  .menu { display: none; }\n}\nUne media query adapte les styles à certaines conditions."}
+{"content": "Exemple CSS — Variables CSS:\n:root {\n  --accent: #3366ff;\n}\n.bouton {\n  background: var(--accent);\n}"}
+{"content": "En CSS, variables css : Les propriétés personnalisées CSS stockent des valeurs réutilisables."}
+{"content": "Que fait cet exemple CSS ?\n:root {\n  --accent: #3366ff;\n}\n.bouton {\n  background: var(--accent);\n}\nLes propriétés personnalisées CSS stockent des valeurs réutilisables."}
+{"content": "Exemple CSS — Hover:\na:hover {\n  text-decoration: underline;\n}"}
+{"content": "En CSS, hover : hover cible un élément lorsque le pointeur le survole."}
+{"content": "Que fait cet exemple CSS ?\na:hover {\n  text-decoration: underline;\n}\nhover cible un élément lorsque le pointeur le survole."}
+{"content": "Exemple CSS — Box model:\n.boite {\n  width: 200px;\n  padding: 10px;\n  border: 2px solid;\n  margin: 20px;\n}"}
+{"content": "En CSS, box model : Le modèle de boîte comprend contenu, padding, bordure et marge."}
+{"content": "Que fait cet exemple CSS ?\n.boite {\n  width: 200px;\n  padding: 10px;\n  border: 2px solid;\n  margin: 20px;\n}\nLe modèle de boîte comprend contenu, padding, bordure et marge."}
+{"content": "Exemple CSS — Animation:\n@keyframes apparition {\n  from { opacity: 0; }\n  to { opacity: 1; }\n}\n.element {\n  animation: apparition 1s;\n}"}
+{"content": "En CSS, animation : Les keyframes définissent les étapes d'une animation."}
+{"content": "Que fait cet exemple CSS ?\n@keyframes apparition {\n  from { opacity: 0; }\n  to { opacity: 1; }\n}\n.element {\n  animation: apparition 1s;\n}\nLes keyframes définissent les étapes d'une animation."}
+{"content": "Apprends-moi les bases de SQL."}
+{"content": "SQL est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple SQL — Sélection:\nSELECT nom, age FROM utilisateurs;"}
+{"content": "En SQL, sélection : SELECT récupère des colonnes depuis une table."}
+{"content": "Que fait cet exemple SQL ?\nSELECT nom, age FROM utilisateurs;\nSELECT récupère des colonnes depuis une table."}
+{"content": "Exemple SQL — Filtrage:\nSELECT * FROM utilisateurs WHERE age >= 18;"}
+{"content": "En SQL, filtrage : WHERE filtre les lignes selon une condition."}
+{"content": "Que fait cet exemple SQL ?\nSELECT * FROM utilisateurs WHERE age >= 18;\nWHERE filtre les lignes selon une condition."}
+{"content": "Exemple SQL — Tri:\nSELECT * FROM produits ORDER BY prix DESC;"}
+{"content": "En SQL, tri : ORDER BY trie les résultats."}
+{"content": "Que fait cet exemple SQL ?\nSELECT * FROM produits ORDER BY prix DESC;\nORDER BY trie les résultats."}
+{"content": "Exemple SQL — Insertion:\nINSERT INTO utilisateurs (nom, age) VALUES ('Alice', 25);"}
+{"content": "En SQL, insertion : INSERT INTO ajoute une ligne à une table."}
+{"content": "Que fait cet exemple SQL ?\nINSERT INTO utilisateurs (nom, age) VALUES ('Alice', 25);\nINSERT INTO ajoute une ligne à une table."}
+{"content": "Exemple SQL — Mise à jour:\nUPDATE utilisateurs SET age = 26 WHERE nom = 'Alice';"}
+{"content": "En SQL, mise à jour : UPDATE modifie les lignes ciblées. Une condition évite une modification globale accidentelle."}
+{"content": "Que fait cet exemple SQL ?\nUPDATE utilisateurs SET age = 26 WHERE nom = 'Alice';\nUPDATE modifie les lignes ciblées. Une condition évite une modification globale accidentelle."}
+{"content": "Exemple SQL — Suppression:\nDELETE FROM utilisateurs WHERE id = 5;"}
+{"content": "En SQL, suppression : DELETE supprime les lignes ciblées. Vérifier la condition avant l'exécution."}
+{"content": "Que fait cet exemple SQL ?\nDELETE FROM utilisateurs WHERE id = 5;\nDELETE supprime les lignes ciblées. Vérifier la condition avant l'exécution."}
+{"content": "Exemple SQL — Jointure:\nSELECT commandes.id, utilisateurs.nom\nFROM commandes\nJOIN utilisateurs ON commandes.user_id = utilisateurs.id;"}
+{"content": "En SQL, jointure : JOIN combine les lignes de tables liées."}
+{"content": "Que fait cet exemple SQL ?\nSELECT commandes.id, utilisateurs.nom\nFROM commandes\nJOIN utilisateurs ON commandes.user_id = utilisateurs.id;\nJOIN combine les lignes de tables liées."}
+{"content": "Exemple SQL — Agrégation:\nSELECT COUNT(*) FROM utilisateurs;"}
+{"content": "En SQL, agrégation : COUNT calcule le nombre de lignes."}
+{"content": "Que fait cet exemple SQL ?\nSELECT COUNT(*) FROM utilisateurs;\nCOUNT calcule le nombre de lignes."}
+{"content": "Exemple SQL — Groupement:\nSELECT ville, COUNT(*) FROM utilisateurs GROUP BY ville;"}
+{"content": "En SQL, groupement : GROUP BY regroupe les lignes selon les valeurs de colonnes."}
+{"content": "Que fait cet exemple SQL ?\nSELECT ville, COUNT(*) FROM utilisateurs GROUP BY ville;\nGROUP BY regroupe les lignes selon les valeurs de colonnes."}
+{"content": "Exemple SQL — Paramètres:\nSELECT * FROM utilisateurs WHERE email = ?;"}
+{"content": "En SQL, paramètres : Les paramètres de requête permettent de transmettre les données sans concaténer directement des entrées non fiables."}
+{"content": "Que fait cet exemple SQL ?\nSELECT * FROM utilisateurs WHERE email = ?;\nLes paramètres de requête permettent de transmettre les données sans concaténer directement des entrées non fiables."}
+{"content": "Apprends-moi les bases de C."}
+{"content": "C est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple C — Afficher:\n#include <stdio.h>\nint main(void) {\n  printf(\"Bonjour\\n\");\n  return 0;\n}"}
+{"content": "En C, afficher : printf affiche du texte. main est le point d'entrée courant du programme."}
+{"content": "Que fait cet exemple C ?\n#include <stdio.h>\nint main(void) {\n  printf(\"Bonjour\\n\");\n  return 0;\n}\nprintf affiche du texte. main est le point d'entrée courant du programme."}
+{"content": "Exemple C — Variable:\n#include <stdio.h>\nint main(void) {\n  int age = 20;\n  printf(\"%d\\n\", age);\n  return 0;\n}"}
+{"content": "En C, variable : int déclare un entier et %d sert à afficher un entier dans printf."}
+{"content": "Que fait cet exemple C ?\n#include <stdio.h>\nint main(void) {\n  int age = 20;\n  printf(\"%d\\n\", age);\n  return 0;\n}\nint déclare un entier et %d sert à afficher un entier dans printf."}
+{"content": "Exemple C — Condition:\nif (score >= 10) {\n  puts(\"Réussi\");\n} else {\n  puts(\"À revoir\");\n}"}
+{"content": "En C, condition : if et else choisissent le bloc exécuté."}
+{"content": "Que fait cet exemple C ?\nif (score >= 10) {\n  puts(\"Réussi\");\n} else {\n  puts(\"À revoir\");\n}\nif et else choisissent le bloc exécuté."}
+{"content": "Exemple C — Boucle:\nfor (int i = 0; i < 3; i++) {\n  printf(\"%d\\n\", i);\n}"}
+{"content": "En C, boucle : La boucle for initialise, teste et met à jour son compteur."}
+{"content": "Que fait cet exemple C ?\nfor (int i = 0; i < 3; i++) {\n  printf(\"%d\\n\", i);\n}\nLa boucle for initialise, teste et met à jour son compteur."}
+{"content": "Exemple C — Fonction:\nint addition(int a, int b) {\n  return a + b;\n}"}
+{"content": "En C, fonction : La fonction addition renvoie un entier."}
+{"content": "Que fait cet exemple C ?\nint addition(int a, int b) {\n  return a + b;\n}\nLa fonction addition renvoie un entier."}
+{"content": "Exemple C — Tableau:\nint nombres[3] = {10, 20, 30};"}
+{"content": "En C, tableau : Un tableau C possède une taille définie dans cet exemple."}
+{"content": "Que fait cet exemple C ?\nint nombres[3] = {10, 20, 30};\nUn tableau C possède une taille définie dans cet exemple."}
+{"content": "Exemple C — Pointeur:\nint valeur = 10;\nint *p = &valeur;"}
+{"content": "En C, pointeur : Le pointeur p reçoit l'adresse de valeur."}
+{"content": "Que fait cet exemple C ?\nint valeur = 10;\nint *p = &valeur;\nLe pointeur p reçoit l'adresse de valeur."}
+{"content": "Exemple C — Struct:\nstruct Personne {\n  int age;\n};"}
+{"content": "En C, struct : struct définit un type regroupant des champs."}
+{"content": "Que fait cet exemple C ?\nstruct Personne {\n  int age;\n};\nstruct définit un type regroupant des champs."}
+{"content": "Exemple C — Fichier:\nFILE *f = fopen(\"notes.txt\", \"r\");\nif (f != NULL) {\n  fclose(f);\n}"}
+{"content": "En C, fichier : fopen ouvre un fichier et fclose le ferme. Il faut vérifier le résultat."}
+{"content": "Que fait cet exemple C ?\nFILE *f = fopen(\"notes.txt\", \"r\");\nif (f != NULL) {\n  fclose(f);\n}\nfopen ouvre un fichier et fclose le ferme. Il faut vérifier le résultat."}
+{"content": "Exemple C — Allocation:\nint *p = malloc(sizeof *p);\nif (p != NULL) {\n  *p = 42;\n  free(p);\n}"}
+{"content": "En C, allocation : malloc alloue de la mémoire et free libère l'allocation. La vérification est importante."}
+{"content": "Que fait cet exemple C ?\nint *p = malloc(sizeof *p);\nif (p != NULL) {\n  *p = 42;\n  free(p);\n}\nmalloc alloue de la mémoire et free libère l'allocation. La vérification est importante."}
+{"content": "Apprends-moi les bases de C++."}
+{"content": "C++ est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple C++ — Afficher:\n#include <iostream>\nint main() {\n  std::cout << \"Bonjour\\n\";\n}"}
+{"content": "En C++, afficher : std::cout affiche du texte dans la sortie standard."}
+{"content": "Que fait cet exemple C++ ?\n#include <iostream>\nint main() {\n  std::cout << \"Bonjour\\n\";\n}\nstd::cout affiche du texte dans la sortie standard."}
+{"content": "Exemple C++ — Variable:\nint age = 20;\nstd::string nom = \"Alice\";"}
+{"content": "En C++, variable : C++ permet de déclarer des variables de différents types."}
+{"content": "Que fait cet exemple C++ ?\nint age = 20;\nstd::string nom = \"Alice\";\nC++ permet de déclarer des variables de différents types."}
+{"content": "Exemple C++ — Fonction:\nint addition(int a, int b) {\n  return a + b;\n}"}
+{"content": "En C++, fonction : La fonction addition retourne la somme de deux entiers."}
+{"content": "Que fait cet exemple C++ ?\nint addition(int a, int b) {\n  return a + b;\n}\nLa fonction addition retourne la somme de deux entiers."}
+{"content": "Exemple C++ — Vector:\n#include <vector>\nstd::vector<int> nombres{1, 2, 3};"}
+{"content": "En C++, vector : std::vector est un tableau dynamique de la bibliothèque standard."}
+{"content": "Que fait cet exemple C++ ?\n#include <vector>\nstd::vector<int> nombres{1, 2, 3};\nstd::vector est un tableau dynamique de la bibliothèque standard."}
+{"content": "Exemple C++ — Boucle:\nfor (int valeur : nombres) {\n  std::cout << valeur << '\\n';\n}"}
+{"content": "En C++, boucle : La boucle range-for parcourt les éléments d'une collection."}
+{"content": "Que fait cet exemple C++ ?\nfor (int valeur : nombres) {\n  std::cout << valeur << '\\n';\n}\nLa boucle range-for parcourt les éléments d'une collection."}
+{"content": "Exemple C++ — Classe:\nclass Personne {\npublic:\n  explicit Personne(int age) : age_(age) {}\nprivate:\n  int age_;\n};"}
+{"content": "En C++, classe : La classe utilise un constructeur et un champ privé."}
+{"content": "Que fait cet exemple C++ ?\nclass Personne {\npublic:\n  explicit Personne(int age) : age_(age) {}\nprivate:\n  int age_;\n};\nLa classe utilise un constructeur et un champ privé."}
+{"content": "Exemple C++ — Const:\nconst int maximum = 100;"}
+{"content": "En C++, const : const indique que la valeur ne peut pas être modifiée via cette variable."}
+{"content": "Que fait cet exemple C++ ?\nconst int maximum = 100;\nconst indique que la valeur ne peut pas être modifiée via cette variable."}
+{"content": "Exemple C++ — Smart pointer:\n#include <memory>\nauto objet = std::make_unique<int>(42);"}
+{"content": "En C++, smart pointer : std::unique_ptr gère automatiquement la durée de vie de l'allocation qu'il possède."}
+{"content": "Que fait cet exemple C++ ?\n#include <memory>\nauto objet = std::make_unique<int>(42);\nstd::unique_ptr gère automatiquement la durée de vie de l'allocation qu'il possède."}
+{"content": "Exemple C++ — Enum:\nenum class Etat { Pret, EnCours, Termine };"}
+{"content": "En C++, enum : enum class définit un type énuméré fortement typé."}
+{"content": "Que fait cet exemple C++ ?\nenum class Etat { Pret, EnCours, Termine };\nenum class définit un type énuméré fortement typé."}
+{"content": "Exemple C++ — Exception:\ntry {\n  throw std::runtime_error(\"Erreur\");\n} catch (const std::exception& e) {\n  std::cerr << e.what();\n}"}
+{"content": "En C++, exception : Les exceptions peuvent être interceptées avec catch."}
+{"content": "Que fait cet exemple C++ ?\ntry {\n  throw std::runtime_error(\"Erreur\");\n} catch (const std::exception& e) {\n  std::cerr << e.what();\n}\nLes exceptions peuvent être interceptées avec catch."}
+{"content": "Apprends-moi les bases de Java."}
+{"content": "Java est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple Java — Afficher:\npublic class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Bonjour\");\n  }\n}"}
+{"content": "En Java, afficher : main est le point d'entrée conventionnel d'une application Java."}
+{"content": "Que fait cet exemple Java ?\npublic class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Bonjour\");\n  }\n}\nmain est le point d'entrée conventionnel d'une application Java."}
+{"content": "Exemple Java — Variable:\nint age = 20;\nString nom = \"Alice\";"}
+{"content": "En Java, variable : Java utilise des types déclarés."}
+{"content": "Que fait cet exemple Java ?\nint age = 20;\nString nom = \"Alice\";\nJava utilise des types déclarés."}
+{"content": "Exemple Java — Condition:\nif (age >= 18) {\n  System.out.println(\"Majeur\");\n} else {\n  System.out.println(\"Mineur\");\n}"}
+{"content": "En Java, condition : if/else sélectionne le bloc selon la condition."}
+{"content": "Que fait cet exemple Java ?\nif (age >= 18) {\n  System.out.println(\"Majeur\");\n} else {\n  System.out.println(\"Mineur\");\n}\nif/else sélectionne le bloc selon la condition."}
+{"content": "Exemple Java — Boucle:\nfor (int i = 0; i < 3; i++) {\n  System.out.println(i);\n}"}
+{"content": "En Java, boucle : La boucle for répète les instructions."}
+{"content": "Que fait cet exemple Java ?\nfor (int i = 0; i < 3; i++) {\n  System.out.println(i);\n}\nLa boucle for répète les instructions."}
+{"content": "Exemple Java — Fonction:\nstatic int addition(int a, int b) {\n  return a + b;\n}"}
+{"content": "En Java, fonction : Une méthode static peut être appelée sans instance de la classe."}
+{"content": "Que fait cet exemple Java ?\nstatic int addition(int a, int b) {\n  return a + b;\n}\nUne méthode static peut être appelée sans instance de la classe."}
+{"content": "Exemple Java — Classe:\nclass Personne {\n  private String nom;\n  Personne(String nom) {\n    this.nom = nom;\n  }\n}"}
+{"content": "En Java, classe : Une classe peut contenir des champs et un constructeur."}
+{"content": "Que fait cet exemple Java ?\nclass Personne {\n  private String nom;\n  Personne(String nom) {\n    this.nom = nom;\n  }\n}\nUne classe peut contenir des champs et un constructeur."}
+{"content": "Exemple Java — Liste:\nimport java.util.ArrayList;\nArrayList<String> noms = new ArrayList<>();\nnoms.add(\"Alice\");"}
+{"content": "En Java, liste : ArrayList représente une collection dynamique."}
+{"content": "Que fait cet exemple Java ?\nimport java.util.ArrayList;\nArrayList<String> noms = new ArrayList<>();\nnoms.add(\"Alice\");\nArrayList représente une collection dynamique."}
+{"content": "Exemple Java — Interface:\ninterface Runnable {\n  void run();\n}"}
+{"content": "En Java, interface : Une interface définit un contrat de méthodes."}
+{"content": "Que fait cet exemple Java ?\ninterface Runnable {\n  void run();\n}\nUne interface définit un contrat de méthodes."}
+{"content": "Exemple Java — Exception:\ntry {\n  int valeur = Integer.parseInt(\"12\");\n} catch (NumberFormatException e) {\n  System.out.println(\"Format incorrect\");\n}"}
+{"content": "En Java, exception : try/catch permet de traiter une exception."}
+{"content": "Que fait cet exemple Java ?\ntry {\n  int valeur = Integer.parseInt(\"12\");\n} catch (NumberFormatException e) {\n  System.out.println(\"Format incorrect\");\n}\ntry/catch permet de traiter une exception."}
+{"content": "Exemple Java — Enum:\nenum Jour { LUNDI, MARDI, MERCREDI }"}
+{"content": "En Java, enum : enum définit un ensemble de constantes."}
+{"content": "Que fait cet exemple Java ?\nenum Jour { LUNDI, MARDI, MERCREDI }\nenum définit un ensemble de constantes."}
+{"content": "Apprends-moi les bases de C#."}
+{"content": "C# est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple C# — Afficher:\nConsole.WriteLine(\"Bonjour\");"}
+{"content": "En C#, afficher : Console.WriteLine affiche une ligne de texte."}
+{"content": "Que fait cet exemple C# ?\nConsole.WriteLine(\"Bonjour\");\nConsole.WriteLine affiche une ligne de texte."}
+{"content": "Exemple C# — Variable:\nint age = 20;\nstring nom = \"Alice\";"}
+{"content": "En C#, variable : C# possède des types comme int et string."}
+{"content": "Que fait cet exemple C# ?\nint age = 20;\nstring nom = \"Alice\";\nC# possède des types comme int et string."}
+{"content": "Exemple C# — Fonction:\nstatic int Addition(int a, int b) {\n  return a + b;\n}"}
+{"content": "En C#, fonction : Une méthode peut recevoir des paramètres et renvoyer un résultat."}
+{"content": "Que fait cet exemple C# ?\nstatic int Addition(int a, int b) {\n  return a + b;\n}\nUne méthode peut recevoir des paramètres et renvoyer un résultat."}
+{"content": "Exemple C# — Condition:\nif (age >= 18) {\n  Console.WriteLine(\"Majeur\");\n} else {\n  Console.WriteLine(\"Mineur\");\n}"}
+{"content": "En C#, condition : if/else permet de choisir le bloc à exécuter."}
+{"content": "Que fait cet exemple C# ?\nif (age >= 18) {\n  Console.WriteLine(\"Majeur\");\n} else {\n  Console.WriteLine(\"Mineur\");\n}\nif/else permet de choisir le bloc à exécuter."}
+{"content": "Exemple C# — Boucle:\nfor (int i = 0; i < 3; i++) {\n  Console.WriteLine(i);\n}"}
+{"content": "En C#, boucle : La boucle for répète les instructions."}
+{"content": "Que fait cet exemple C# ?\nfor (int i = 0; i < 3; i++) {\n  Console.WriteLine(i);\n}\nLa boucle for répète les instructions."}
+{"content": "Exemple C# — Liste:\nvar nombres = new List<int> { 1, 2, 3 };"}
+{"content": "En C#, liste : List<T> est une collection dynamique générique."}
+{"content": "Que fait cet exemple C# ?\nvar nombres = new List<int> { 1, 2, 3 };\nList<T> est une collection dynamique générique."}
+{"content": "Exemple C# — Classe:\nclass Personne {\n  public string Nom { get; set; }\n}"}
+{"content": "En C#, classe : Une classe peut exposer des propriétés."}
+{"content": "Que fait cet exemple C# ?\nclass Personne {\n  public string Nom { get; set; }\n}\nUne classe peut exposer des propriétés."}
+{"content": "Exemple C# — LINQ:\nvar pairs = nombres.Where(n => n % 2 == 0).ToList();"}
+{"content": "En C#, linq : LINQ permet de requêter des collections."}
+{"content": "Que fait cet exemple C# ?\nvar pairs = nombres.Where(n => n % 2 == 0).ToList();\nLINQ permet de requêter des collections."}
+{"content": "Exemple C# — Exception:\ntry {\n  int nombre = int.Parse(\"12\");\n} catch (FormatException) {\n  Console.WriteLine(\"Format incorrect\");\n}"}
+{"content": "En C#, exception : try/catch gère des erreurs exceptionnelles."}
+{"content": "Que fait cet exemple C# ?\ntry {\n  int nombre = int.Parse(\"12\");\n} catch (FormatException) {\n  Console.WriteLine(\"Format incorrect\");\n}\ntry/catch gère des erreurs exceptionnelles."}
+{"content": "Exemple C# — Async:\nasync Task<string> ChargerAsync() {\n  return await Task.FromResult(\"OK\");\n}"}
+{"content": "En C#, async : async et await permettent de gérer des opérations asynchrones."}
+{"content": "Que fait cet exemple C# ?\nasync Task<string> ChargerAsync() {\n  return await Task.FromResult(\"OK\");\n}\nasync et await permettent de gérer des opérations asynchrones."}
+{"content": "Apprends-moi les bases de Go."}
+{"content": "Go est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple Go — Afficher:\npackage main\nimport \"fmt\"\nfunc main() {\n  fmt.Println(\"Bonjour\")\n}"}
+{"content": "En Go, afficher : fmt.Println affiche une ligne de texte."}
+{"content": "Que fait cet exemple Go ?\npackage main\nimport \"fmt\"\nfunc main() {\n  fmt.Println(\"Bonjour\")\n}\nfmt.Println affiche une ligne de texte."}
+{"content": "Exemple Go — Variable:\nvar age int = 20\nnom := \"Alice\""}
+{"content": "En Go, variable : Go permet une déclaration explicite ou une déclaration courte dans une fonction."}
+{"content": "Que fait cet exemple Go ?\nvar age int = 20\nnom := \"Alice\"\nGo permet une déclaration explicite ou une déclaration courte dans une fonction."}
+{"content": "Exemple Go — Fonction:\nfunc addition(a int, b int) int {\n  return a + b\n}"}
+{"content": "En Go, fonction : Une fonction indique ses paramètres et son type de retour."}
+{"content": "Que fait cet exemple Go ?\nfunc addition(a int, b int) int {\n  return a + b\n}\nUne fonction indique ses paramètres et son type de retour."}
+{"content": "Exemple Go — Condition:\nif age >= 18 {\n  fmt.Println(\"Majeur\")\n} else {\n  fmt.Println(\"Mineur\")\n}"}
+{"content": "En Go, condition : Go utilise des blocs conditionnels sans parenthèses obligatoires."}
+{"content": "Que fait cet exemple Go ?\nif age >= 18 {\n  fmt.Println(\"Majeur\")\n} else {\n  fmt.Println(\"Mineur\")\n}\nGo utilise des blocs conditionnels sans parenthèses obligatoires."}
+{"content": "Exemple Go — Boucle:\nfor i := 0; i < 3; i++ {\n  fmt.Println(i)\n}"}
+{"content": "En Go, boucle : for est la structure de boucle de Go."}
+{"content": "Que fait cet exemple Go ?\nfor i := 0; i < 3; i++ {\n  fmt.Println(i)\n}\nfor est la structure de boucle de Go."}
+{"content": "Exemple Go — Slice:\nnombres := []int{1, 2, 3}"}
+{"content": "En Go, slice : Un slice est une vue flexible sur une séquence de données."}
+{"content": "Que fait cet exemple Go ?\nnombres := []int{1, 2, 3}\nUn slice est une vue flexible sur une séquence de données."}
+{"content": "Exemple Go — Map:\nages := map[string]int{\"Alice\": 25}"}
+{"content": "En Go, map : Une map associe des clés à des valeurs."}
+{"content": "Que fait cet exemple Go ?\nages := map[string]int{\"Alice\": 25}\nUne map associe des clés à des valeurs."}
+{"content": "Exemple Go — Struct:\ntype Personne struct {\n  Nom string\n  Age int\n}"}
+{"content": "En Go, struct : struct définit une structure de données."}
+{"content": "Que fait cet exemple Go ?\ntype Personne struct {\n  Nom string\n  Age int\n}\nstruct définit une structure de données."}
+{"content": "Exemple Go — Erreur:\nvaleur, err := operation()\nif err != nil {\n  return err\n}"}
+{"content": "En Go, erreur : Go utilise fréquemment des valeurs d'erreur explicites."}
+{"content": "Que fait cet exemple Go ?\nvaleur, err := operation()\nif err != nil {\n  return err\n}\nGo utilise fréquemment des valeurs d'erreur explicites."}
+{"content": "Exemple Go — Goroutine:\ngo fonction()"}
+{"content": "En Go, goroutine : Le mot-clé go démarre une goroutine."}
+{"content": "Que fait cet exemple Go ?\ngo fonction()\nLe mot-clé go démarre une goroutine."}
+{"content": "Apprends-moi les bases de Ruby."}
+{"content": "Ruby est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple Ruby — Afficher:\nputs 'Bonjour'"}
+{"content": "En Ruby, afficher : puts affiche une ligne de texte."}
+{"content": "Que fait cet exemple Ruby ?\nputs 'Bonjour'\nputs affiche une ligne de texte."}
+{"content": "Exemple Ruby — Variable:\nnom = 'Alice'\nage = 20"}
+{"content": "En Ruby, variable : Ruby utilise une syntaxe simple pour les variables locales."}
+{"content": "Que fait cet exemple Ruby ?\nnom = 'Alice'\nage = 20\nRuby utilise une syntaxe simple pour les variables locales."}
+{"content": "Exemple Ruby — Fonction:\ndef addition(a, b)\n  a + b\nend"}
+{"content": "En Ruby, fonction : def définit une méthode et end ferme son bloc."}
+{"content": "Que fait cet exemple Ruby ?\ndef addition(a, b)\n  a + b\nend\ndef définit une méthode et end ferme son bloc."}
+{"content": "Exemple Ruby — Condition:\nif age >= 18\n  puts 'Majeur'\nelse\n  puts 'Mineur'\nend"}
+{"content": "En Ruby, condition : if/else permet de choisir une branche."}
+{"content": "Que fait cet exemple Ruby ?\nif age >= 18\n  puts 'Majeur'\nelse\n  puts 'Mineur'\nend\nif/else permet de choisir une branche."}
+{"content": "Exemple Ruby — Boucle:\n3.times do |i|\n  puts i\nend"}
+{"content": "En Ruby, boucle : times répète un bloc un nombre donné de fois."}
+{"content": "Que fait cet exemple Ruby ?\n3.times do |i|\n  puts i\nend\ntimes répète un bloc un nombre donné de fois."}
+{"content": "Exemple Ruby — Array:\nnombres = [1, 2, 3]"}
+{"content": "En Ruby, array : Array stocke une séquence d'éléments."}
+{"content": "Que fait cet exemple Ruby ?\nnombres = [1, 2, 3]\nArray stocke une séquence d'éléments."}
+{"content": "Exemple Ruby — Hash:\npersonne = { nom: 'Alice', age: 20 }"}
+{"content": "En Ruby, hash : Hash associe des clés à des valeurs."}
+{"content": "Que fait cet exemple Ruby ?\npersonne = { nom: 'Alice', age: 20 }\nHash associe des clés à des valeurs."}
+{"content": "Exemple Ruby — Classe:\nclass Personne\n  def initialize(nom)\n    @nom = nom\n  end\nend"}
+{"content": "En Ruby, classe : initialize sert de constructeur et @nom est une variable d'instance."}
+{"content": "Que fait cet exemple Ruby ?\nclass Personne\n  def initialize(nom)\n    @nom = nom\n  end\nend\ninitialize sert de constructeur et @nom est une variable d'instance."}
+{"content": "Exemple Ruby — Bloc:\nnombres.each do |n|\n  puts n\nend"}
+{"content": "En Ruby, bloc : each parcourt les éléments et exécute un bloc."}
+{"content": "Que fait cet exemple Ruby ?\nnombres.each do |n|\n  puts n\nend\neach parcourt les éléments et exécute un bloc."}
+{"content": "Exemple Ruby — Exception:\nbegin\n  resultat = 10 / 2\nrescue ZeroDivisionError\n  puts 'Division impossible'\nend"}
+{"content": "En Ruby, exception : rescue permet de traiter une exception."}
+{"content": "Que fait cet exemple Ruby ?\nbegin\n  resultat = 10 / 2\nrescue ZeroDivisionError\n  puts 'Division impossible'\nend\nrescue permet de traiter une exception."}
+{"content": "Apprends-moi les bases de Swift."}
+{"content": "Swift est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple Swift — Afficher:\nprint(\"Bonjour\")"}
+{"content": "En Swift, afficher : print affiche du texte."}
+{"content": "Que fait cet exemple Swift ?\nprint(\"Bonjour\")\nprint affiche du texte."}
+{"content": "Exemple Swift — Variable:\nvar age = 20\nlet nom = \"Alice\""}
+{"content": "En Swift, variable : var autorise la réassignation et let déclare une valeur constante."}
+{"content": "Que fait cet exemple Swift ?\nvar age = 20\nlet nom = \"Alice\"\nvar autorise la réassignation et let déclare une valeur constante."}
+{"content": "Exemple Swift — Fonction:\nfunc addition(_ a: Int, _ b: Int) -> Int {\n  return a + b\n}"}
+{"content": "En Swift, fonction : func déclare une fonction et -> indique le type de retour."}
+{"content": "Que fait cet exemple Swift ?\nfunc addition(_ a: Int, _ b: Int) -> Int {\n  return a + b\n}\nfunc déclare une fonction et -> indique le type de retour."}
+{"content": "Exemple Swift — Condition:\nif age >= 18 {\n  print(\"Majeur\")\n} else {\n  print(\"Mineur\")\n}"}
+{"content": "En Swift, condition : if/else sélectionne un bloc."}
+{"content": "Que fait cet exemple Swift ?\nif age >= 18 {\n  print(\"Majeur\")\n} else {\n  print(\"Mineur\")\n}\nif/else sélectionne un bloc."}
+{"content": "Exemple Swift — Boucle:\nfor i in 0..<3 {\n  print(i)\n}"}
+{"content": "En Swift, boucle : 0..<3 représente un intervalle qui exclut sa borne supérieure."}
+{"content": "Que fait cet exemple Swift ?\nfor i in 0..<3 {\n  print(i)\n}\n0..<3 représente un intervalle qui exclut sa borne supérieure."}
+{"content": "Exemple Swift — Array:\nlet nombres = [1, 2, 3]"}
+{"content": "En Swift, array : Array stocke une collection ordonnée."}
+{"content": "Que fait cet exemple Swift ?\nlet nombres = [1, 2, 3]\nArray stocke une collection ordonnée."}
+{"content": "Exemple Swift — Dictionary:\nlet personne = [\"nom\": \"Alice\", \"age\": \"20\"]"}
+{"content": "En Swift, dictionary : Dictionary associe des clés à des valeurs."}
+{"content": "Que fait cet exemple Swift ?\nlet personne = [\"nom\": \"Alice\", \"age\": \"20\"]\nDictionary associe des clés à des valeurs."}
+{"content": "Exemple Swift — Struct:\nstruct Point {\n  var x: Double\n  var y: Double\n}"}
+{"content": "En Swift, struct : struct définit un type valeur."}
+{"content": "Que fait cet exemple Swift ?\nstruct Point {\n  var x: Double\n  var y: Double\n}\nstruct définit un type valeur."}
+{"content": "Exemple Swift — Optionnel:\nvar nom: String? = nil"}
+{"content": "En Swift, optionnel : Un type optionnel peut contenir une valeur ou nil."}
+{"content": "Que fait cet exemple Swift ?\nvar nom: String? = nil\nUn type optionnel peut contenir une valeur ou nil."}
+{"content": "Exemple Swift — Enum:\nenum Direction {\n  case nord, sud, est, ouest\n}"}
+{"content": "En Swift, enum : enum définit des variantes."}
+{"content": "Que fait cet exemple Swift ?\nenum Direction {\n  case nord, sud, est, ouest\n}\nenum définit des variantes."}
+{"content": "Apprends-moi les bases de Kotlin."}
+{"content": "Kotlin est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple Kotlin — Afficher:\nfun main() {\n  println(\"Bonjour\")\n}"}
+{"content": "En Kotlin, afficher : println affiche une ligne et main est le point d'entrée."}
+{"content": "Que fait cet exemple Kotlin ?\nfun main() {\n  println(\"Bonjour\")\n}\nprintln affiche une ligne et main est le point d'entrée."}
+{"content": "Exemple Kotlin — Variable:\nval nom = \"Alice\"\nvar age = 20"}
+{"content": "En Kotlin, variable : val ne peut pas être réassigné et var peut l'être."}
+{"content": "Que fait cet exemple Kotlin ?\nval nom = \"Alice\"\nvar age = 20\nval ne peut pas être réassigné et var peut l'être."}
+{"content": "Exemple Kotlin — Fonction:\nfun addition(a: Int, b: Int): Int {\n  return a + b\n}"}
+{"content": "En Kotlin, fonction : fun définit une fonction."}
+{"content": "Que fait cet exemple Kotlin ?\nfun addition(a: Int, b: Int): Int {\n  return a + b\n}\nfun définit une fonction."}
+{"content": "Exemple Kotlin — Condition:\nif (age >= 18) {\n  println(\"Majeur\")\n} else {\n  println(\"Mineur\")\n}"}
+{"content": "En Kotlin, condition : if/else choisit un bloc."}
+{"content": "Que fait cet exemple Kotlin ?\nif (age >= 18) {\n  println(\"Majeur\")\n} else {\n  println(\"Mineur\")\n}\nif/else choisit un bloc."}
+{"content": "Exemple Kotlin — Boucle:\nfor (i in 0..2) {\n  println(i)\n}"}
+{"content": "En Kotlin, boucle : 0..2 est un intervalle inclusif."}
+{"content": "Que fait cet exemple Kotlin ?\nfor (i in 0..2) {\n  println(i)\n}\n0..2 est un intervalle inclusif."}
+{"content": "Exemple Kotlin — Liste:\nval nombres = listOf(1, 2, 3)"}
+{"content": "En Kotlin, liste : listOf crée une liste immuable par interface."}
+{"content": "Que fait cet exemple Kotlin ?\nval nombres = listOf(1, 2, 3)\nlistOf crée une liste immuable par interface."}
+{"content": "Exemple Kotlin — Classe:\nclass Personne(val nom: String, var age: Int)"}
+{"content": "En Kotlin, classe : Cette déclaration concise définit une classe avec propriétés."}
+{"content": "Que fait cet exemple Kotlin ?\nclass Personne(val nom: String, var age: Int)\nCette déclaration concise définit une classe avec propriétés."}
+{"content": "Exemple Kotlin — Nullabilité:\nvar nom: String? = null"}
+{"content": "En Kotlin, nullabilité : Le type String? autorise la valeur null."}
+{"content": "Que fait cet exemple Kotlin ?\nvar nom: String? = null\nLe type String? autorise la valeur null."}
+{"content": "Exemple Kotlin — Lambda:\nval doubler: (Int) -> Int = { it * 2 }"}
+{"content": "En Kotlin, lambda : Une lambda est une fonction anonyme."}
+{"content": "Que fait cet exemple Kotlin ?\nval doubler: (Int) -> Int = { it * 2 }\nUne lambda est une fonction anonyme."}
+{"content": "Exemple Kotlin — Coroutine:\nsuspend fun charger(): String {\n  return \"Données\"\n}"}
+{"content": "En Kotlin, coroutine : suspend marque une fonction pouvant être suspendue dans un contexte coroutine."}
+{"content": "Que fait cet exemple Kotlin ?\nsuspend fun charger(): String {\n  return \"Données\"\n}\nsuspend marque une fonction pouvant être suspendue dans un contexte coroutine."}
+{"content": "Apprends-moi les bases de PHP."}
+{"content": "PHP est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple PHP — Afficher:\n<?php\necho 'Bonjour';"}
+{"content": "En PHP, afficher : echo affiche du texte."}
+{"content": "Que fait cet exemple PHP ?\n<?php\necho 'Bonjour';\necho affiche du texte."}
+{"content": "Exemple PHP — Variable:\n<?php\n$nom = 'Alice';\n$age = 20;"}
+{"content": "En PHP, variable : Les variables PHP commencent par $."}
+{"content": "Que fait cet exemple PHP ?\n<?php\n$nom = 'Alice';\n$age = 20;\nLes variables PHP commencent par $."}
+{"content": "Exemple PHP — Fonction:\n<?php\nfunction addition($a, $b) {\n  return $a + $b;\n}"}
+{"content": "En PHP, fonction : function définit une fonction."}
+{"content": "Que fait cet exemple PHP ?\n<?php\nfunction addition($a, $b) {\n  return $a + $b;\n}\nfunction définit une fonction."}
+{"content": "Exemple PHP — Condition:\n<?php\nif ($age >= 18) {\n  echo 'Majeur';\n} else {\n  echo 'Mineur';\n}"}
+{"content": "En PHP, condition : if/else permet de choisir un bloc."}
+{"content": "Que fait cet exemple PHP ?\n<?php\nif ($age >= 18) {\n  echo 'Majeur';\n} else {\n  echo 'Mineur';\n}\nif/else permet de choisir un bloc."}
+{"content": "Exemple PHP — Boucle:\n<?php\nfor ($i = 0; $i < 3; $i++) {\n  echo $i;\n}"}
+{"content": "En PHP, boucle : for répète des instructions."}
+{"content": "Que fait cet exemple PHP ?\n<?php\nfor ($i = 0; $i < 3; $i++) {\n  echo $i;\n}\nfor répète des instructions."}
+{"content": "Exemple PHP — Tableau:\n<?php\n$fruits = ['pomme', 'poire'];"}
+{"content": "En PHP, tableau : PHP utilise des tableaux pour regrouper des éléments."}
+{"content": "Que fait cet exemple PHP ?\n<?php\n$fruits = ['pomme', 'poire'];\nPHP utilise des tableaux pour regrouper des éléments."}
+{"content": "Exemple PHP — Associatif:\n<?php\n$personne = ['nom' => 'Alice', 'age' => 20];"}
+{"content": "En PHP, associatif : Un tableau associatif associe des clés à des valeurs."}
+{"content": "Que fait cet exemple PHP ?\n<?php\n$personne = ['nom' => 'Alice', 'age' => 20];\nUn tableau associatif associe des clés à des valeurs."}
+{"content": "Exemple PHP — Classe:\n<?php\nclass Personne {\n  public function __construct(public string $nom) {}\n}"}
+{"content": "En PHP, classe : Une classe peut déclarer des propriétés et un constructeur."}
+{"content": "Que fait cet exemple PHP ?\n<?php\nclass Personne {\n  public function __construct(public string $nom) {}\n}\nUne classe peut déclarer des propriétés et un constructeur."}
+{"content": "Exemple PHP — Boucle foreach:\n<?php\nforeach ($fruits as $fruit) {\n  echo $fruit;\n}"}
+{"content": "En PHP, boucle foreach : foreach parcourt les éléments d'une collection."}
+{"content": "Que fait cet exemple PHP ?\n<?php\nforeach ($fruits as $fruit) {\n  echo $fruit;\n}\nforeach parcourt les éléments d'une collection."}
+{"content": "Exemple PHP — PDO:\n<?php\n$stmt = $pdo->prepare('SELECT * FROM users WHERE id = ?');\n$stmt->execute([$id]);"}
+{"content": "En PHP, pdo : Les requêtes préparées séparent la requête des valeurs."}
+{"content": "Que fait cet exemple PHP ?\n<?php\n$stmt = $pdo->prepare('SELECT * FROM users WHERE id = ?');\n$stmt->execute([$id]);\nLes requêtes préparées séparent la requête des valeurs."}
+{"content": "Apprends-moi les bases de Rust."}
+{"content": "Rust est un langage ou une technologie de programmation. Voici un exemple et son explication."}
+{"content": "Exemple Rust — Afficher:\nfn main() {\n    println!(\"Bonjour\");\n}"}
+{"content": "En Rust, afficher : println! est une macro d'affichage."}
+{"content": "Que fait cet exemple Rust ?\nfn main() {\n    println!(\"Bonjour\");\n}\nprintln! est une macro d'affichage."}
+{"content": "Exemple Rust — Variable:\nlet age = 20;\nlet mut compteur = 0;"}
+{"content": "En Rust, variable : Les bindings sont immuables par défaut; mut permet la mutation."}
+{"content": "Que fait cet exemple Rust ?\nlet age = 20;\nlet mut compteur = 0;\nLes bindings sont immuables par défaut; mut permet la mutation."}
+{"content": "Exemple Rust — Fonction:\nfn addition(a: i32, b: i32) -> i32 {\n    a + b\n}"}
+{"content": "En Rust, fonction : La fonction indique les types des paramètres et de la valeur retournée."}
+{"content": "Que fait cet exemple Rust ?\nfn addition(a: i32, b: i32) -> i32 {\n    a + b\n}\nLa fonction indique les types des paramètres et de la valeur retournée."}
+{"content": "Exemple Rust — Condition:\nif age >= 18 {\n    println!(\"Majeur\");\n} else {\n    println!(\"Mineur\");\n}"}
+{"content": "En Rust, condition : if/else choisit le bloc exécuté."}
+{"content": "Que fait cet exemple Rust ?\nif age >= 18 {\n    println!(\"Majeur\");\n} else {\n    println!(\"Mineur\");\n}\nif/else choisit le bloc exécuté."}
+{"content": "Exemple Rust — Boucle:\nfor i in 0..3 {\n    println!(\"{i}\");\n}"}
+{"content": "En Rust, boucle : 0..3 produit une plage qui exclut 3."}
+{"content": "Que fait cet exemple Rust ?\nfor i in 0..3 {\n    println!(\"{i}\");\n}\n0..3 produit une plage qui exclut 3."}
+{"content": "Exemple Rust — Vector:\nlet nombres = vec![1, 2, 3];"}
+{"content": "En Rust, vector : vec! crée un vecteur."}
+{"content": "Que fait cet exemple Rust ?\nlet nombres = vec![1, 2, 3];\nvec! crée un vecteur."}
+{"content": "Exemple Rust — Struct:\nstruct Personne {\n    age: u8,\n}"}
+{"content": "En Rust, struct : struct définit une structure de données."}
+{"content": "Que fait cet exemple Rust ?\nstruct Personne {\n    age: u8,\n}\nstruct définit une structure de données."}
+{"content": "Exemple Rust — Enum:\nenum Resultat {\n    Ok,\n    Erreur,\n}"}
+{"content": "En Rust, enum : enum définit plusieurs variantes possibles."}
+{"content": "Que fait cet exemple Rust ?\nenum Resultat {\n    Ok,\n    Erreur,\n}\nenum définit plusieurs variantes possibles."}
+{"content": "Exemple Rust — Option:\nlet valeur: Option<i32> = Some(42);"}
+{"content": "En Rust, option : Option représente une valeur présente ou absente."}
+{"content": "Que fait cet exemple Rust ?\nlet valeur: Option<i32> = Some(42);\nOption représente une valeur présente ou absente."}
+{"content": "Exemple Rust — Result:\nfn operation() -> Result<i32, String> {\n    Ok(42)\n}"}
+{"content": "En Rust, result : Result représente une réussite ou une erreur."}
+{"content": "Que fait cet exemple Rust ?\nfn operation() -> Result<i32, String> {\n    Ok(42)\n}\nResult représente une réussite ou une erreur."}
+{"content": "Définition de syntax : La syntaxe désigne les règles d'écriture du langage."}
+{"content": "Que signifie le terme syntax en programmation ?"}
+{"content": "La syntaxe désigne les règles d'écriture du langage."}
+{"content": "Définition de runtime : L'environnement d'exécution fournit les conditions nécessaires à l'exécution du programme."}
+{"content": "Que signifie le terme runtime en programmation ?"}
+{"content": "L'environnement d'exécution fournit les conditions nécessaires à l'exécution du programme."}
+{"content": "Définition de compiler : Le compilateur transforme le code source en une représentation cible."}
+{"content": "Que signifie le terme compiler en programmation ?"}
+{"content": "Le compilateur transforme le code source en une représentation cible."}
+{"content": "Définition de package manager : Un gestionnaire de paquets facilite l'installation et la gestion des dépendances."}
+{"content": "Que signifie le terme package manager en programmation ?"}
+{"content": "Un gestionnaire de paquets facilite l'installation et la gestion des dépendances."}
+{"content": "Définition de dependency : Une dépendance est un composant externe utilisé par le projet."}
+{"content": "Que signifie le terme dependency en programmation ?"}
+{"content": "Une dépendance est un composant externe utilisé par le projet."}
+{"content": "Définition de standard library : La bibliothèque standard fournit des fonctionnalités courantes du langage."}
+{"content": "Que signifie le terme standard library en programmation ?"}
+{"content": "La bibliothèque standard fournit des fonctionnalités courantes du langage."}
+{"content": "Définition de scope : La portée détermine où un nom ou une variable peut être utilisé."}
+{"content": "Que signifie le terme scope en programmation ?"}
+{"content": "La portée détermine où un nom ou une variable peut être utilisé."}
+{"content": "Définition de return value : La valeur de retour est le résultat renvoyé par une fonction."}
+{"content": "Que signifie le terme return value en programmation ?"}
+{"content": "La valeur de retour est le résultat renvoyé par une fonction."}
+{"content": "Définition de parameter : Un paramètre est un nom de variable prévu dans la déclaration d'une fonction."}
+{"content": "Que signifie le terme parameter en programmation ?"}
+{"content": "Un paramètre est un nom de variable prévu dans la déclaration d'une fonction."}
+{"content": "Définition de argument : Un argument est une valeur transmise lors de l'appel d'une fonction."}
+{"content": "Que signifie le terme argument en programmation ?"}
+{"content": "Un argument est une valeur transmise lors de l'appel d'une fonction."}
+{"content": "Définition de iteration : Une itération correspond à un passage dans une boucle ou un parcours."}
+{"content": "Que signifie le terme iteration en programmation ?"}
+{"content": "Une itération correspond à un passage dans une boucle ou un parcours."}
+{"content": "Définition de index : Un index désigne la position d'un élément dans une séquence indexée."}
+{"content": "Que signifie le terme index en programmation ?"}
+{"content": "Un index désigne la position d'un élément dans une séquence indexée."}
+{"content": "Définition de exception handling : La gestion des exceptions permet de traiter certains échecs ou situations inattendues."}
+{"content": "Que signifie le terme exception handling en programmation ?"}
+{"content": "La gestion des exceptions permet de traiter certains échecs ou situations inattendues."}
+{"content": "Définition de immutability : L'immutabilité signifie qu'une valeur ou structure ne peut pas être modifiée selon les règles de son type ou de son usage."}
+{"content": "Que signifie le terme immutability en programmation ?"}
+{"content": "L'immutabilité signifie qu'une valeur ou structure ne peut pas être modifiée selon les règles de son type ou de son usage."}
+{"content": "Définition de interface : Une interface décrit un contrat ou un ensemble de comportements attendus."}
+{"content": "Que signifie le terme interface en programmation ?"}
+{"content": "Une interface décrit un contrat ou un ensemble de comportements attendus."}
+{"content": "Définition de abstract class : Une classe abstraite sert de base et peut définir des comportements incomplets ou partagés."}
+{"content": "Que signifie le terme abstract class en programmation ?"}
+{"content": "Une classe abstraite sert de base et peut définir des comportements incomplets ou partagés."}
+{"content": "Définition de generic : Les génériques permettent d'écrire des structures ou fonctions réutilisables avec différents types."}
+{"content": "Que signifie le terme generic en programmation ?"}
+{"content": "Les génériques permettent d'écrire des structures ou fonctions réutilisables avec différents types."}
+{"content": "Définition de callback : Un callback est une fonction transmise pour être appelée ultérieurement."}
+{"content": "Que signifie le terme callback en programmation ?"}
+{"content": "Un callback est une fonction transmise pour être appelée ultérieurement."}
+{"content": "Définition de closure : Une closure est une fonction qui peut capturer des variables de son environnement."}
+{"content": "Que signifie le terme closure en programmation ?"}
+{"content": "Une closure est une fonction qui peut capturer des variables de son environnement."}
+{"content": "Définition de event loop : Une event loop coordonne certains travaux asynchrones dans les environnements qui utilisent ce modèle."}
+{"content": "Que signifie le terme event loop en programmation ?"}
+{"content": "Une event loop coordonne certains travaux asynchrones dans les environnements qui utilisent ce modèle."}
+{"content": "Définition de serialization : La sérialisation transforme une structure de données en format transmissible ou stockable."}
+{"content": "Que signifie le terme serialization en programmation ?"}
+{"content": "La sérialisation transforme une structure de données en format transmissible ou stockable."}
+{"content": "Définition de deserialization : La désérialisation reconstruit une structure de données à partir d'une représentation."}
+{"content": "Que signifie le terme deserialization en programmation ?"}
+{"content": "La désérialisation reconstruit une structure de données à partir d'une représentation."}
+{"content": "Définition de unit test : Un test unitaire vérifie un comportement ciblé."}
+{"content": "Que signifie le terme unit test en programmation ?"}
+{"content": "Un test unitaire vérifie un comportement ciblé."}
+{"content": "Définition de integration test : Un test d'intégration vérifie le fonctionnement de plusieurs composants combinés."}
+{"content": "Que signifie le terme integration test en programmation ?"}
+{"content": "Un test d'intégration vérifie le fonctionnement de plusieurs composants combinés."}
+{"content": "Définition de mock : Un mock simule un composant ou une dépendance dans un test."}
+{"content": "Que signifie le terme mock en programmation ?"}
+{"content": "Un mock simule un composant ou une dépendance dans un test."}
+{"content": "Définition de lint : Le linting analyse le code pour relever des problèmes ou des règles stylistiques."}
+{"content": "Que signifie le terme lint en programmation ?"}
+{"content": "Le linting analyse le code pour relever des problèmes ou des règles stylistiques."}
+{"content": "Définition de formatting : Le formatage harmonise l'apparence du code."}
+{"content": "Que signifie le terme formatting en programmation ?"}
+{"content": "Le formatage harmonise l'apparence du code."}
+{"content": "Définition de algorithm : Un algorithme est une procédure définie pour accomplir une tâche."}
+{"content": "Que signifie le terme algorithm en programmation ?"}
+{"content": "Un algorithme est une procédure définie pour accomplir une tâche."}
+{"content": "Définition de data structure : Une structure de données organise des informations."}
+{"content": "Que signifie le terme data structure en programmation ?"}
+{"content": "Une structure de données organise des informations."}
+{"content": "Définition de stack : Une pile suit souvent le principe dernier entré, premier sorti."}
+{"content": "Que signifie le terme stack en programmation ?"}
+{"content": "Une pile suit souvent le principe dernier entré, premier sorti."}
+{"content": "Définition de queue : Une file suit souvent le principe premier entré, premier sorti."}
+{"content": "Que signifie le terme queue en programmation ?"}
+{"content": "Une file suit souvent le principe premier entré, premier sorti."}
+{"content": "Définition de linked list : Une liste chaînée relie ses éléments à l'aide de références ou de pointeurs."}
+{"content": "Que signifie le terme linked list en programmation ?"}
+{"content": "Une liste chaînée relie ses éléments à l'aide de références ou de pointeurs."}
+{"content": "Définition de hash map : Une hash map associe des clés à des valeurs en utilisant une fonction de hachage."}
+{"content": "Que signifie le terme hash map en programmation ?"}
+{"content": "Une hash map associe des clés à des valeurs en utilisant une fonction de hachage."}
+{"content": "Définition de binary tree : Un arbre binaire possède au plus deux enfants par nœud."}
+{"content": "Que signifie le terme binary tree en programmation ?"}
+{"content": "Un arbre binaire possède au plus deux enfants par nœud."}
+{"content": "Définition de graph : Un graphe est composé de sommets et d'arêtes."}
+{"content": "Que signifie le terme graph en programmation ?"}
+{"content": "Un graphe est composé de sommets et d'arêtes."}
+{"content": "Définition de sorting : Le tri organise les éléments selon un ordre."}
+{"content": "Que signifie le terme sorting en programmation ?"}
+{"content": "Le tri organise les éléments selon un ordre."}
+{"content": "Définition de search : La recherche consiste à retrouver un élément ou une information."}
+{"content": "Que signifie le terme search en programmation ?"}
+{"content": "La recherche consiste à retrouver un élément ou une information."}
+{"content": "Définition de recursion : La récursion consiste à appeler une fonction depuis elle-même, avec un cas d'arrêt."}
+{"content": "Que signifie le terme recursion en programmation ?"}
+{"content": "La récursion consiste à appeler une fonction depuis elle-même, avec un cas d'arrêt."}
+{"content": "Définition de memory : La mémoire conserve les données nécessaires aux programmes."}
+{"content": "Que signifie le terme memory en programmation ?"}
+{"content": "La mémoire conserve les données nécessaires aux programmes."}
+{"content": "Définition de stack memory : La pile d'exécution conserve notamment des informations liées aux appels de fonctions."}
+{"content": "Que signifie le terme stack memory en programmation ?"}
+{"content": "La pile d'exécution conserve notamment des informations liées aux appels de fonctions."}
+{"content": "Définition de heap memory : Le tas est une zone de mémoire utilisée pour certaines allocations dynamiques."}
+{"content": "Que signifie le terme heap memory en programmation ?"}
+{"content": "Le tas est une zone de mémoire utilisée pour certaines allocations dynamiques."}
+{"content": "Définition de garbage collector : Un ramasse-miettes récupère automatiquement certaines mémoires qui ne sont plus accessibles."}
+{"content": "Que signifie le terme garbage collector en programmation ?"}
+{"content": "Un ramasse-miettes récupère automatiquement certaines mémoires qui ne sont plus accessibles."}
+{"content": "Définition de pointer : Un pointeur représente une adresse ou une valeur de référence selon le langage."}
+{"content": "Que signifie le terme pointer en programmation ?"}
+{"content": "Un pointeur représente une adresse ou une valeur de référence selon le langage."}
+{"content": "Définition de reference : Une référence permet d'accéder à une valeur ou à un objet."}
+{"content": "Que signifie le terme reference en programmation ?"}
+{"content": "Une référence permet d'accéder à une valeur ou à un objet."}
+{"content": "Définition de race condition : Une race condition survient lorsque le résultat dépend d'un ordre d'exécution concurrent non maîtrisé."}
+{"content": "Que signifie le terme race condition en programmation ?"}
+{"content": "Une race condition survient lorsque le résultat dépend d'un ordre d'exécution concurrent non maîtrisé."}
+{"content": "Définition de deadlock : Un interblocage survient lorsque plusieurs tâches attendent indéfiniment des ressources ou événements."}
+{"content": "Que signifie le terme deadlock en programmation ?"}
+{"content": "Un interblocage survient lorsque plusieurs tâches attendent indéfiniment des ressources ou événements."}
+{"content": "Définition de thread safety : La thread safety concerne la sûreté d'un code lorsqu'il est utilisé de façon concurrente."}
+{"content": "Que signifie le terme thread safety en programmation ?"}
+{"content": "La thread safety concerne la sûreté d'un code lorsqu'il est utilisé de façon concurrente."}
+{"content": "Définition de API endpoint : Un endpoint désigne un point d'accès d'une API."}
+{"content": "Que signifie le terme API endpoint en programmation ?"}
+{"content": "Un endpoint désigne un point d'accès d'une API."}
+{"content": "Définition de request : Une requête est un message ou une demande envoyée à un service."}
+{"content": "Que signifie le terme request en programmation ?"}
+{"content": "Une requête est un message ou une demande envoyée à un service."}
+{"content": "Définition de response : Une réponse est le résultat renvoyé à une requête."}
+{"content": "Que signifie le terme response en programmation ?"}
+{"content": "Une réponse est le résultat renvoyé à une requête."}
+{"content": "Définition de status code : Un code de statut HTTP indique le résultat général d'une requête."}
+{"content": "Que signifie le terme status code en programmation ?"}
+{"content": "Un code de statut HTTP indique le résultat général d'une requête."}
+{"content": "Définition de authentication : L'authentification vérifie une identité."}
+{"content": "Que signifie le terme authentication en programmation ?"}
+{"content": "L'authentification vérifie une identité."}
+{"content": "Définition de authorization : L'autorisation contrôle les actions permises."}
+{"content": "Que signifie le terme authorization en programmation ?"}
+{"content": "L'autorisation contrôle les actions permises."}
+{"content": "Définition de encryption : Le chiffrement protège la confidentialité de données selon un mécanisme cryptographique."}
+{"content": "Que signifie le terme encryption en programmation ?"}
+{"content": "Le chiffrement protège la confidentialité de données selon un mécanisme cryptographique."}
+{"content": "Définition de hashing : Le hachage transforme des données en une empreinte selon une fonction."}
+{"content": "Que signifie le terme hashing en programmation ?"}
+{"content": "Le hachage transforme des données en une empreinte selon une fonction."}
+{"content": "Définition de environment variable : Une variable d'environnement configure un processus depuis son environnement."}
+{"content": "Que signifie le terme environment variable en programmation ?"}
+{"content": "Une variable d'environnement configure un processus depuis son environnement."}
+{"content": "Définition de configuration : La configuration définit les paramètres de fonctionnement d'un programme."}
+{"content": "Que signifie le terme configuration en programmation ?"}
+{"content": "La configuration définit les paramètres de fonctionnement d'un programme."}
+{"content": "Définition de deployment : Le déploiement met une application ou une version à disposition dans un environnement."}
+{"content": "Que signifie le terme deployment en programmation ?"}
+{"content": "Le déploiement met une application ou une version à disposition dans un environnement."}
+{"content": "Définition de version control : Le contrôle de version suit l'évolution du code et facilite la collaboration."}
+{"content": "Que signifie le terme version control en programmation ?"}
+{"content": "Le contrôle de version suit l'évolution du code et facilite la collaboration."}
+{"content": "Définition de merge conflict : Un conflit de fusion survient lorsque des changements doivent être résolus manuellement."}
+{"content": "Que signifie le terme merge conflict en programmation ?"}
+{"content": "Un conflit de fusion survient lorsque des changements doivent être résolus manuellement."}
+{"content": "Définition de branch : Une branche représente une ligne de développement distincte."}
+{"content": "Que signifie le terme branch en programmation ?"}
+{"content": "Une branche représente une ligne de développement distincte."}
+{"content": "Définition de repository : Un dépôt contient le code et son historique de version."}
+{"content": "Que signifie le terme repository en programmation ?"}
+{"content": "Un dépôt contient le code et son historique de version."}
+{"content": "Définition de commit : Un commit enregistre un ensemble de changements dans l'historique."}
+{"content": "Que signifie le terme commit en programmation ?"}
+{"content": "Un commit enregistre un ensemble de changements dans l'historique."}
+{"content": "Exercice Python : Calculer la somme d'une liste."}
+{"content": "Solution Python — Calculer la somme d'une liste:\nnombres = [1, 2, 3]\nprint(sum(nombres))"}
+{"content": "Explication : sum calcule la somme des éléments numériques."}
+{"content": "Exercice Python : Trouver le maximum."}
+{"content": "Solution Python — Trouver le maximum:\nnombres = [4, 8, 2]\nprint(max(nombres))"}
+{"content": "Explication : max retourne le plus grand élément."}
+{"content": "Exercice Python : Inverser une chaîne."}
+{"content": "Solution Python — Inverser une chaîne:\ntexte = 'bonjour'\nprint(texte[::-1])"}
+{"content": "Explication : Le slicing avec un pas négatif parcourt la chaîne à l'envers."}
+{"content": "Exercice Python : Compter les caractères."}
+{"content": "Solution Python — Compter les caractères:\ntexte = 'bonjour'\nprint(len(texte))"}
+{"content": "Explication : len retourne la longueur de la chaîne."}
+{"content": "Exercice Python : Tester la parité."}
+{"content": "Solution Python — Tester la parité:\nnombre = 8\nprint(nombre % 2 == 0)"}
+{"content": "Explication : Le reste de la division par deux permet de tester si un entier est pair."}
+{"content": "Exercice Python : Calculer une moyenne."}
+{"content": "Solution Python — Calculer une moyenne:\nnotes = [12, 15, 18]\nprint(sum(notes) / len(notes))"}
+{"content": "Explication : La moyenne est la somme divisée par le nombre de valeurs."}
+{"content": "Exercice Python : Filtrer les nombres pairs."}
+{"content": "Solution Python — Filtrer les nombres pairs:\nnombres = [1, 2, 3, 4]\npairs = [n for n in nombres if n % 2 == 0]"}
+{"content": "Explication : La compréhension de liste conserve les nombres satisfaisant la condition."}
+{"content": "Exercice Python : Compter les occurrences."}
+{"content": "Solution Python — Compter les occurrences:\ntexte = 'banana'\nprint(texte.count('a'))"}
+{"content": "Explication : count compte les occurrences d'un élément."}
+{"content": "Exercice Python : Échanger deux variables."}
+{"content": "Solution Python — Échanger deux variables:\na, b = b, a"}
+{"content": "Explication : L'affectation multiple permet d'échanger les valeurs en Python."}
+{"content": "Exercice Python : Convertir en minuscules."}
+{"content": "Solution Python — Convertir en minuscules:\ntexte = 'BONJOUR'\nprint(texte.lower())"}
+{"content": "Explication : lower convertit les caractères alphabétiques en minuscules."}
+{"content": "Exercice Python : Créer une liste unique."}
+{"content": "Solution Python — Créer une liste unique:\nnombres = [1, 2, 2, 3]\nuniques = list(set(nombres))"}
+{"content": "Explication : set élimine les doublons, mais peut changer l'ordre."}
+{"content": "Exercice Python : Vérifier une clé."}
+{"content": "Solution Python — Vérifier une clé:\npersonne = {'nom': 'Alice'}\nprint('nom' in personne)"}
+{"content": "Explication : in permet de vérifier la présence d'une clé."}
+{"content": "Exercice Python : Lire une entrée."}
+{"content": "Solution Python — Lire une entrée:\nnom = input('Nom : ')\nprint(f'Bonjour {nom}')"}
+{"content": "Explication : input récupère une saisie et la f-string construit le texte."}
+{"content": "Exercice Python : Créer un compteur."}
+{"content": "Solution Python — Créer un compteur:\ncompteur = 0\ncompteur += 1"}
+{"content": "Explication : L'opérateur += augmente la valeur."}
+{"content": "Exercice Python : Comparer deux valeurs."}
+{"content": "Solution Python — Comparer deux valeurs:\na = 3\nb = 5\nprint(a < b)"}
+{"content": "Explication : L'opérateur < compare les valeurs."}
+{"content": "Exercice de programmation : Écris un programme qui affiche les nombres de 1 à 10."}
+{"content": "Je voudrais m'entraîner. Écris un programme qui affiche les nombres de 1 à 10."}
+{"content": "Exercice de programmation : Écris une fonction qui additionne deux nombres."}
+{"content": "Je voudrais m'entraîner. Écris une fonction qui additionne deux nombres."}
+{"content": "Exercice de programmation : Écris un programme qui indique si un nombre est pair ou impair."}
+{"content": "Je voudrais m'entraîner. Écris un programme qui indique si un nombre est pair ou impair."}
+{"content": "Exercice de programmation : Écris une fonction qui calcule le carré d'un nombre."}
+{"content": "Je voudrais m'entraîner. Écris une fonction qui calcule le carré d'un nombre."}
+{"content": "Exercice de programmation : Écris un programme qui compte les voyelles dans une chaîne."}
+{"content": "Je voudrais m'entraîner. Écris un programme qui compte les voyelles dans une chaîne."}
+{"content": "Exercice de programmation : Écris une fonction qui trouve le plus grand élément d'une liste."}
+{"content": "Je voudrais m'entraîner. Écris une fonction qui trouve le plus grand élément d'une liste."}
+{"content": "Exercice de programmation : Écris un programme qui convertit des degrés Celsius en Fahrenheit."}
+{"content": "Je voudrais m'entraîner. Écris un programme qui convertit des degrés Celsius en Fahrenheit."}
+{"content": "Exercice de programmation : Écris un programme qui vérifie si un mot est un palindrome."}
+{"content": "Je voudrais m'entraîner. Écris un programme qui vérifie si un mot est un palindrome."}
+{"content": "Exercice de programmation : Écris un programme qui calcule une factorielle."}
+{"content": "Je voudrais m'entraîner. Écris un programme qui calcule une factorielle."}
+{"content": "Exercice de programmation : Écris un programme qui affiche une table de multiplication."}
+{"content": "Je voudrais m'entraîner. Écris un programme qui affiche une table de multiplication."}
+{"content": "Exercice de programmation : Écris un programme qui filtre les nombres positifs d'une liste."}
+{"content": "Je voudrais m'entraîner. Écris un programme qui filtre les nombres positifs d'une liste."}
+{"content": "Exercice de programmation : Écris une fonction qui supprime les doublons d'une liste."}
+{"content": "Je voudrais m'entraîner. Écris une fonction qui supprime les doublons d'une liste."}
+{"content": "Exercice de programmation : Écris un programme qui demande un nom et affiche un message de bienvenue."}
+{"content": "Je voudrais m'entraîner. Écris un programme qui demande un nom et affiche un message de bienvenue."}
+{"content": "Exercice de programmation : Écris un programme qui calcule la moyenne de plusieurs notes."}
+{"content": "Je voudrais m'entraîner. Écris un programme qui calcule la moyenne de plusieurs notes."}
+{"content": "Exercice de programmation : Écris une fonction qui compte les mots dans une phrase."}
+{"content": "Je voudrais m'entraîner. Écris une fonction qui compte les mots dans une phrase."}
+{"content": "Exercice de programmation : Écris un programme qui cherche un élément dans une liste."}
+{"content": "Je voudrais m'entraîner. Écris un programme qui cherche un élément dans une liste."}
+{"content": "Exercice de programmation : Écris une fonction qui fusionne deux listes."}
+{"content": "Je voudrais m'entraîner. Écris une fonction qui fusionne deux listes."}
+{"content": "Exercice de programmation : Écris un programme qui vérifie qu'une saisie est un nombre."}
+{"content": "Je voudrais m'entraîner. Écris un programme qui vérifie qu'une saisie est un nombre."}
+{"content": "Exercice de programmation : Écris une fonction qui trie une liste."}
+{"content": "Je voudrais m'entraîner. Écris une fonction qui trie une liste."}
+{"content": "Exercice de programmation : Écris un programme qui crée un petit menu interactif."}
+{"content": "Je voudrais m'entraîner. Écris un programme qui crée un petit menu interactif."}
