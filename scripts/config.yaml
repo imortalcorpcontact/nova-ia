@@ -1,6 +1,0 @@
-data:
-  input_folder: "data_bruts"
-  output_file: "cleaned_data.jsonl"
-model:
-  name: "microsoft/Phi-3-mini-4k-instruct"
-  max_length: 512
