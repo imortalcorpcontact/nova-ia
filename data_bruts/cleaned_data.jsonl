@@ -2811,3 +2811,428 @@
 {"content": "Qu'est-ce qu'une machine capable de comprendre les différents types de gestion de format informatique ?"}
 {"content": "Qu'est-ce qu'une machine capable de comprendre les différents types de gestion de contenu informatique ?"}
 {"content": "Qu'est-ce qu'une machine capable de comprendre les différents types de gestion de documentation informatique ?"}
+{"content": "Qu'est-ce que la programmation ?"}
+{"content": "La programmation consiste à écrire des instructions qu'un ordinateur peut exécuter."}
+{"content": "Qu'est-ce qu'un langage de programmation ?"}
+{"content": "Un langage de programmation permet de communiquer des instructions à une machine."}
+{"content": "Je veux apprendre à coder."}
+{"content": "Comment débuter en programmation ?"}
+{"content": "Quel langage de programmation est le plus simple pour débuter ?"}
+{"content": "Python est souvent recommandé aux débutants pour sa syntaxe lisible."}
+{"content": "Qu'est-ce que Python ?"}
+{"content": "Python est un langage de programmation polyvalent."}
+{"content": "Qu'est-ce que JavaScript ?"}
+{"content": "JavaScript permet notamment de rendre les pages web interactives."}
+{"content": "Qu'est-ce que HTML ?"}
+{"content": "HTML sert à structurer le contenu d'une page web."}
+{"content": "Qu'est-ce que CSS ?"}
+{"content": "CSS permet de styliser et de mettre en page des documents HTML."}
+{"content": "Quelle est la différence entre HTML et CSS ?"}
+{"content": "HTML structure le contenu tandis que CSS gère son apparence."}
+{"content": "Qu'est-ce que Java ?"}
+{"content": "Java est un langage de programmation utilisé dans de nombreux logiciels et applications."}
+{"content": "Qu'est-ce que C++ ?"}
+{"content": "C++ est un langage qui permet notamment de développer des logiciels performants."}
+{"content": "Qu'est-ce que C# ?"}
+{"content": "C# est un langage de programmation souvent utilisé avec l'écosystème .NET."}
+{"content": "Qu'est-ce que PHP ?"}
+{"content": "PHP est un langage fréquemment utilisé pour développer des applications web côté serveur."}
+{"content": "Qu'est-ce que SQL ?"}
+{"content": "SQL est un langage utilisé pour interroger et manipuler des bases de données relationnelles."}
+{"content": "Qu'est-ce que Rust ?"}
+{"content": "Rust est un langage qui met l'accent sur la sécurité mémoire et les performances."}
+{"content": "Qu'est-ce que Ruby ?"}
+{"content": "Ruby est un langage de programmation connu pour sa syntaxe expressive."}
+{"content": "Qu'est-ce que Kotlin ?"}
+{"content": "Kotlin est utilisé notamment pour le développement d'applications Android."}
+{"content": "Qu'est-ce que Swift ?"}
+{"content": "Swift est un langage utilisé pour développer des applications dans l'écosystème Apple."}
+{"content": "Qu'est-ce qu'une variable ?"}
+{"content": "Une variable est un espace logique permettant de stocker une valeur."}
+{"content": "Comment créer une variable en Python ?"}
+{"content": "En Python, on peut créer une variable en lui assignant une valeur."}
+{"content": "Qu'est-ce qu'une constante ?"}
+{"content": "Une constante représente une valeur qui est destinée à ne pas changer."}
+{"content": "Qu'est-ce qu'un type de données ?"}
+{"content": "Un type de données définit la nature d'une valeur et les opérations qui peuvent lui être appliquées."}
+{"content": "Quels sont les types de données courants ?"}
+{"content": "Les types courants incluent les entiers, les nombres décimaux, les chaînes de caractères, les booléens et les collections."}
+{"content": "Qu'est-ce qu'un entier ?"}
+{"content": "Un entier est un nombre sans partie décimale."}
+{"content": "Qu'est-ce qu'un booléen ?"}
+{"content": "Un booléen est une valeur qui peut être vraie ou fausse."}
+{"content": "Qu'est-ce qu'une chaîne de caractères ?"}
+{"content": "Une chaîne de caractères représente du texte."}
+{"content": "Qu'est-ce qu'une liste en Python ?"}
+{"content": "Une liste est une collection ordonnée de valeurs."}
+{"content": "Qu'est-ce qu'un dictionnaire en Python ?"}
+{"content": "Un dictionnaire stocke des données sous forme de paires clé-valeur."}
+{"content": "Qu'est-ce qu'un tableau ?"}
+{"content": "Un tableau est une structure qui permet de regrouper plusieurs valeurs."}
+{"content": "Qu'est-ce qu'une boucle ?"}
+{"content": "Une boucle permet de répéter des instructions."}
+{"content": "Comment fonctionne une boucle for ?"}
+{"content": "Une boucle for parcourt généralement les éléments d'une collection ou une séquence."}
+{"content": "Comment fonctionne une boucle while ?"}
+{"content": "Une boucle while répète des instructions tant qu'une condition est vraie."}
+{"content": "Qu'est-ce qu'une condition ?"}
+{"content": "Une condition permet d'exécuter des instructions selon un critère."}
+{"content": "Comment fonctionne une instruction if ?"}
+{"content": "Une instruction if exécute un bloc de code si une condition est vraie."}
+{"content": "À quoi sert else ?"}
+{"content": "Else permet de définir un bloc exécuté lorsque la condition précédente n'est pas satisfaite."}
+{"content": "À quoi sert elif en Python ?"}
+{"content": "Elif permet de vérifier une autre condition lorsque les précédentes ne sont pas satisfaites."}
+{"content": "Qu'est-ce qu'une fonction ?"}
+{"content": "Une fonction est un bloc de code réutilisable."}
+{"content": "Comment créer une fonction en Python ?"}
+{"content": "En Python, on utilise le mot-clé def pour définir une fonction."}
+{"content": "Qu'est-ce qu'un paramètre ?"}
+{"content": "Un paramètre est une variable définie dans la déclaration d'une fonction."}
+{"content": "Qu'est-ce qu'un argument ?"}
+{"content": "Un argument est une valeur transmise à une fonction lors de son appel."}
+{"content": "À quoi sert return ?"}
+{"content": "Return permet de renvoyer une valeur depuis une fonction."}
+{"content": "Qu'est-ce qu'une fonction récursive ?"}
+{"content": "Une fonction récursive est une fonction qui s'appelle elle-même."}
+{"content": "Qu'est-ce qu'une classe ?"}
+{"content": "Une classe est un modèle permettant de créer des objets."}
+{"content": "Qu'est-ce qu'un objet ?"}
+{"content": "Un objet est une instance d'une classe."}
+{"content": "Qu'est-ce que la programmation orientée objet ?"}
+{"content": "La programmation orientée objet organise le code autour d'objets et de leurs comportements."}
+{"content": "Qu'est-ce que l'héritage ?"}
+{"content": "L'héritage permet à une classe de reprendre ou d'étendre les caractéristiques d'une autre classe."}
+{"content": "Qu'est-ce que l'encapsulation ?"}
+{"content": "L'encapsulation consiste à contrôler l'accès aux données et aux comportements d'un objet."}
+{"content": "Qu'est-ce que le polymorphisme ?"}
+{"content": "Le polymorphisme permet à différentes structures de fournir des comportements compatibles."}
+{"content": "Qu'est-ce qu'une bibliothèque de programmation ?"}
+{"content": "Une bibliothèque fournit des fonctionnalités réutilisables pour les développeurs."}
+{"content": "Qu'est-ce qu'un framework ?"}
+{"content": "Un framework fournit une structure et des outils pour développer des applications."}
+{"content": "Quelle est la différence entre une bibliothèque et un framework ?"}
+{"content": "Une bibliothèque est appelée par le code du développeur tandis qu'un framework impose souvent un cadre d'exécution ou d'organisation."}
+{"content": "Qu'est-ce qu'un bug ?"}
+{"content": "Un bug est un défaut qui provoque un comportement incorrect ou inattendu d'un logiciel."}
+{"content": "Mon code ne fonctionne pas."}
+{"content": "Comment corriger une erreur dans mon programme ?"}
+{"content": "Comment déboguer un programme ?"}
+{"content": "Le débogage consiste à rechercher, comprendre et corriger les problèmes d'un programme."}
+{"content": "Qu'est-ce qu'une erreur de syntaxe ?"}
+{"content": "Une erreur de syntaxe survient lorsque le code ne respecte pas les règles du langage."}
+{"content": "Qu'est-ce qu'une erreur logique ?"}
+{"content": "Une erreur logique survient lorsque le programme s'exécute mais produit un résultat incorrect."}
+{"content": "Qu'est-ce qu'une erreur d'exécution ?"}
+{"content": "Une erreur d'exécution survient pendant l'exécution du programme."}
+{"content": "Que signifie traceback en Python ?"}
+{"content": "Un traceback décrit la chaîne d'appels et les informations associées à une erreur."}
+{"content": "Comment afficher une variable en Python ?"}
+{"content": "On peut utiliser print pour afficher une valeur en Python."}
+{"content": "À quoi sert print ?"}
+{"content": "Print affiche des informations dans la sortie du programme."}
+{"content": "À quoi sert input en Python ?"}
+{"content": "Input permet de récupérer une saisie textuelle de l'utilisateur."}
+{"content": "Comment convertir une chaîne en entier ?"}
+{"content": "En Python, la fonction int permet de convertir une valeur compatible en entier."}
+{"content": "Comment convertir un nombre en texte ?"}
+{"content": "En Python, la fonction str permet de convertir une valeur en chaîne de caractères."}
+{"content": "Comment vérifier le type d'une variable ?"}
+{"content": "En Python, la fonction type permet d'obtenir le type d'un objet."}
+{"content": "Qu'est-ce qu'un opérateur ?"}
+{"content": "Un opérateur permet d'effectuer une opération sur une ou plusieurs valeurs."}
+{"content": "Quels sont les opérateurs arithmétiques ?"}
+{"content": "Les opérateurs arithmétiques comprennent l'addition, la soustraction, la multiplication, la division et d'autres opérations numériques."}
+{"content": "Qu'est-ce qu'un opérateur logique ?"}
+{"content": "Un opérateur logique combine ou inverse des conditions booléennes."}
+{"content": "Qu'est-ce qu'une API ?"}
+{"content": "Une API définit un moyen pour des logiciels de communiquer entre eux."}
+{"content": "Comment fonctionne une API REST ?"}
+{"content": "Une API REST expose généralement des ressources accessibles via des requêtes HTTP."}
+{"content": "Qu'est-ce que HTTP ?"}
+{"content": "HTTP est un protocole utilisé pour échanger des données sur le web."}
+{"content": "Quelle est la différence entre HTTP et HTTPS ?"}
+{"content": "HTTPS sécurise les échanges HTTP grâce au chiffrement TLS."}
+{"content": "Qu'est-ce qu'une requête GET ?"}
+{"content": "GET est une méthode HTTP utilisée pour récupérer des ressources."}
+{"content": "Qu'est-ce qu'une requête POST ?"}
+{"content": "POST est une méthode HTTP souvent utilisée pour transmettre des données afin de créer ou traiter une ressource."}
+{"content": "Qu'est-ce qu'une requête PUT ?"}
+{"content": "PUT est une méthode HTTP souvent utilisée pour remplacer une ressource."}
+{"content": "Qu'est-ce qu'une requête DELETE ?"}
+{"content": "DELETE est une méthode HTTP utilisée pour demander la suppression d'une ressource."}
+{"content": "Qu'est-ce que JSON ?"}
+{"content": "JSON est un format textuel léger utilisé pour structurer et échanger des données."}
+{"content": "Comment écrire un objet JSON ?"}
+{"content": "Un objet JSON utilise des clés et des valeurs entre accolades."}
+{"content": "Qu'est-ce qu'une base de données ?"}
+{"content": "Une base de données permet de stocker, organiser et récupérer des informations."}
+{"content": "Qu'est-ce qu'une base de données relationnelle ?"}
+{"content": "Une base de données relationnelle organise les données dans des tables reliées entre elles."}
+{"content": "Qu'est-ce qu'une table SQL ?"}
+{"content": "Une table SQL contient des données organisées en lignes et en colonnes."}
+{"content": "Comment sélectionner des données en SQL ?"}
+{"content": "La commande SELECT permet de récupérer des données dans une base SQL."}
+{"content": "À quoi sert WHERE en SQL ?"}
+{"content": "WHERE permet de filtrer les lignes selon une condition."}
+{"content": "À quoi sert ORDER BY ?"}
+{"content": "ORDER BY permet de trier les résultats d'une requête."}
+{"content": "À quoi sert GROUP BY ?"}
+{"content": "GROUP BY regroupe les lignes selon une ou plusieurs colonnes."}
+{"content": "Qu'est-ce qu'une jointure SQL ?"}
+{"content": "Une jointure permet de combiner des données provenant de plusieurs tables."}
+{"content": "Qu'est-ce qu'une clé primaire ?"}
+{"content": "Une clé primaire identifie de manière unique une ligne d'une table."}
+{"content": "Qu'est-ce qu'une clé étrangère ?"}
+{"content": "Une clé étrangère établit une relation entre des tables."}
+{"content": "Qu'est-ce que Git ?"}
+{"content": "Git est un système de gestion de versions distribué."}
+{"content": "À quoi sert GitHub ?"}
+{"content": "GitHub permet notamment d'héberger des dépôts Git et de collaborer sur des projets."}
+{"content": "Qu'est-ce qu'un commit ?"}
+{"content": "Un commit enregistre un ensemble de changements dans l'historique Git."}
+{"content": "Comment créer un commit ?"}
+{"content": "On peut enregistrer des modifications avec git commit après avoir préparé les fichiers."}
+{"content": "Qu'est-ce qu'une branche Git ?"}
+{"content": "Une branche Git permet de développer des changements séparément."}
+{"content": "Comment créer une branche ?"}
+{"content": "La commande git branch permet de créer une branche."}
+{"content": "Qu'est-ce qu'un merge ?"}
+{"content": "Un merge permet de réunir des changements provenant de différentes branches."}
+{"content": "Qu'est-ce qu'un conflit Git ?"}
+{"content": "Un conflit Git survient lorsque des modifications concurrentes ne peuvent pas être fusionnées automatiquement."}
+{"content": "Comment cloner un dépôt Git ?"}
+{"content": "La commande git clone permet de copier un dépôt distant en local."}
+{"content": "Comment envoyer des changements sur GitHub ?"}
+{"content": "La commande git push permet d'envoyer des commits vers un dépôt distant."}
+{"content": "Qu'est-ce qu'un terminal ?"}
+{"content": "Un terminal permet d'interagir avec un système en utilisant des commandes textuelles."}
+{"content": "Qu'est-ce qu'une commande shell ?"}
+{"content": "Une commande shell permet d'effectuer une action dans un environnement de ligne de commande."}
+{"content": "Comment lister les fichiers dans un dossier ?"}
+{"content": "La commande ls est utilisée sur de nombreux systèmes Unix pour lister les fichiers."}
+{"content": "Comment changer de répertoire dans un terminal ?"}
+{"content": "La commande cd permet de changer de répertoire."}
+{"content": "Comment créer un dossier en ligne de commande ?"}
+{"content": "La commande mkdir permet de créer un répertoire."}
+{"content": "Comment supprimer un fichier en terminal ?"}
+{"content": "Il existe des commandes de suppression en ligne de commande, qui doivent être utilisées avec prudence."}
+{"content": "Qu'est-ce qu'un IDE ?"}
+{"content": "Un IDE est un environnement de développement intégré qui regroupe des outils de programmation."}
+{"content": "Qu'est-ce que Visual Studio Code ?"}
+{"content": "Visual Studio Code est un éditeur de code extensible."}
+{"content": "Qu'est-ce qu'un compilateur ?"}
+{"content": "Un compilateur transforme un programme d'un langage source vers une autre représentation, souvent du code machine."}
+{"content": "Qu'est-ce qu'un interpréteur ?"}
+{"content": "Un interpréteur exécute ou traite un programme à partir de son code ou d'une représentation intermédiaire."}
+{"content": "Quelle est la différence entre un compilateur et un interpréteur ?"}
+{"content": "Un compilateur traduit généralement le programme avant son exécution tandis qu'un interpréteur exécute ou traite les instructions au cours de l'exécution."}
+{"content": "Qu'est-ce qu'un algorithme ?"}
+{"content": "Un algorithme est une suite d'étapes permettant de résoudre un problème."}
+{"content": "Qu'est-ce que la complexité algorithmique ?"}
+{"content": "La complexité algorithmique décrit l'évolution des ressources nécessaires en fonction de la taille des données."}
+{"content": "Qu'est-ce que la notation Big O ?"}
+{"content": "La notation Big O exprime une estimation asymptotique de la croissance des coûts d'un algorithme."}
+{"content": "Qu'est-ce qu'une structure de données ?"}
+{"content": "Une structure de données organise les informations pour faciliter leur manipulation."}
+{"content": "Qu'est-ce qu'une pile ?"}
+{"content": "Une pile est une structure de données qui suit généralement le principe dernier entré, premier sorti."}
+{"content": "Qu'est-ce qu'une file ?"}
+{"content": "Une file est une structure de données qui suit généralement le principe premier entré, premier sorti."}
+{"content": "Qu'est-ce qu'un arbre binaire ?"}
+{"content": "Un arbre binaire est une structure où chaque nœud possède au maximum deux enfants."}
+{"content": "Qu'est-ce qu'un graphe ?"}
+{"content": "Un graphe est une structure composée de sommets et d'arêtes."}
+{"content": "Qu'est-ce qu'un tri ?"}
+{"content": "Un algorithme de tri organise les éléments selon un ordre donné."}
+{"content": "Qu'est-ce qu'une recherche binaire ?"}
+{"content": "La recherche binaire permet de rechercher efficacement un élément dans une séquence triée."}
+{"content": "Qu'est-ce qu'un développement frontend ?"}
+{"content": "Le frontend correspond à la partie d'une application avec laquelle l'utilisateur interagit directement."}
+{"content": "Qu'est-ce qu'un développement backend ?"}
+{"content": "Le backend gère notamment la logique serveur, les données et les services d'une application."}
+{"content": "Qu'est-ce qu'un full stack developer ?"}
+{"content": "Un développeur full stack travaille à la fois sur les aspects frontend et backend."}
+{"content": "Qu'est-ce que React ?"}
+{"content": "React est une bibliothèque JavaScript utilisée pour construire des interfaces utilisateur."}
+{"content": "Qu'est-ce que Vue.js ?"}
+{"content": "Vue.js est un framework JavaScript utilisé pour construire des interfaces web."}
+{"content": "Qu'est-ce qu'Angular ?"}
+{"content": "Angular est un framework utilisé pour développer des applications web."}
+{"content": "Qu'est-ce que Node.js ?"}
+{"content": "Node.js permet d'exécuter JavaScript en dehors d'un navigateur."}
+{"content": "Qu'est-ce que npm ?"}
+{"content": "npm est un gestionnaire de paquets couramment utilisé dans l'écosystème JavaScript."}
+{"content": "Qu'est-ce qu'un package ?"}
+{"content": "Un package est un ensemble de code ou de ressources distribué pour être réutilisé."}
+{"content": "Qu'est-ce que Docker ?"}
+{"content": "Docker permet de construire et d'exécuter des applications dans des conteneurs."}
+{"content": "Qu'est-ce qu'un conteneur ?"}
+{"content": "Un conteneur isole une application et une partie de son environnement d'exécution."}
+{"content": "Qu'est-ce que Linux ?"}
+{"content": "Linux est un noyau utilisé par de nombreux systèmes d'exploitation."}
+{"content": "Qu'est-ce qu'une variable d'environnement ?"}
+{"content": "Une variable d'environnement permet de configurer un programme à partir de son environnement d'exécution."}
+{"content": "Qu'est-ce que la cybersécurité ?"}
+{"content": "La cybersécurité vise à protéger les systèmes, les réseaux et les données contre les menaces."}
+{"content": "Qu'est-ce qu'une faille de sécurité ?"}
+{"content": "Une faille de sécurité est une faiblesse susceptible d'être exploitée."}
+{"content": "Qu'est-ce qu'une injection SQL ?"}
+{"content": "Une injection SQL est une vulnérabilité pouvant permettre de manipuler des requêtes SQL à partir d'entrées non sécurisées."}
+{"content": "Comment protéger une application web ?"}
+{"content": "Il faut notamment valider les entrées, contrôler les accès, utiliser des protections adaptées et maintenir les dépendances à jour."}
+{"content": "Qu'est-ce que l'authentification ?"}
+{"content": "L'authentification permet de vérifier l'identité d'un utilisateur ou d'un système."}
+{"content": "Qu'est-ce que l'autorisation ?"}
+{"content": "L'autorisation détermine quelles actions une identité peut effectuer."}
+{"content": "Qu'est-ce qu'un mot de passe sécurisé ?"}
+{"content": "Un mot de passe sécurisé est suffisamment long, unique et difficile à deviner."}
+{"content": "Qu'est-ce que le chiffrement ?"}
+{"content": "Le chiffrement transforme des données afin qu'elles ne soient lisibles qu'avec les moyens de déchiffrement appropriés."}
+{"content": "Qu'est-ce qu'une IA en programmation ?"}
+{"content": "Une intelligence artificielle peut analyser des données, générer des résultats ou automatiser certaines tâches."}
+{"content": "Qu'est-ce que le machine learning ?"}
+{"content": "Le machine learning permet à des modèles d'apprendre des motifs à partir de données."}
+{"content": "Qu'est-ce qu'un réseau neuronal ?"}
+{"content": "Un réseau neuronal est un modèle composé de structures de calcul inspirées de manière abstraite des neurones biologiques."}
+{"content": "Qu'est-ce qu'un dataset ?"}
+{"content": "Un dataset est un ensemble de données utilisé pour analyser, tester ou entraîner un modèle."}
+{"content": "Comment entraîner une IA ?"}
+{"content": "L'entraînement d'une IA consiste généralement à ajuster les paramètres d'un modèle à partir de données et d'un objectif."}
+{"content": "Qu'est-ce qu'un token en IA ?"}
+{"content": "Un token est une unité de texte utilisée par un modèle de langage pour traiter des données."}
+{"content": "Qu'est-ce qu'un modèle de langage ?"}
+{"content": "Un modèle de langage apprend des régularités linguistiques afin de prédire ou générer du texte."}
+{"content": "Qu'est-ce que le prompt engineering ?"}
+{"content": "Le prompt engineering consiste à formuler des instructions pour guider les réponses d'un modèle."}
+{"content": "Comment améliorer un code ?"}
+{"content": "On peut améliorer un code en le rendant plus lisible, maintenable, testé et efficace."}
+{"content": "Qu'est-ce que le refactoring ?"}
+{"content": "Le refactoring consiste à améliorer la structure du code sans changer son comportement attendu."}
+{"content": "Qu'est-ce qu'un test unitaire ?"}
+{"content": "Un test unitaire vérifie le comportement d'une petite partie isolée du programme."}
+{"content": "Qu'est-ce qu'un test d'intégration ?"}
+{"content": "Un test d'intégration vérifie le fonctionnement de plusieurs composants ensemble."}
+{"content": "Pourquoi faut-il tester son code ?"}
+{"content": "Les tests permettent de détecter les régressions et de vérifier le comportement attendu du programme."}
+{"content": "Qu'est-ce que la documentation ?"}
+{"content": "La documentation explique le fonctionnement, l'utilisation et parfois l'architecture d'un logiciel."}
+{"content": "Comment commenter du code ?"}
+{"content": "Les commentaires doivent expliquer les choix ou les éléments difficiles à comprendre plutôt que répéter le code."}
+{"content": "Qu'est-ce qu'une convention de nommage ?"}
+{"content": "Une convention de nommage définit la manière de nommer les variables, fonctions, classes et autres éléments."}
+{"content": "Qu'est-ce que camelCase ?"}
+{"content": "camelCase utilise des mots collés avec une majuscule au début des mots suivants."}
+{"content": "Qu'est-ce que snake_case ?"}
+{"content": "snake_case sépare les mots par des underscores."}
+{"content": "Qu'est-ce que PascalCase ?"}
+{"content": "PascalCase commence chaque mot par une majuscule."}
+{"content": "Pourquoi mon programme est-il lent ?"}
+{"content": "Un programme peut être lent à cause de son algorithme, de ses entrées, de ses accès aux données ou de son environnement."}
+{"content": "Comment optimiser un programme ?"}
+{"content": "Il est préférable de mesurer les performances avant de choisir une optimisation."}
+{"content": "Qu'est-ce que la mémoire vive ?"}
+{"content": "La mémoire vive stocke temporairement les données utilisées par un système en fonctionnement."}
+{"content": "Qu'est-ce qu'une fuite mémoire ?"}
+{"content": "Une fuite mémoire survient lorsque des ressources mémoire ne sont pas libérées ou deviennent inutilisables alors qu'elles ne sont plus nécessaires."}
+{"content": "Qu'est-ce qu'un thread ?"}
+{"content": "Un thread est un flux d'exécution au sein d'un processus."}
+{"content": "Qu'est-ce que la programmation asynchrone ?"}
+{"content": "La programmation asynchrone permet de gérer des opérations qui ne nécessitent pas de bloquer immédiatement l'exécution."}
+{"content": "Qu'est-ce qu'une promesse en JavaScript ?"}
+{"content": "Une promesse représente le résultat futur d'une opération asynchrone."}
+{"content": "À quoi sert async et await ?"}
+{"content": "Async et await simplifient l'écriture et la lecture du code asynchrone."}
+{"content": "Qu'est-ce qu'un callback ?"}
+{"content": "Un callback est une fonction passée à une autre fonction pour être appelée ultérieurement."}
+{"content": "Qu'est-ce qu'un événement en JavaScript ?"}
+{"content": "Un événement représente une action ou une occurrence à laquelle un programme peut réagir."}
+{"content": "Qu'est-ce que le DOM ?"}
+{"content": "Le DOM représente la structure d'un document web sous forme d'objets manipulables."}
+{"content": "Comment modifier le texte d'une page web avec JavaScript ?"}
+{"content": "JavaScript peut modifier le contenu d'un élément du DOM."}
+{"content": "Comment créer un bouton en HTML ?"}
+{"content": "On peut créer un bouton HTML avec l'élément button."}
+{"content": "Comment ajouter un événement au bouton ?"}
+{"content": "JavaScript permet d'ajouter un gestionnaire d'événement à un bouton."}
+{"content": "Qu'est-ce que responsive design ?"}
+{"content": "Le responsive design adapte l'interface à différentes tailles d'écran."}
+{"content": "Qu'est-ce que Flexbox ?"}
+{"content": "Flexbox est un système CSS de mise en page pour organiser les éléments dans une dimension."}
+{"content": "Qu'est-ce que CSS Grid ?"}
+{"content": "CSS Grid est un système de mise en page permettant d'organiser les éléments dans une grille bidimensionnelle."}
+{"content": "Qu'est-ce qu'une propriété CSS ?"}
+{"content": "Une propriété CSS définit un aspect du style d'un élément."}
+{"content": "Qu'est-ce qu'un sélecteur CSS ?"}
+{"content": "Un sélecteur CSS identifie les éléments auxquels des règles de style doivent s'appliquer."}
+{"content": "Qu'est-ce qu'un serveur ?"}
+{"content": "Un serveur fournit des services ou des ressources à d'autres systèmes."}
+{"content": "Qu'est-ce qu'un client ?"}
+{"content": "Un client utilise les services ou les ressources d'un serveur."}
+{"content": "Qu'est-ce qu'un hébergement web ?"}
+{"content": "L'hébergement web permet de rendre un site ou une application accessible depuis un réseau."}
+{"content": "Qu'est-ce qu'un nom de domaine ?"}
+{"content": "Un nom de domaine est une adresse lisible associée à des ressources sur Internet."}
+{"content": "Qu'est-ce que le DNS ?"}
+{"content": "Le DNS permet de traduire des noms de domaine en informations nécessaires à la connexion."}
+{"content": "Qu'est-ce qu'un port réseau ?"}
+{"content": "Un port réseau identifie un point de communication associé à un service sur un système."}
+{"content": "Qu'est-ce que localhost ?"}
+{"content": "Localhost désigne généralement le système local."}
+{"content": "Qu'est-ce que le développement logiciel ?"}
+{"content": "Le développement logiciel comprend la conception, la réalisation, les tests, la maintenance et l'évolution des logiciels."}
+{"content": "Je cherche une idée de projet informatique."}
+{"content": "Comment créer un site web ?"}
+{"content": "Comment développer une application mobile ?"}
+{"content": "Comment créer un jeu vidéo ?"}
+{"content": "Comment créer un bot Discord ?"}
+{"content": "Comment automatiser une tâche avec Python ?"}
+{"content": "Comment créer un programme de gestion de fichiers ?"}
+{"content": "Comment créer une calculatrice en programmation ?"}
+{"content": "Comment créer un système de connexion ?"}
+{"content": "Comment créer une base de données pour un projet ?"}
+{"content": "Comment apprendre à utiliser Git ?"}
+{"content": "Comment apprendre JavaScript ?"}
+{"content": "Comment apprendre Python efficacement ?"}
+{"content": "Comment progresser en algorithmique ?"}
+{"content": "Je veux pratiquer la programmation."}
+{"content": "Donne-moi un exercice de programmation."}
+{"content": "Peux-tu analyser mon code ?"}
+{"content": "Peux-tu corriger mon erreur ?"}
+{"content": "Peux-tu expliquer ce code ligne par ligne ?"}
+{"content": "Peux-tu simplifier cette fonction ?"}
+{"content": "Peux-tu améliorer la lisibilité de ce programme ?"}
+{"content": "Peux-tu convertir ce code en Python ?"}
+{"content": "Peux-tu convertir ce code en JavaScript ?"}
+{"content": "Peux-tu écrire un exemple de code ?"}
+{"content": "Peux-tu me donner une solution plus efficace ?"}
+{"content": "Peux-tu me montrer comment fonctionne cette boucle ?"}
+{"content": "Peux-tu expliquer cette erreur ?"}
+{"content": "Peux-tu me montrer un exemple avec une classe ?"}
+{"content": "Peux-tu m'expliquer les fonctions ?"}
+{"content": "Peux-tu m'aider à créer un projet ?"}
+{"content": "Je ne comprends pas ce code."}
+{"content": "Je ne comprends pas cette erreur."}
+{"content": "Je veux améliorer mes compétences en programmation."}
+{"content": "Je voudrais devenir développeur."}
+{"content": "La programmation me passionne."}
+{"content": "J'aime créer des applications."}
+{"content": "J'aime résoudre des problèmes avec du code."}
+{"content": "Je veux créer mon propre logiciel."}
+{"content": "Je veux créer une intelligence artificielle."}
+{"content": "Je veux automatiser mon ordinateur."}
+{"content": "Je veux apprendre le développement web."}
+{"content": "Je veux apprendre le développement backend."}
+{"content": "Je veux apprendre le développement frontend."}
+{"content": "Je veux apprendre à créer des jeux vidéo."}
+{"content": "Je veux comprendre les bases de données."}
+{"content": "Je veux apprendre la cybersécurité."}
+{"content": "Je veux apprendre Linux."}
+{"content": "Je veux comprendre comment fonctionne un ordinateur."}
+{"content": "Je veux apprendre à écrire du code propre."}
+{"content": "Je veux apprendre à corriger mes bugs."}
+{"content": "Je veux savoir comment fonctionne Internet."}
+{"content": "Je veux comprendre les API."}
+{"content": "Je veux apprendre à utiliser GitHub."}
+{"content": "Je veux apprendre à tester mes programmes."}
+{"content": "Je veux créer un projet de A à Z."}
