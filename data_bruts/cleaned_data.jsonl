@@ -3236,3 +3236,1286 @@
 {"content": "Je veux apprendre à utiliser GitHub."}
 {"content": "Je veux apprendre à tester mes programmes."}
 {"content": "Je veux créer un projet de A à Z."}
+{"content": "Donne un exemple de un bug."}
+{"content": "cp copie des fichiers ou répertoires selon les options."}
+{"content": "Un pointeur contient une adresse mémoire ou une valeur de pointeur définie par le langage."}
+{"content": "Explique une authentification."}
+{"content": "Décris une API REST."}
+{"content": "Je débute en CSS, comment changer la couleur de fond ?"}
+{"content": "Explique-moi refactoring simplement."}
+{"content": "Explique une documentation."}
+{"content": "Résume une migration."}
+{"content": "Que fait env ?"}
+{"content": "git fetch récupère les informations et commits du dépôt distant sans les intégrer directement à la branche courante."}
+{"content": "Comment créer une liste en Python ?"}
+{"content": "Je rencontre ce problème en programmation : Pourquoi mon index dépasse-t-il les limites ?"}
+{"content": "Qu'est-ce que commit ?"}
+{"content": "Qu'est-ce que l'observabilité ?"}
+{"content": "Explique comment configurer un environnement virtuel."}
+{"content": "Peux-tu expliquer comment intégrer JavaScript ?"}
+{"content": "Boucle : Une boucle permet de répéter des instructions selon une condition ou sur une séquence."}
+{"content": "Qu'est-ce qu'une référence en Rust ?"}
+{"content": "Qu'est-ce qu'une injection de commande ?"}
+{"content": "Je débute en JavaScript, comment écouter un clic ?"}
+{"content": "Comment lire un message d'erreur ?"}
+{"content": "Donne un exemple de un fichier JSON."}
+{"content": "Qu'est-ce que machine learning ?"}
+{"content": "Chiffrement : Le chiffrement transforme des données afin de les rendre illisibles sans moyen de déchiffrement approprié."}
+{"content": "Résume un conteneur Docker."}
+{"content": "Dataset : Un dataset est un ensemble de données utilisé pour l'analyse, les tests ou l'entraînement."}
+{"content": "Montre-moi une promesse JavaScript."}
+{"content": "Que fait npx ?"}
+{"content": "On peut utiliser addEventListener('click', callback)."}
+{"content": "Comment savoir si mon code est assez performant ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment détecter un problème de dépendance ?"}
+{"content": "Explique un pipeline CI/CD."}
+{"content": "Je débute en Java, qu'est-ce qu'une ArrayList ?"}
+{"content": "En tant qu'assistant de programmation, convertis le pseudo-code en Python."}
+{"content": "Donne un exemple de un environnement virtuel."}
+{"content": "À quoi sert git stash ?"}
+{"content": "Explique un bug."}
+{"content": "Explique-moi framework simplement."}
+{"content": "Peux-tu approfondir ? Qu'est-ce que CORS ?"}
+{"content": "Explique une base de données."}
+{"content": "Qu'est-ce qu'un destructeur ?"}
+{"content": "En tant qu'assistant de programmation, explique ce que fait cette commande terminal."}
+{"content": "En tant qu'assistant de programmation, convertis cette logique en pseudo-code."}
+{"content": "Mon script fonctionne sur mon ordinateur mais pas sur un autre."}
+{"content": "Donne un exemple de un conteneur Docker."}
+{"content": "En tant qu'assistant de programmation, propose une structure de fichiers pour ce projet."}
+{"content": "Je rencontre ce problème en programmation : Mon programme plante lorsque l'utilisateur saisit du texte inattendu."}
+{"content": "Branche : Une branche permet de travailler sur des changements séparément."}
+{"content": "Comment faire un petit projet pour progresser ?"}
+{"content": "Décris un algorithme de tri."}
+{"content": "Résume une promesse JavaScript."}
+{"content": "Donne-moi un exemple simple en CSS : Qu'est-ce qu'une media query ?"}
+{"content": "Qu'est-ce qu'une référence ?"}
+{"content": "Explique une classe."}
+{"content": "Peux-tu expliquer sans utiliser trop de jargon ?"}
+{"content": "En tant qu'assistant de programmation, explique comment lancer ce projet localement."}
+{"content": "Comment contribuer à un projet open source ?"}
+{"content": "Je ne sais pas quel langage choisir."}
+{"content": "Donne un exemple de une base de données."}
+{"content": "Explique ce que fait cette commande terminal."}
+{"content": "Propose des noms de variables plus clairs."}
+{"content": "Autorisation : L'autorisation détermine quelles actions une identité peut effectuer."}
+{"content": "Explique-moi base de données simplement."}
+{"content": "Classe : Une classe définit une structure et des comportements qui peuvent être utilisés pour créer des objets."}
+{"content": "Pourquoi utiliser const ?"}
+{"content": "Explique-moi variable simplement."}
+{"content": "Explique une dépendance."}
+{"content": "Elles rendent la structure plus claire et améliorent l'accessibilité et la compréhension du document."}
+{"content": "Que fait cat ?"}
+{"content": "Montre-moi un module."}
+{"content": "Donne-moi un exemple simple en SQL : Qu'est-ce qu'une clé étrangère ?"}
+{"content": "Qu'est-ce que la sauvegarde ?"}
+{"content": "Un dataset est un ensemble de données utilisé pour l'analyse, les tests ou l'entraînement."}
+{"content": "Le polymorphisme permet d'utiliser des objets différents via une interface ou un comportement commun."}
+{"content": "Comment demander à une IA de corriger un bug ?"}
+{"content": "Donne-moi un exemple simple en CSS : À quoi sert CSS ?"}
+{"content": "Montre-moi une interface utilisateur."}
+{"content": "En tant qu'assistant de programmation, trouve les bugs potentiels dans ce code."}
+{"content": "Aide-moi à comprendre un fichier JSON."}
+{"content": "Donne-moi un exemple simple en PHP : Comment se connecter à une base de données ?"}
+{"content": "Je cherche un langage pour créer un site web."}
+{"content": "Qu'est-ce que encapsulation ?"}
+{"content": "Qu'est-ce que exception ?"}
+{"content": "À quoi sert git switch ?"}
+{"content": "Résume un framework."}
+{"content": "Je débute en PHP, comment déclarer une fonction en PHP ?"}
+{"content": "Résume une base de données."}
+{"content": "Donne-moi un exemple simple en Java : Comment déclarer une classe en Java ?"}
+{"content": "Donne-moi un exemple simple en JavaScript : À quoi servent async et await ?"}
+{"content": "touch crée généralement un fichier vide ou met à jour ses dates."}
+{"content": "À quoi sert GROUP BY ?"}
+{"content": "Comment filtrer une requête SQL ?"}
+{"content": "En tant qu'assistant de programmation, propose une architecture pour cette application."}
+{"content": "mv déplace ou renomme des fichiers et répertoires."}
+{"content": "Peux-tu expliquer comment convertir un texte en nombre ?"}
+{"content": "Option représente une valeur présente ou absente."}
+{"content": "Donne-moi un exemple simple en PHP : Comment afficher du texte en PHP ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Pourquoi mon index dépasse-t-il les limites ?"}
+{"content": "Je débute en Python, comment parcourir une liste en Python ?"}
+{"content": "Explique un algorithme de tri."}
+{"content": "Je ne comprends pas : Comment renommer une branche ?"}
+{"content": "Décris un pipeline CI/CD."}
+{"content": "Donne-moi un exemple simple en Python : Comment installer un paquet Python ?"}
+{"content": "Je rencontre ce problème en programmation : Mon programme affiche une erreur de syntaxe, comment la trouver ?"}
+{"content": "Explique-moi interpréteur simplement."}
+{"content": "Peux-tu expliquer comment parcourir un tableau ?"}
+{"content": "Explique-moi algorithme simplement."}
+{"content": "Un algorithme est une suite d'étapes précises pour résoudre un problème."}
+{"content": "Une code review consiste à examiner des changements pour améliorer la qualité et partager les connaissances."}
+{"content": "Je débute en CSS, comment changer la couleur du texte ?"}
+{"content": "Explique un test unitaire."}
+{"content": "Montre-moi une base de données."}
+{"content": "Je débute en SQL, comment trier les résultats SQL ?"}
+{"content": "Qu'est-ce que autorisation ?"}
+{"content": "Peux-tu expliquer comment créer un dictionnaire en Python ?"}
+{"content": "Aide-moi à comprendre une authentification."}
+{"content": "Récursivité : La récursivité consiste à résoudre un problème en appelant une fonction sur des sous-problèmes."}
+{"content": "Peux-tu vérifier ma solution ?"}
+{"content": "Je débute en JavaScript, comment sélectionner un élément du DOM ?"}
+{"content": "Qu'est-ce qu'un enum en Rust ?"}
+{"content": "Un destructeur est appelé lors de la destruction d'un objet selon sa durée de vie."}
+{"content": "On utilise fn."}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'une file de messages ?"}
+{"content": "Une interface définit un contrat que des classes peuvent implémenter."}
+{"content": "Je rencontre ce problème en programmation : Une variable semble avoir la mauvaise valeur."}
+{"content": "On utilise ul ou ol avec des éléments li."}
+{"content": "Décris une interface utilisateur."}
+{"content": "On peut utiliser foreach."}
+{"content": "Trouve les bugs potentiels dans ce code."}
+{"content": "Décris un framework."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment éviter les effets de bord ?"}
+{"content": "tail affiche la fin d'un fichier."}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'une architecture monolithique ?"}
+{"content": "Montre-moi un algorithme de tri."}
+{"content": "Comment ajouter de l'espace extérieur ?"}
+{"content": "On utilise padding."}
+{"content": "Une sauvegarde est une copie permettant de restaurer des données en cas de perte ou de corruption."}
+{"content": "Donne-moi un exemple simple en C++ : Comment inclure une bibliothèque ?"}
+{"content": "Aide-moi à comprendre un bug."}
+{"content": "Explique comment installer les dépendances."}
+{"content": "Composer est un gestionnaire de dépendances pour PHP."}
+{"content": "Comment organiser les tâches d'un projet ?"}
+{"content": "Comment écrire une fonction en JavaScript ?"}
+{"content": "Qu'est-ce que responsive design ?"}
+{"content": "Donne-moi un exemple simple en JavaScript : Comment créer un tableau ?"}
+{"content": "En tant qu'assistant de programmation, rédige une documentation technique courte."}
+{"content": "Je ne comprends pas : À quoi sert git add ?"}
+{"content": "Framework : Un framework fournit une structure et des outils pour développer une application."}
+{"content": "Peux-tu expliquer comment importer un module en Python ?"}
+{"content": "Montre-moi une recherche binaire."}
+{"content": "Décris une transaction SQL."}
+{"content": "Résume un test d'intégration."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment éviter de répéter le même code ?"}
+{"content": "Je débute en Rust, à quoi sert cargo ?"}
+{"content": "On peut utiliser une boucle for, par exemple for valeur in valeurs:"}
+{"content": "Peux-tu approfondir ? Pourquoi tester la restauration d'une sauvegarde ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'une dépendance ?"}
+{"content": "Résume une API REST."}
+{"content": "Explique ce code ligne par ligne."}
+{"content": "Comment créer un titre ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Mon programme affiche une erreur de syntaxe, comment la trouver ?"}
+{"content": "cat affiche ou concatène le contenu de fichiers."}
+{"content": "Qu'est-ce que classe ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'une transaction SQL ?"}
+{"content": "Explique-moi HTTPS simplement."}
+{"content": "Aide-moi à comprendre un tableau."}
+{"content": "Que fait npm install ?"}
+{"content": "Résume une variable."}
+{"content": "Peux-tu expliquer comment compiler un fichier Java ?"}
+{"content": "HTTP est un protocole utilisé pour échanger des données sur le web."}
+{"content": "Le débogage consiste à rechercher, comprendre et corriger les défauts d'un programme."}
+{"content": "Fonction : Une fonction est un bloc de code réutilisable qui peut recevoir des paramètres et renvoyer un résultat."}
+{"content": "Aide-moi à comprendre un test unitaire."}
+{"content": "Décris une base de données."}
+{"content": "Donne-moi un exemple simple en Java : Qu'est-ce qu'une ArrayList ?"}
+{"content": "Montre-moi une branche Git."}
+{"content": "Peux-tu expliquer comment lire un fichier en Python ?"}
+{"content": "Peux-tu expliquer comment déclarer une classe en Java ?"}
+{"content": "Une promesse représente le résultat futur d'une opération asynchrone."}
+{"content": "À quoi sert git log ?"}
+{"content": "Peux-tu expliquer comment écrire une fonction en JavaScript ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'une session ?"}
+{"content": "Je débute en Python, comment définir une fonction en Python ?"}
+{"content": "Résume un environnement virtuel."}
+{"content": "Donne-moi un exemple simple en Rust : Qu'est-ce que Option en Rust ?"}
+{"content": "Mon code est presque terminé."}
+{"content": "On peut utiliser for, for...of ou des méthodes comme forEach()."}
+{"content": "Une transaction regroupe des opérations qui doivent être traitées comme un ensemble cohérent."}
+{"content": "Comment déclarer une variable en PHP ?"}
+{"content": "HTTPS protège les échanges HTTP grâce au chiffrement TLS."}
+{"content": "Comment exécuter des tests Rust ?"}
+{"content": "Qu'est-ce que Big O ?"}
+{"content": "En tant qu'assistant de programmation, ajoute une gestion d'erreurs appropriée."}
+{"content": "Donne-moi un exemple simple en PHP : Comment déclarer une classe en PHP ?"}
+{"content": "Donne un exemple de un tableau."}
+{"content": "Je débute en HTML, comment créer un titre ?"}
+{"content": "Je débute en Java, comment gérer les exceptions Java ?"}
+{"content": "Qu'est-ce que bibliothèque ?"}
+{"content": "Qu'est-ce qu'un pipeline ?"}
+{"content": "Test unitaire : Un test unitaire vérifie le comportement d'une petite partie isolée du programme."}
+{"content": "En tant qu'assistant de programmation, explique les compromis de cette solution."}
+{"content": "Je ne comprends pas : Comment vérifier la branche actuelle ?"}
+{"content": "Décris une dépendance."}
+{"content": "Une condition permet au programme de choisir un chemin d'exécution."}
+{"content": "Explique-moi classe simplement."}
+{"content": "Explique une requête SQL."}
+{"content": "Montre-moi une boucle."}
+{"content": "Le frontend correspond à la partie d'une application avec laquelle l'utilisateur interagit."}
+{"content": "Qu'est-ce que polymorphisme ?"}
+{"content": "Je suis débutant en programmation."}
+{"content": "Décris un cache."}
+{"content": "On peut utiliser pip, par exemple python -m pip install nom_du_paquet."}
+{"content": "GROUP BY regroupe les lignes selon une ou plusieurs colonnes."}
+{"content": "Explique-moi API simplement."}
+{"content": "Comment améliorer la qualité de mon code ?"}
+{"content": "Décris un objet."}
+{"content": "Donne-moi un exemple simple en Rust : Qu'est-ce qu'un borrow en Rust ?"}
+{"content": "Comment centrer avec Flexbox ?"}
+{"content": "Je veux publier mon projet."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment découper un gros fichier en modules ?"}
+{"content": "Comment gérer les fichiers de configuration ?"}
+{"content": "Je rencontre ce problème en programmation : Comment écrire un bug report utile ?"}
+{"content": "Que fait chmod ?"}
+{"content": "Mon programme plante quand l'entrée est vide."}
+{"content": "À quoi sert git push ?"}
+{"content": "Une référence est un alias pour un objet existant."}
+{"content": "Comment sélectionner un élément du DOM ?"}
+{"content": "Je veux construire une API."}
+{"content": "En tant qu'assistant de programmation, vérifie les risques de sécurité de ce code."}
+{"content": "Un constructeur initialise une instance lors de sa création."}
+{"content": "Montre-moi une migration."}
+{"content": "Une exception représente un événement qui interrompt ou modifie le déroulement normal d'un programme."}
+{"content": "Peux-tu expliquer comment modifier des données SQL ?"}
+{"content": "Je débute en HTML, comment afficher une image ?"}
+{"content": "Résume une interface utilisateur."}
+{"content": "Explique un webhook."}
+{"content": "Qu'est-ce qu'une clé étrangère ?"}
+{"content": "Pourquoi une condition ne semble-t-elle jamais vraie ?"}
+{"content": "Comment écrire une issue utile ?"}
+{"content": "Explique un formulaire HTML."}
+{"content": "Donne un exemple de un algorithme de tri."}
+{"content": "Que fait docker build ?"}
+{"content": "Donne-moi un exemple simple en CSS : Comment centrer avec Flexbox ?"}
+{"content": "Comment écrire un bug report utile ?"}
+{"content": "Comment garder un projet maintenable ?"}
+{"content": "Elles aident à éviter les injections SQL en séparant les données de la requête."}
+{"content": "Je débute en C++, comment inclure une bibliothèque ?"}
+{"content": "Comment ajouter de l'espace intérieur ?"}
+{"content": "Peux-tu expliquer comment filtrer une requête SQL ?"}
+{"content": "Qu'est-ce que conteneur ?"}
+{"content": "Un compilateur transforme un code source en une autre représentation, souvent avant l'exécution."}
+{"content": "Je débute en Python, comment installer un paquet Python ?"}
+{"content": "Comment récupérer des données SQL ?"}
+{"content": "Je débute en SQL, comment modifier des données SQL ?"}
+{"content": "Aide-moi à comprendre une fonction."}
+{"content": "La surveillance observe le fonctionnement, les performances et la disponibilité d'une application."}
+{"content": "Donne-moi un exemple simple en SQL : Comment récupérer des données SQL ?"}
+{"content": "pwd affiche le répertoire courant dans de nombreux shells Unix."}
+{"content": "Que fait head ?"}
+{"content": "Le chiffrement transforme des données afin de les rendre illisibles sans moyen de déchiffrement approprié."}
+{"content": "Donne un exemple de une branche Git."}
+{"content": "Comment compiler un fichier Java ?"}
+{"content": "Que fait docker ps ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment isoler la partie du code qui provoque un bug ?"}
+{"content": "Résume un commit Git."}
+{"content": "Donne-moi un exemple simple en JavaScript : Comment écrire une fonction en JavaScript ?"}
+{"content": "En tant qu'assistant de programmation, explique comment configurer un environnement virtuel."}
+{"content": "Exception : Une exception représente un événement qui interrompt ou modifie le déroulement normal d'un programme."}
+{"content": "Un cache conserve temporairement des données pour réduire les coûts ou les délais d'accès."}
+{"content": "Je débute en SQL, comment récupérer des données SQL ?"}
+{"content": "On peut utiliser echo."}
+{"content": "À quoi sert git commit ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce que CSRF ?"}
+{"content": "Explique-moi condition simplement."}
+{"content": "Donne-moi un exemple simple en CSS : Comment sélectionner une classe CSS ?"}
+{"content": "Une réplique est une copie de données maintenue pour certains usages comme la disponibilité ou la lecture."}
+{"content": "Résume un pipeline CI/CD."}
+{"content": "On utilise le mot-clé def, suivi du nom, des paramètres et du corps de la fonction."}
+{"content": "Qu'est-ce que Flexbox ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment créer un exemple minimal reproductible ?"}
+{"content": "Je débute en Rust, qu'est-ce que le système d ownership en Rust ?"}
+{"content": "Qu'est-ce que CSS Grid ?"}
+{"content": "Explique-moi Flexbox simplement."}
+{"content": "Montre-moi un commit Git."}
+{"content": "Convertis le pseudo-code en Python."}
+{"content": "Comment vérifier la branche actuelle ?"}
+{"content": "HTML structure le contenu d'une page web."}
+{"content": "Je débute en CSS, comment sélectionner une classe CSS ?"}
+{"content": "Pourquoi verrouiller les versions de dépendances ?"}
+{"content": "Qu'est-ce que requête ?"}
+{"content": "Montre-moi une authentification."}
+{"content": "Un pipeline automatise des étapes telles que les tests, la construction et le déploiement."}
+{"content": "Je rencontre ce problème en programmation : Comment découper un gros fichier en modules ?"}
+{"content": "Je débute en HTML, pourquoi utiliser des balises sémantiques ?"}
+{"content": "Une base de données permet de stocker, organiser et récupérer des informations."}
+{"content": "Donne un exemple de une transaction SQL."}
+{"content": "Je rencontre ce problème en programmation : Comment détecter un problème de dépendance ?"}
+{"content": "Qu'est-ce qu'un code review ?"}
+{"content": "Explique-moi fonction simplement."}
+{"content": "Je débute en JavaScript, comment parcourir un tableau ?"}
+{"content": "Peux-tu expliquer comment créer un tableau ?"}
+{"content": "Comment repérer une variable inutilisée ?"}
+{"content": "Explique-moi encapsulation simplement."}
+{"content": "Aide-moi à comprendre une promesse JavaScript."}
+{"content": "Peux-tu expliquer comment définir une fonction en C++ ?"}
+{"content": "Qu'est-ce que XSS ?"}
+{"content": "Peux-tu expliquer comment parcourir une liste en Python ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un index SQL ?"}
+{"content": "Un monorepo rassemble plusieurs projets ou composants dans un même dépôt."}
+{"content": "Ownership est un système de gestion des valeurs et de leur durée de vie qui contribue à la sécurité mémoire."}
+{"content": "Comment gérer les erreurs de manière propre ?"}
+{"content": "Résume une exception."}
+{"content": "Je débute en Java, comment compiler un fichier Java ?"}
+{"content": "Peux-tu expliquer comment déclarer une variable en JavaScript ?"}
+{"content": "Thread : Un thread est un flux d'exécution au sein d'un processus."}
+{"content": "Montre-moi un framework."}
+{"content": "Donne-moi un exemple simple en CSS : Comment ajouter de l'espace intérieur ?"}
+{"content": "Comment lire un fichier en Python ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce que l'observabilité ?"}
+{"content": "git diff affiche les différences entre certaines versions ou états du code."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment lire un message d'erreur ?"}
+{"content": "Comment afficher du texte en Java ?"}
+{"content": "Donne-moi un exemple simple en HTML : Pourquoi utiliser des balises sémantiques ?"}
+{"content": "Le backend gère notamment la logique serveur, les données et les services d'une application."}
+{"content": "Qu'est-ce que test unitaire ?"}
+{"content": "Un cookie est une petite donnée que le navigateur peut conserver et renvoyer selon des règles."}
+{"content": "Que fait find ?"}
+{"content": "Qu'est-ce que compilateur ?"}
+{"content": "En tant qu'assistant de programmation, décris le flux de données dans cette application."}
+{"content": "Je rencontre ce problème en programmation : Mon code renvoie None alors que j'attends une valeur."}
+{"content": "Aide-moi à comprendre une revue de code."}
+{"content": "Comment vérifier les valeurs intermédiaires d'un programme ?"}
+{"content": "À quoi sert cargo ?"}
+{"content": "Je débute en C++, qu'est-ce qu'une référence ?"}
+{"content": "Un commit enregistre un ensemble de modifications dans l'historique Git."}
+{"content": "Je débute en CSS, comment créer une grille ?"}
+{"content": "On utilise DELETE avec prudence et une condition appropriée."}
+{"content": "Qu'est-ce qu'un cache ?"}
+{"content": "Comment écrire des tests pour une API ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'une migration de base de données ?"}
+{"content": "Qu'est-ce qu'un pointeur ?"}
+{"content": "Les mots de passe doivent être stockés avec une fonction de hachage adaptée, conçue pour les mots de passe."}
+{"content": "Complexité : La complexité décrit l'évolution des ressources nécessaires en fonction de la taille des données."}
+{"content": "On déclare son type de retour, son nom, ses paramètres et son corps."}
+{"content": "Qu'est-ce que condition ?"}
+{"content": "docker ps affiche les conteneurs en cours d'exécution par défaut."}
+{"content": "Je débute en PHP, comment gérer une requête web en PHP ?"}
+{"content": "Je débute en HTML, à quoi sert HTML ?"}
+{"content": "Une media query permet d'appliquer des styles selon certaines caractéristiques du dispositif."}
+{"content": "Qu'est-ce qu'un environnement de staging ?"}
+{"content": "À quoi sert git add ?"}
+{"content": "Donne une version plus simple de cet exemple."}
+{"content": "Explique-moi objet simplement."}
+{"content": "Donne-moi un exemple simple en JavaScript : Qu'est-ce qu'une promesse ?"}
+{"content": "Qu'est-ce que JVM ?"}
+{"content": "Je cherche un langage pour développer un jeu."}
+{"content": "Qu'est-ce que debug ?"}
+{"content": "L'observabilité s'appuie notamment sur les logs, métriques et traces pour comprendre un système."}
+{"content": "Je rencontre ce problème en programmation : Mon programme plante quand l'entrée est vide."}
+{"content": "Pourquoi utiliser des logs structurés ?"}
+{"content": "Qu'est-ce qu'une ArrayList ?"}
+{"content": "Donne-moi un exemple simple en HTML : Comment créer un formulaire ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un code review ?"}
+{"content": "Explique-moi polymorphisme simplement."}
+{"content": "Que fait cd ?"}
+{"content": "Explique un commit Git."}
+{"content": "Réécris ce code de façon plus lisible."}
+{"content": "Décris un test d'intégration."}
+{"content": "À quoi sert git revert ?"}
+{"content": "Donne un exemple de une variable."}
+{"content": "Un index peut accélérer certaines recherches au prix de stockage et de coûts de maintenance."}
+{"content": "ACID décrit des propriétés importantes des transactions de bases de données relationnelles."}
+{"content": "Peux-tu expliquer comment gérer une exception en Python ?"}
+{"content": "En tant qu'assistant de programmation, commente ce code pour un débutant."}
+{"content": "Le débit mesure la quantité de travail ou de données traitée pendant une durée."}
+{"content": "Que fait mv ?"}
+{"content": "Conteneur : Un conteneur isole une application et une partie de son environnement d'exécution."}
+{"content": "Explique comment l'API et le frontend communiquent."}
+{"content": "Donne-moi un exemple simple en SQL : À quoi sert JOIN ?"}
+{"content": "Donne-moi un exemple simple en HTML : Comment créer un lien HTML ?"}
+{"content": "Donne-moi un exemple simple en Python : Comment définir une fonction en Python ?"}
+{"content": "Je ne comprends pas : À quoi sert git revert ?"}
+{"content": "Qu'est-ce que API ?"}
+{"content": "Aide-moi à comprendre un client HTTP."}
+{"content": "Peux-tu expliquer comment afficher du texte en Java ?"}
+{"content": "Frontend : Le frontend correspond à la partie d'une application avec laquelle l'utilisateur interagit."}
+{"content": "Qu'est-ce qu'une dépendance ?"}
+{"content": "Qu'est-ce que interpréteur ?"}
+{"content": "Donne-moi un exemple simple en Rust : Qu'est-ce que le système d ownership en Rust ?"}
+{"content": "Décris le flux de données dans cette application."}
+{"content": "Aide-moi à comprendre une recherche binaire."}
+{"content": "Il fournit une alternative textuelle à une image."}
+{"content": "Je débute en JavaScript, comment créer un tableau ?"}
+{"content": "Un objet est une instance d'une classe qui peut contenir des données et des méthodes."}
+{"content": "Décris un webhook."}
+{"content": "On peut utiliser print(), par exemple print('Bonjour')."}
+{"content": "Une classe définit une structure et des comportements qui peuvent être utilisés pour créer des objets."}
+{"content": "Comment faire une veille technologique ?"}
+{"content": "Aide-moi à comprendre un algorithme de tri."}
+{"content": "Montre-moi un client HTTP."}
+{"content": "On peut utiliser PDO ou une bibliothèque adaptée, avec des paramètres sécurisés."}
+{"content": "Comment choisir une structure de données ?"}
+{"content": "Donne un exemple de un cache."}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un formatter ?"}
+{"content": "On peut écrire un dictionnaire avec des accolades et des paires clé-valeur."}
+{"content": "Je rencontre ce problème en programmation : Comment vérifier les valeurs intermédiaires d'un programme ?"}
+{"content": "Décris une variable d'environnement."}
+{"content": "Donne un exemple de une recherche binaire."}
+{"content": "Comment renommer une branche ?"}
+{"content": "Un secret est une donnée sensible comme une clé API ou un mot de passe."}
+{"content": "Donne-moi un exemple simple en C++ : Qu'est-ce qu'un destructeur ?"}
+{"content": "Je débute en CSS, comment ajouter de l'espace intérieur ?"}
+{"content": "Aide-moi à comprendre une exception."}
+{"content": "Que fait tail ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un environnement de staging ?"}
+{"content": "La notation Big O exprime une estimation asymptotique de la croissance des coûts d'un algorithme."}
+{"content": "Donne un exemple de une authentification."}
+{"content": "Donne-moi un exemple simple en Rust : Qu'est-ce que Result en Rust ?"}
+{"content": "Résume une revue de code."}
+{"content": "Qu'est-ce que async ?"}
+{"content": "Décris une branche Git."}
+{"content": "Que fait grep ?"}
+{"content": "Explique un client HTTP."}
+{"content": "Constante : Une constante représente une valeur qui est destinée à ne pas être modifiée."}
+{"content": "Propose des cas de test pour cette fonction."}
+{"content": "Base de données : Une base de données permet de stocker, organiser et récupérer des informations."}
+{"content": "Qu'est-ce que chiffrement ?"}
+{"content": "Qu'est-ce que DNS ?"}
+{"content": "Résume un paquet."}
+{"content": "Git : Git est un système de gestion de versions distribué."}
+{"content": "Donne-moi un exemple simple en SQL : Comment supprimer des lignes SQL ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un webhook ?"}
+{"content": "Qu'est-ce que complexité ?"}
+{"content": "Je débute en Java, qu'est-ce qu'un package Java ?"}
+{"content": "Décris une authentification."}
+{"content": "Montre-moi un pipeline CI/CD."}
+{"content": "Donne-moi un exemple simple en JavaScript : Comment parcourir un tableau ?"}
+{"content": "Je débute en PHP, comment déclarer une variable en PHP ?"}
+{"content": "CI/CD désigne des pratiques d'intégration et de livraison ou déploiement continus."}
+{"content": "Décris un formulaire HTML."}
+{"content": "Qu'est-ce qu'une migration de base de données ?"}
+{"content": "Qu'est-ce que l'ACID ?"}
+{"content": "Montre-moi une dépendance."}
+{"content": "Qu'est-ce qu'un secret dans une application ?"}
+{"content": "Une architecture monolithique regroupe une grande partie de l'application dans un déploiement unifié."}
+{"content": "Je débute en CSS, comment ajouter de l'espace extérieur ?"}
+{"content": "Donne-moi un exemple simple en Java : Qu'est-ce que JVM ?"}
+{"content": "Je débute en CSS, comment arrondir les coins ?"}
+{"content": "Décris un commit Git."}
+{"content": "Qu'est-ce que la latence ?"}
+{"content": "Explique-moi Git simplement."}
+{"content": "On peut utiliser display:grid et définir les colonnes et les lignes."}
+{"content": "Aide-moi à comprendre un cache."}
+{"content": "Je ne comprends pas : À quoi sert git log ?"}
+{"content": "Qu'est-ce que JSON ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? J'ai une boucle infinie, comment l'arrêter et la corriger ?"}
+{"content": "Qu'est-ce que Result en Rust ?"}
+{"content": "Je débute en Python, comment importer un module en Python ?"}
+{"content": "Un package organise des classes et interfaces."}
+{"content": "Aide-moi à comprendre un objet."}
+{"content": "Comment vérifier qu'une entrée utilisateur est valide ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Pourquoi une condition ne semble-t-elle jamais vraie ?"}
+{"content": "Donne-moi un exemple simple en CSS : Comment arrondir les coins ?"}
+{"content": "Résume un formulaire HTML."}
+{"content": "Qu'est-ce que dataset ?"}
+{"content": "git push transmet les commits vers un dépôt distant."}
+{"content": "Donne un exemple de une variable d'environnement."}
+{"content": "npm install installe les dépendances d'un projet JavaScript selon son contexte."}
+{"content": "Qu'est-ce que authentification ?"}
+{"content": "Comment parcourir un tableau ?"}
+{"content": "git stash met temporairement de côté des modifications."}
+{"content": "Je ne comprends pas : À quoi sert git status ?"}
+{"content": "Comment gérer un fichier qui n'existe pas ?"}
+{"content": "On utilise la propriété color."}
+{"content": "Je débute en Python, comment afficher du texte en Python ?"}
+{"content": "Un conteneur isole une application et une partie de son environnement d'exécution."}
+{"content": "En tant qu'assistant de programmation, explique ce code ligne par ligne."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment reproduire un bug de manière fiable ?"}
+{"content": "Montre-moi un bug."}
+{"content": "Qu'est-ce qu'un environnement de développement ?"}
+{"content": "Je veux apprendre à programmer étape par étape."}
+{"content": "Explique les compromis de cette solution."}
+{"content": "On peut utiliser display:flex et ajuster justify-content et align-items."}
+{"content": "Je débute en Java, qu'est-ce que JVM ?"}
+{"content": "Donne-moi un exemple simple en Python : Comment lire un fichier en Python ?"}
+{"content": "docker build construit une image à partir d'un contexte et d'instructions."}
+{"content": "Résume une classe."}
+{"content": "Peux-tu approfondir ? Qu'est-ce que CI/CD ?"}
+{"content": "Explique une coroutine."}
+{"content": "Je rencontre ce problème en programmation : Comment reproduire un bug de manière fiable ?"}
+{"content": "Explique un framework."}
+{"content": "Comment créer une grille ?"}
+{"content": "Donne un exemple de un paquet."}
+{"content": "Décris un client HTTP."}
+{"content": "Git est un système de gestion de versions distribué."}
+{"content": "Je débute en C++, pourquoi utiliser const ?"}
+{"content": "Comment afficher un message dans la console ?"}
+{"content": "Explique une interface utilisateur."}
+{"content": "Une référence permet d'accéder à une valeur sans la posséder."}
+{"content": "Explique une exception."}
+{"content": "Donne-moi un exemple simple en Java : Qu'est-ce qu'un package Java ?"}
+{"content": "Qu'est-ce qu'une session ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce que l'ACID ?"}
+{"content": "Je rencontre ce problème en programmation : Pourquoi une condition ne semble-t-elle jamais vraie ?"}
+{"content": "Async : La programmation asynchrone permet de gérer des opérations sans bloquer inutilement l'exécution."}
+{"content": "Explique-moi machine learning simplement."}
+{"content": "Qu'est-ce que DOM ?"}
+{"content": "head affiche le début d'un fichier."}
+{"content": "Une file de messages permet de transmettre des tâches ou messages de manière découplée."}
+{"content": "Comment afficher du texte en PHP ?"}
+{"content": "Peux-tu expliquer comment exécuter des tests Rust ?"}
+{"content": "Je préfère les exemples concrets."}
+{"content": "Peux-tu expliquer comment ajouter une liste ?"}
+{"content": "Comment détecter un problème de dépendance ?"}
+{"content": "Cargo gère les projets, dépendances, compilation et tests Rust."}
+{"content": "Résume un fichier JSON."}
+{"content": "Je débute en Rust, qu'est-ce qu'une référence en Rust ?"}
+{"content": "Comment gérer les erreurs réseau ?"}
+{"content": "Je rencontre ce problème en programmation : Comment mesurer le temps d'exécution d'une fonction ?"}
+{"content": "Donne-moi un exemple simple en C++ : Qu'est-ce qu'un pointeur ?"}
+{"content": "Je ne comprends pas : À quoi sert git cherry-pick ?"}
+{"content": "Montre-moi un test d'intégration."}
+{"content": "Peux-tu expliquer comment vérifier le type en Python ?"}
+{"content": "Résume un serveur web."}
+{"content": "Comment écouter un clic ?"}
+{"content": "Donne-moi un exemple simple en Rust : À quoi sert cargo ?"}
+{"content": "Un webhook permet à un service d'envoyer une notification HTTP à un autre service lors d'un événement."}
+{"content": "Je débute en Java, comment afficher du texte en Java ?"}
+{"content": "Peux-tu expliquer comment écouter un clic ?"}
+{"content": "Comment éviter de modifier une liste pendant son parcours ?"}
+{"content": "Comment tester une interface web ?"}
+{"content": "Peux-tu expliquer comment gérer une exception en PHP ?"}
+{"content": "Comment inclure une bibliothèque ?"}
+{"content": "Peux-tu expliquer comment créer une grille ?"}
+{"content": "Comment déclarer une variable en C++ ?"}
+{"content": "Qu'est-ce que merge ?"}
+{"content": "Aide-moi à comprendre un pipeline CI/CD."}
+{"content": "Montre-moi une classe."}
+{"content": "Qu'est-ce que boucle ?"}
+{"content": "À quoi sert CSS ?"}
+{"content": "Peux-tu approfondir ? Pourquoi utiliser des logs structurés ?"}
+{"content": "Qu'est-ce que Option en Rust ?"}
+{"content": "Peux-tu expliquer comment arrondir les coins ?"}
+{"content": "Aide-moi à comprendre un formulaire HTML."}
+{"content": "Donne-moi un exemple simple en PHP : Comment déclarer une fonction en PHP ?"}
+{"content": "Peux-tu expliquer comment changer la couleur du texte ?"}
+{"content": "Qu'est-ce qu'un JWT ?"}
+{"content": "Http : HTTP est un protocole utilisé pour échanger des données sur le web."}
+{"content": "git pull récupère des changements distants et les intègre selon la configuration."}
+{"content": "Qu'est-ce que branche ?"}
+{"content": "Donne-moi un exemple simple en Python : Comment créer un dictionnaire en Python ?"}
+{"content": "Qu'est-ce qu'une transaction SQL ?"}
+{"content": "Montre-moi une coroutine."}
+{"content": "Donne-moi un exemple simple en SQL : Comment filtrer une requête SQL ?"}
+{"content": "Peux-tu expliquer comment ajouter de l'espace intérieur ?"}
+{"content": "Je débute en HTML, comment créer un formulaire ?"}
+{"content": "Explique-moi tableau simplement."}
+{"content": "Qu'est-ce qu'une architecture microservices ?"}
+{"content": "Aide-moi à comprendre une requête SQL."}
+{"content": "Css grid : CSS Grid permet de mettre en page des éléments dans une grille bidimensionnelle."}
+{"content": "En tant qu'assistant de programmation, fais une revue de code constructive."}
+{"content": "Flexbox : Flexbox permet d'organiser des éléments dans une dimension en CSS."}
+{"content": "Comment arrondir les coins ?"}
+{"content": "Décris une revue de code."}
+{"content": "Qu'est-ce qu'un formatter ?"}
+{"content": "Explique une media query CSS."}
+{"content": "Résume une authentification."}
+{"content": "En tant qu'assistant de programmation, optimise cette boucle si cela est pertinent."}
+{"content": "JSON est un format textuel léger pour représenter et échanger des données."}
+{"content": "Pourquoi tester la restauration d'une sauvegarde ?"}
+{"content": "Comment isoler la partie du code qui provoque un bug ?"}
+{"content": "Je rencontre ce problème en programmation : J'ai une boucle infinie, comment l'arrêter et la corriger ?"}
+{"content": "ls liste les fichiers et dossiers."}
+{"content": "Comment découper un gros fichier en modules ?"}
+{"content": "Dictionnaire : Un dictionnaire associe des clés à des valeurs."}
+{"content": "L'héritage permet à une classe de reprendre ou d'étendre les caractéristiques d'une autre classe."}
+{"content": "Qu'est-ce qu'une réplique de base de données ?"}
+{"content": "Résume une branche Git."}
+{"content": "cd change le répertoire courant."}
+{"content": "La récursivité consiste à résoudre un problème en appelant une fonction sur des sous-problèmes."}
+{"content": "Montre-moi une variable."}
+{"content": "Condition : Une condition permet au programme de choisir un chemin d'exécution."}
+{"content": "Aide-moi à comprendre une base de données."}
+{"content": "Résume une boucle."}
+{"content": "Donne-moi un exemple simple en JavaScript : Comment déclarer une variable en JavaScript ?"}
+{"content": "À quoi sert JOIN ?"}
+{"content": "Ils permettent d'écrire du code asynchrone de façon plus lisible."}
+{"content": "Je ne comprends pas : À quoi sert git push ?"}
+{"content": "Pourquoi utiliser des balises sémantiques ?"}
+{"content": "Cela améliore la reproductibilité et aide à maîtriser les changements de versions."}
+{"content": "Donne-moi un exemple simple en C++ : Qu'est-ce qu'une référence ?"}
+{"content": "Peux-tu expliquer comment créer une liste en Python ?"}
+{"content": "Comment intégrer un fichier CSS ?"}
+{"content": "Explique les erreurs de compilation."}
+{"content": "Peux-tu expliquer comment afficher un message dans la console ?"}
+{"content": "Un test de restauration vérifie que la sauvegarde peut réellement être utilisée."}
+{"content": "Donne un exemple de un test unitaire."}
+{"content": "Peux-tu expliquer comment inclure une bibliothèque ?"}
+{"content": "Montre-moi une requête SQL."}
+{"content": "Décris une variable."}
+{"content": "Un test unitaire vérifie le comportement d'une petite partie isolée du programme."}
+{"content": "Je débute en Rust, qu'est-ce que Option en Rust ?"}
+{"content": "Donne-moi un exemple simple en PHP : Pourquoi utiliser des requêtes préparées ?"}
+{"content": "On utilise WHERE."}
+{"content": "Tableau : Un tableau ou une collection permet de regrouper plusieurs valeurs."}
+{"content": "Résume une dépendance."}
+{"content": "Fais une revue de code constructive."}
+{"content": "Donne-moi un exemple simple en C++ : Qu'est-ce qu'un constructeur ?"}
+{"content": "Flexbox permet d'organiser des éléments dans une dimension en CSS."}
+{"content": "Peux-tu expliquer comment ajouter une ligne SQL ?"}
+{"content": "Donne-moi un exemple simple en HTML : Comment intégrer JavaScript ?"}
+{"content": "J'ai oublié de gérer un cas limite dans mon programme."}
+{"content": "Un dictionnaire associe des clés à des valeurs."}
+{"content": "Explique une variable d'environnement."}
+{"content": "git add prépare des modifications pour le prochain commit."}
+{"content": "Qu'est-ce qu'une promesse ?"}
+{"content": "Propose une architecture pour cette application."}
+{"content": "Je débute en Java, qu'est-ce qu'une interface Java ?"}
+{"content": "On peut utiliser try et except pour traiter une exception."}
+{"content": "On utilise généralement cargo test."}
+{"content": "Je débute en PHP, comment se connecter à une base de données ?"}
+{"content": "git status affiche l'état du dépôt et les modifications détectées."}
+{"content": "Explique un tableau."}
+{"content": "Peux-tu expliquer comment récupérer des données SQL ?"}
+{"content": "Donne-moi un exemple simple en HTML : À quoi sert HTML ?"}
+{"content": "Peux-tu expliquer comment changer la couleur de fond ?"}
+{"content": "Résume un cache."}
+{"content": "On utilise le mot-clé class."}
+{"content": "Explique un conteneur Docker."}
+{"content": "Comment vérifier les versions des bibliothèques installées ?"}
+{"content": "Qu'est-ce que algorithme ?"}
+{"content": "Donne-moi un exemple simple en Rust : Qu'est-ce qu'un enum en Rust ?"}
+{"content": "On utilise SELECT."}
+{"content": "Explique les avertissements du linter."}
+{"content": "Peux-tu expliquer comment définir une fonction en Python ?"}
+{"content": "Api : Une API définit des règles permettant à des logiciels de communiquer."}
+{"content": "Je débute en SQL, comment supprimer des lignes SQL ?"}
+{"content": "Je débute en C++, qu'est-ce qu'un constructeur ?"}
+{"content": "Donne-moi un exemple simple en PHP : Comment gérer une requête web en PHP ?"}
+{"content": "Explique comment sécuriser les secrets et les clés API."}
+{"content": "Comment modifier des données SQL ?"}
+{"content": "Montre-moi une variable d'environnement."}
+{"content": "Donne un exemple de un test d'intégration."}
+{"content": "Comment parcourir une liste en Python ?"}
+{"content": "Qu'est-ce que backend ?"}
+{"content": "Explique un fichier JSON."}
+{"content": "Peux-tu expliquer comment installer un paquet Python ?"}
+{"content": "Explique une promesse JavaScript."}
+{"content": "Résume une fonction."}
+{"content": "Comment préparer une pull request ?"}
+{"content": "Peux-tu expliquer comment gérer une requête web en PHP ?"}
+{"content": "Donne un exemple de une API REST."}
+{"content": "Ajoute des tests à ce code."}
+{"content": "Décris une media query CSS."}
+{"content": "Refactorise cette fonction sans changer son comportement."}
+{"content": "Donne un exemple de une interface utilisateur."}
+{"content": "Interpréteur : Un interpréteur exécute ou traite le code au cours de l'exécution."}
+{"content": "Peux-tu expliquer comment afficher du texte en C++ ?"}
+{"content": "Je débute en JavaScript, qu'est-ce qu'une promesse ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un environnement de développement ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Mon programme plante quand l'entrée est vide."}
+{"content": "Donne-moi un exemple simple en Java : Comment afficher du texte en Java ?"}
+{"content": "Peux-tu expliquer comment déclarer une variable en PHP ?"}
+{"content": "Peux-tu approfondir ? Pourquoi valider les entrées ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce que XSS ?"}
+{"content": "Donne-moi un exemple simple en Python : Comment vérifier le type en Python ?"}
+{"content": "On utilise console.log()."}
+{"content": "Montre-moi un cache."}
+{"content": "Comment reproduire un bug de manière fiable ?"}
+{"content": "Explique-moi responsive design simplement."}
+{"content": "Je débute en C++, comment définir une fonction en C++ ?"}
+{"content": "En tant qu'assistant de programmation, écris un exemple minimal fonctionnel."}
+{"content": "Une clé primaire identifie de façon unique une ligne d'une table."}
+{"content": "Je débute en Java, qu'est-ce qu'un constructeur Java ?"}
+{"content": "Mon code renvoie None alors que j'attends une valeur."}
+{"content": "Comment définir une fonction en C++ ?"}
+{"content": "Donne-moi un exemple simple en HTML : À quoi sert l'attribut alt ?"}
+{"content": "Donne un exemple de une exception."}
+{"content": "Je débute en PHP, comment gérer une exception en PHP ?"}
+{"content": "Comment utiliser l'IA pour apprendre à programmer ?"}
+{"content": "En tant qu'assistant de programmation, réécris ce code de façon plus lisible."}
+{"content": "Qu'est-ce que thread ?"}
+{"content": "std::vector est un conteneur dynamique de la bibliothèque standard."}
+{"content": "Comment faire évoluer une application existante ?"}
+{"content": "Explique un environnement virtuel."}
+{"content": "Explique une recherche binaire."}
+{"content": "Aide-moi à comprendre une documentation."}
+{"content": "Qu'est-ce qu'un constructeur ?"}
+{"content": "Donne-moi un exemple simple en Java : Comment compiler un fichier Java ?"}
+{"content": "Qu'est-ce que token ?"}
+{"content": "Donne un exemple de un commit Git."}
+{"content": "Donne un exemple de une migration."}
+{"content": "Montre-moi un serveur web."}
+{"content": "Une constante représente une valeur qui est destinée à ne pas être modifiée."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment rendre une fonction plus testable ?"}
+{"content": "Qu'est-ce qu'un webhook ?"}
+{"content": "Comment vérifier le type en Python ?"}
+{"content": "git revert crée un commit qui annule les effets d'un commit ciblé."}
+{"content": "On peut utiliser try, catch et éventuellement finally."}
+{"content": "Montre-moi une transaction SQL."}
+{"content": "Fuite mémoire : Une fuite mémoire survient lorsque des ressources mémoire ne sont pas correctement libérées ou deviennent inutilisables."}
+{"content": "Donne-moi un exemple simple en Rust : Qu'est-ce qu'une référence en Rust ?"}
+{"content": "Donne un exemple de un webhook."}
+{"content": "Peux-tu expliquer comment supprimer des lignes SQL ?"}
+{"content": "Montre-moi une media query CSS."}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'une trace distribuée ?"}
+{"content": "Je rencontre ce problème en programmation : Mon script fonctionne sur mon ordinateur mais pas sur un autre."}
+{"content": "Donne-moi un exemple simple en C++ : Pourquoi utiliser const ?"}
+{"content": "Qu'est-ce que le débit ?"}
+{"content": "Encapsulation : L'encapsulation organise et contrôle l'accès aux données et aux comportements."}
+{"content": "chmod modifie les permissions d'un fichier ou répertoire."}
+{"content": "Explique-moi Big O simplement."}
+{"content": "Refactoring : Le refactoring améliore la structure du code sans changer son comportement attendu."}
+{"content": "On utilise import, par exemple import math."}
+{"content": "Comment créer une documentation claire ?"}
+{"content": "Je rencontre ce problème en programmation : Comment traiter une valeur nulle ou absente ?"}
+{"content": "Je veux créer un bot."}
+{"content": "Requête : Une requête demande une opération ou des données à un système."}
+{"content": "Je débute en HTML, comment intégrer JavaScript ?"}
+{"content": "Comment expliquer mon projet à un autre développeur ?"}
+{"content": "Comment créer un exemple minimal reproductible ?"}
+{"content": "En tant qu'assistant de programmation, ajoute une validation des entrées."}
+{"content": "Le compilateur javac transforme le code source Java en bytecode."}
+{"content": "Je débute en JavaScript, comment convertir un texte en nombre ?"}
+{"content": "Explique-moi test unitaire simplement."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment repérer une variable inutilisée ?"}
+{"content": "Le machine learning permet à des modèles d'apprendre des motifs à partir de données."}
+{"content": "Explique une API REST."}
+{"content": "À quoi sert git diff ?"}
+{"content": "Qu'est-ce que la surveillance applicative ?"}
+{"content": "Je veux apprendre à travailler en équipe sur du code."}
+{"content": "La production est l'environnement où l'application est utilisée dans ses conditions réelles."}
+{"content": "Une injection de commande est un risque où une entrée non fiable influence l'exécution de commandes système."}
+{"content": "Montre-moi un conteneur Docker."}
+{"content": "Donne-moi un exemple simple en HTML : Comment créer un titre ?"}
+{"content": "Je rencontre ce problème en programmation : Comment rendre une fonction plus testable ?"}
+{"content": "Mon programme affiche une erreur de syntaxe, comment la trouver ?"}
+{"content": "Je débute en Rust, comment définir une fonction en Rust ?"}
+{"content": "Donne un exemple de un client HTTP."}
+{"content": "Qu'est-ce qu'un cookie ?"}
+{"content": "On peut écrire un tableau avec des crochets, par exemple const nombres = [1, 2, 3]."}
+{"content": "Comment afficher une image ?"}
+{"content": "Qu'est-ce que variable ?"}
+{"content": "Qu'est-ce que Composer ?"}
+{"content": "Je débute en SQL, comment ajouter une ligne SQL ?"}
+{"content": "Peux-tu expliquer comment créer un lien HTML ?"}
+{"content": "Qu'est-ce qu'un borrow en Rust ?"}
+{"content": "J'ai une boucle infinie, comment l'arrêter et la corriger ?"}
+{"content": "Aide-moi à comprendre un environnement virtuel."}
+{"content": "Comment diagnostiquer une application qui consomme trop de mémoire ?"}
+{"content": "Comment éviter de mettre des données sensibles dans Git ?"}
+{"content": "En tant qu'assistant de programmation, explique comment sécuriser les secrets et les clés API."}
+{"content": "Donne-moi un exemple simple en SQL : À quoi sert GROUP BY ?"}
+{"content": "Qu'est-ce que fuite mémoire ?"}
+{"content": "JWT est un format de jeton pouvant transporter des claims signés."}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un monorepo ?"}
+{"content": "À quoi sert HTML ?"}
+{"content": "Commente ce code pour un débutant."}
+{"content": "Comment ajouter une ligne SQL ?"}
+{"content": "Montre-moi un objet."}
+{"content": "On utilise UPDATE avec une condition adaptée."}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un secret dans une application ?"}
+{"content": "Comment créer un formulaire ?"}
+{"content": "static désigne un membre associé à la classe plutôt qu'à une instance particulière."}
+{"content": "Comment partager un extrait de code sans exposer de secrets ?"}
+{"content": "Rédige une documentation technique courte."}
+{"content": "Https : HTTPS protège les échanges HTTP grâce au chiffrement TLS."}
+{"content": "Qu'est-ce qu'un monorepo ?"}
+{"content": "À quoi sert git pull ?"}
+{"content": "Décris une migration."}
+{"content": "Décris un bug."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment vérifier qu'une entrée utilisateur est valide ?"}
+{"content": "On utilise git init dans le répertoire du projet."}
+{"content": "Je débute en SQL, qu'est-ce qu'une clé étrangère ?"}
+{"content": "Donne-moi un exemple simple en CSS : Comment créer une grille ?"}
+{"content": "Explique un cache."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment gérer un fichier qui n'existe pas ?"}
+{"content": "Pourquoi ne pas stocker les mots de passe en clair ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'une injection de commande ?"}
+{"content": "En tant qu'assistant de programmation, écris un README pour ce projet."}
+{"content": "Qu'est-ce qu'un linter ?"}
+{"content": "Comment gérer une requête web en PHP ?"}
+{"content": "Une variable PHP commence généralement par le symbole $."}
+{"content": "Résume une coroutine."}
+{"content": "Je ne comprends pas : À quoi sert git diff ?"}
+{"content": "Explique un module."}
+{"content": "La validation réduit les erreurs et les risques liés aux données inattendues."}
+{"content": "On peut utiliser function ou une fonction fléchée."}
+{"content": "Explique-moi autorisation simplement."}
+{"content": "Comment définir une fonction en Rust ?"}
+{"content": "Peux-tu expliquer comment sélectionner une classe CSS ?"}
+{"content": "Je ne comprends pas : À quoi sert git switch ?"}
+{"content": "La JVM exécute le bytecode Java."}
+{"content": "Donne-moi un exemple simple en Rust : Comment exécuter des tests Rust ?"}
+{"content": "Je débute en C++, comment déclarer une variable en C++ ?"}
+{"content": "Comment estimer le temps nécessaire à une fonctionnalité ?"}
+{"content": "En tant qu'assistant de programmation, donne une version plus simple de cet exemple."}
+{"content": "Comment changer la couleur du texte ?"}
+{"content": "On indique le type et le nom de la variable, par exemple int age = 18;"}
+{"content": "Je débute en Rust, comment créer un vecteur en Rust ?"}
+{"content": "Merge : Un merge rassemble des changements provenant de différentes branches."}
+{"content": "Que fait touch ?"}
+{"content": "Les logs structurés facilitent la recherche, l'analyse et l'automatisation."}
+{"content": "Donne-moi un exemple simple en Rust : Comment définir une fonction en Rust ?"}
+{"content": "Explique-moi token simplement."}
+{"content": "Le staging est un environnement de préproduction destiné à vérifier les changements avant leur déploiement."}
+{"content": "Une régression est un problème introduit qui détériore un comportement auparavant correct."}
+{"content": "Qu'est-ce que dictionnaire ?"}
+{"content": "Donne-moi un exemple simple en HTML : Comment intégrer un fichier CSS ?"}
+{"content": "Je débute en PHP, comment parcourir un tableau PHP ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment diagnostiquer une application qui consomme trop de mémoire ?"}
+{"content": "Peux-tu expliquer comment trier les résultats SQL ?"}
+{"content": "Donne-moi un exemple simple en Java : Qu'est-ce que static ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment vérifier les valeurs intermédiaires d'un programme ?"}
+{"content": "On utilise background-color."}
+{"content": "pip installe et gère des paquets Python."}
+{"content": "git log affiche l'historique des commits."}
+{"content": "Bibliothèque : Une bibliothèque est du code réutilisable que l'application peut appeler."}
+{"content": "Donne un exemple de un formulaire HTML."}
+{"content": "On peut utiliser un élément link avec rel='stylesheet'."}
+{"content": "On utilise ORDER BY."}
+{"content": "Une fuite mémoire survient lorsque des ressources mémoire ne sont pas correctement libérées ou deviennent inutilisables."}
+{"content": "Comment éviter les effets de bord ?"}
+{"content": "Qu'est-ce que tableau ?"}
+{"content": "Résume un module."}
+{"content": "Donne-moi un exemple simple en Python : Comment importer un module en Python ?"}
+{"content": "À quoi sert git cherry-pick ?"}
+{"content": "On utilise l'élément img avec un attribut src et un texte alt pertinent."}
+{"content": "Comment changer la couleur de fond ?"}
+{"content": "Résume un bug."}
+{"content": "Comment afficher du texte en Python ?"}
+{"content": "Je débute en Python, comment gérer une exception en Python ?"}
+{"content": "Je débute en C++, qu'est-ce qu'un destructeur ?"}
+{"content": "Donne un exemple de un pipeline CI/CD."}
+{"content": "Donne-moi un exemple simple en CSS : Comment ajouter de l'espace extérieur ?"}
+{"content": "Explique une migration."}
+{"content": "En tant qu'assistant de programmation, refactorise cette fonction sans changer son comportement."}
+{"content": "git switch permet de changer de branche."}
+{"content": "Montre-moi un fichier JSON."}
+{"content": "Donne-moi un exemple simple en JavaScript : Comment sélectionner un élément du DOM ?"}
+{"content": "Comment déclarer une variable en JavaScript ?"}
+{"content": "Je veux faire une application desktop."}
+{"content": "En tant qu'assistant de programmation, explique les erreurs de compilation."}
+{"content": "Explique une variable."}
+{"content": "Donne un exemple de une promesse JavaScript."}
+{"content": "Donne-moi un exemple simple en SQL : Comment modifier des données SQL ?"}
+{"content": "Je ne comprends pas : À quoi sert git fetch ?"}
+{"content": "Explique un objet."}
+{"content": "En tant qu'assistant de programmation, explique les avertissements du linter."}
+{"content": "Token : Un token est une unité de texte utilisée par certains modèles de langage."}
+{"content": "Un tableau ou une collection permet de regrouper plusieurs valeurs."}
+{"content": "Comment supprimer des lignes SQL ?"}
+{"content": "Un token est une unité de texte utilisée par certains modèles de langage."}
+{"content": "Que fait ls ?"}
+{"content": "Je ne comprends pas : Comment initialiser un dépôt Git ?"}
+{"content": "Explique-moi CSS Grid simplement."}
+{"content": "Je débute en Python, comment lire un fichier en Python ?"}
+{"content": "Explique-moi backend simplement."}
+{"content": "Ajoute une validation des entrées."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? J'ai oublié de gérer un cas limite dans mon programme."}
+{"content": "Donne-moi un exemple simple en SQL : Comment ajouter une ligne SQL ?"}
+{"content": "Donne-moi un exemple simple en PHP : Comment gérer une exception en PHP ?"}
+{"content": "Je ne comprends pas : À quoi sert git pull ?"}
+{"content": "Donne-moi un exemple simple en CSS : Comment changer la couleur de fond ?"}
+{"content": "Une branche permet de travailler sur des changements séparément."}
+{"content": "Je rencontre ce problème en programmation : Comment gérer les erreurs réseau ?"}
+{"content": "Montre-moi une documentation."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment mesurer le temps d'exécution d'une fonction ?"}
+{"content": "Un formatter réorganise le code selon des règles de formatage automatiques."}
+{"content": "Je débute en CSS, comment centrer avec Flexbox ?"}
+{"content": "Donne-moi un indice sans révéler la réponse."}
+{"content": "git cherry-pick applique les changements d'un commit sélectionné sur la branche courante."}
+{"content": "Qu'est-ce qu'une media query ?"}
+{"content": "Donne-moi un exemple simple en HTML : Comment afficher une image ?"}
+{"content": "Explique-moi héritage simplement."}
+{"content": "Donne un exemple de une classe."}
+{"content": "Aide-moi à comprendre une API REST."}
+{"content": "Big o : La notation Big O exprime une estimation asymptotique de la croissance des coûts d'un algorithme."}
+{"content": "Comment déclarer une classe en PHP ?"}
+{"content": "Un enum définit un type pouvant représenter plusieurs variantes."}
+{"content": "Peux-tu approfondir ? Qu'est-ce que la latence ?"}
+{"content": "Que fait pip ?"}
+{"content": "Qu'est-ce que objet ?"}
+{"content": "Peux-tu expliquer comment se connecter à une base de données ?"}
+{"content": "Qu'est-ce que frontend ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment écrire un bug report utile ?"}
+{"content": "Un interpréteur exécute ou traite le code au cours de l'exécution."}
+{"content": "Donne un exemple de une documentation."}
+{"content": "Une trace distribuée suit le parcours d'une requête à travers plusieurs composants."}
+{"content": "Pourquoi utiliser des requêtes préparées ?"}
+{"content": "Explique une boucle."}
+{"content": "En tant qu'assistant de programmation, propose des cas de test pour cette fonction."}
+{"content": "Donne-moi un exemple simple en PHP : Qu'est-ce que Composer ?"}
+{"content": "Donne-moi un exemple simple en C++ : Comment afficher du texte en C++ ?"}
+{"content": "Explique les avantages et inconvénients de cette approche."}
+{"content": "CSS Grid permet de mettre en page des éléments dans une grille bidimensionnelle."}
+{"content": "Donne-moi un exemple simple en JavaScript : Comment afficher un message dans la console ?"}
+{"content": "Je rencontre ce problème en programmation : Comment lire un message d'erreur ?"}
+{"content": "Le DOM représente la structure d'un document web sous forme d'objets manipulables."}
+{"content": "Je ne comprends pas : À quoi sert git commit ?"}
+{"content": "On peut utiliser un élément script."}
+{"content": "Variable : Une variable permet de stocker une valeur que le programme peut utiliser."}
+{"content": "L'encapsulation organise et contrôle l'accès aux données et aux comportements."}
+{"content": "Donne un exemple de une coroutine."}
+{"content": "find recherche des fichiers ou répertoires selon des critères."}
+{"content": "Décris un environnement virtuel."}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un pipeline ?"}
+{"content": "Explique-moi requête simplement."}
+{"content": "Qu'est-ce que récursivité ?"}
+{"content": "Aide-moi à comprendre une media query CSS."}
+{"content": "Décris une documentation."}
+{"content": "Donne-moi un exemple simple en Java : Qu'est-ce qu'une interface Java ?"}
+{"content": "Donne-moi un exemple simple en Java : Qu'est-ce qu'un constructeur Java ?"}
+{"content": "Comment découper un problème complexe en étapes ?"}
+{"content": "Comment vérifier les réponses d'un assistant de codage ?"}
+{"content": "Je rencontre ce problème en programmation : Comment créer un exemple minimal reproductible ?"}
+{"content": "Je rencontre ce problème en programmation : Comment vérifier les versions des bibliothèques installées ?"}
+{"content": "Donne-moi un exemple simple en Python : Comment afficher du texte en Python ?"}
+{"content": "Je débute en CSS, à quoi sert CSS ?"}
+{"content": "En tant qu'assistant de programmation, fais une liste des étapes pour construire ce projet."}
+{"content": "On peut écrire une liste entre crochets, par exemple valeurs = [1, 2, 3]."}
+{"content": "Je débute en Rust, comment exécuter des tests Rust ?"}
+{"content": "On peut utiliser Number(), parseInt() ou parseFloat() selon le besoin."}
+{"content": "Donne-moi un exemple simple en JavaScript : Comment écouter un clic ?"}
+{"content": "Backend : Le backend gère notamment la logique serveur, les données et les services d'une application."}
+{"content": "Peux-tu expliquer comment déclarer une classe en PHP ?"}
+{"content": "En tant qu'assistant de programmation, explique les avantages et inconvénients de cette approche."}
+{"content": "Un merge rassemble des changements provenant de différentes branches."}
+{"content": "Je cherche un langage pour automatiser des tâches."}
+{"content": "Résume un objet."}
+{"content": "Décris une boucle."}
+{"content": "Un thread est un flux d'exécution au sein d'un processus."}
+{"content": "Qu'est-ce que CSRF ?"}
+{"content": "Explique-moi branche simplement."}
+{"content": "Je rencontre ce problème en programmation : Comment vérifier qu'une entrée utilisateur est valide ?"}
+{"content": "Comment créer un lien HTML ?"}
+{"content": "Je débute en PHP, comment déclarer une classe en PHP ?"}
+{"content": "Que fait cp ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment gérer les erreurs réseau ?"}
+{"content": "Qu'est-ce que fonction ?"}
+{"content": "Montre-moi une revue de code."}
+{"content": "Comment rendre une fonction plus testable ?"}
+{"content": "Que fait pwd ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Mon script fonctionne sur mon ordinateur mais pas sur un autre."}
+{"content": "Je débute en HTML, comment créer un lien HTML ?"}
+{"content": "En tant qu'assistant de programmation, ajoute des tests à ce code."}
+{"content": "Comment se connecter à une base de données ?"}
+{"content": "env affiche ou utilise les variables d'environnement selon les options."}
+{"content": "Comment afficher du texte en C++ ?"}
+{"content": "Comment éviter de copier du code sans le comprendre ?"}
+{"content": "Donne-moi un exemple simple en JavaScript : Comment convertir un texte en nombre ?"}
+{"content": "On utilise border-radius."}
+{"content": "La fonction type() permet d'inspecter le type d'un objet."}
+{"content": "CSRF est une attaque qui tente de faire exécuter une action par un utilisateur authentifié sans son intention."}
+{"content": "Comment choisir une licence pour mon projet ?"}
+{"content": "Pourquoi valider les entrées ?"}
+{"content": "Donne-moi un exemple simple en CSS : Comment changer la couleur du texte ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce que le débit ?"}
+{"content": "Donne un exemple de un module."}
+{"content": "Un environnement de développement est un contexte configuré pour écrire, exécuter et tester le code."}
+{"content": "Qu'est-ce que static ?"}
+{"content": "Donne-moi un exemple simple en Python : Comment créer une liste en Python ?"}
+{"content": "Donne-moi un exemple simple en PHP : Comment parcourir un tableau PHP ?"}
+{"content": "Compilateur : Un compilateur transforme un code source en une autre représentation, souvent avant l'exécution."}
+{"content": "Comment supprimer une clé API exposée ?"}
+{"content": "Je débute en PHP, pourquoi utiliser des requêtes préparées ?"}
+{"content": "Une variable semble avoir la mauvaise valeur."}
+{"content": "Donne un exemple de une revue de code."}
+{"content": "Une fonction est un bloc de code réutilisable qui peut recevoir des paramètres et renvoyer un résultat."}
+{"content": "Explique-moi compilateur simplement."}
+{"content": "Donne un exemple de une boucle."}
+{"content": "Ajoute une gestion d'erreurs appropriée."}
+{"content": "La latence est le délai entre une action et la réponse ou l'effet correspondant."}
+{"content": "Je code depuis quelques jours et je suis perdu."}
+{"content": "Décris une exception."}
+{"content": "On utilise un élément a avec un attribut href."}
+{"content": "Pourquoi mon index dépasse-t-il les limites ?"}
+{"content": "Comment traiter une valeur nulle ou absente ?"}
+{"content": "Explique-moi DOM simplement."}
+{"content": "Je débute en SQL, comment filtrer une requête SQL ?"}
+{"content": "Peux-tu expliquer comment sélectionner un élément du DOM ?"}
+{"content": "Comment créer un dictionnaire en Python ?"}
+{"content": "À quoi sert l'attribut alt ?"}
+{"content": "Fais une liste des étapes pour construire ce projet."}
+{"content": "Je rencontre ce problème en programmation : Comment gérer un fichier qui n'existe pas ?"}
+{"content": "Aide-moi à comprendre une classe."}
+{"content": "Je débute en JavaScript, comment afficher un message dans la console ?"}
+{"content": "Un log est un enregistrement d'événements ou d'informations sur le fonctionnement d'un système."}
+{"content": "Résume un webhook."}
+{"content": "Donne-moi un exemple simple en PHP : Comment déclarer une variable en PHP ?"}
+{"content": "Qu'est-ce que le système d ownership en Rust ?"}
+{"content": "Je débute en Rust, qu'est-ce qu'un enum en Rust ?"}
+{"content": "Je rencontre ce problème en programmation : Comment repérer une variable inutilisée ?"}
+{"content": "Montre-moi une exception."}
+{"content": "Debug : Le débogage consiste à rechercher, comprendre et corriger les défauts d'un programme."}
+{"content": "Je rencontre ce problème en programmation : J'ai oublié de gérer un cas limite dans mon programme."}
+{"content": "Qu'est-ce que héritage ?"}
+{"content": "On peut utiliser Vec."}
+{"content": "Montre-moi un formulaire HTML."}
+{"content": "Je débute en Python, comment vérifier le type en Python ?"}
+{"content": "Un borrow permet d'accéder à une valeur sans en prendre ownership."}
+{"content": "Qu'est-ce que CI/CD ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce que la surveillance applicative ?"}
+{"content": "Explique-moi HTTP simplement."}
+{"content": "On utilise INSERT INTO."}
+{"content": "On peut utiliser open avec un mode de lecture, idéalement dans un bloc with."}
+{"content": "Explique un paquet."}
+{"content": "Je rencontre ce problème en programmation : Comment éviter de modifier une liste pendant son parcours ?"}
+{"content": "Une bibliothèque est du code réutilisable que l'application peut appeler."}
+{"content": "Peux-tu expliquer comment créer un vecteur en Rust ?"}
+{"content": "Explique-moi bibliothèque simplement."}
+{"content": "Explique-moi authentification simplement."}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un cookie ?"}
+{"content": "Explique-moi debug simplement."}
+{"content": "Je débute en Java, qu'est-ce que static ?"}
+{"content": "Qu'est-ce qu'un environnement de production ?"}
+{"content": "Explique-moi exception simplement."}
+{"content": "Résume un tableau."}
+{"content": "Comment réfléchir avant de coder ?"}
+{"content": "Une session permet de conserver un contexte utilisateur entre plusieurs requêtes."}
+{"content": "Qu'est-ce qu'une architecture monolithique ?"}
+{"content": "Résume une variable d'environnement."}
+{"content": "Peux-tu approfondir ? Qu'est-ce que la sauvegarde ?"}
+{"content": "Explique-moi commit simplement."}
+{"content": "Le DNS permet de trouver des informations associées à des noms de domaine."}
+{"content": "Mon programme plante lorsque l'utilisateur saisit du texte inattendu."}
+{"content": "Explique une transaction SQL."}
+{"content": "Dns : Le DNS permet de trouver des informations associées à des noms de domaine."}
+{"content": "Peux-tu expliquer comment déclarer une variable en C++ ?"}
+{"content": "Comment créer un vecteur en Rust ?"}
+{"content": "On utilise margin."}
+{"content": "On utilise form avec des éléments de saisie et des boutons."}
+{"content": "Donne-moi un exercice avec une correction."}
+{"content": "Décris un module."}
+{"content": "Je débute en Rust, qu'est-ce qu'un borrow en Rust ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'une régression ?"}
+{"content": "Peux-tu expliquer comment déclarer une fonction en PHP ?"}
+{"content": "À quoi sert git fetch ?"}
+{"content": "Qu'est-ce que constante ?"}
+{"content": "En tant qu'assistant de programmation, explique comment utiliser les branches Git pour cette tâche."}
+{"content": "Peux-tu expliquer comment intégrer un fichier CSS ?"}
+{"content": "Décris une promesse JavaScript."}
+{"content": "Donne un exemple de une dépendance."}
+{"content": "Je débute en SQL, qu'est-ce qu'une clé primaire ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un environnement de production ?"}
+{"content": "Résume un algorithme de tri."}
+{"content": "Que fait mkdir ?"}
+{"content": "Comment intégrer JavaScript ?"}
+{"content": "const exprime qu'une valeur ou un accès ne doit pas permettre certaines modifications."}
+{"content": "Aide-moi à comprendre une transaction SQL."}
+{"content": "Explique-moi dictionnaire simplement."}
+{"content": "Commit : Un commit enregistre un ensemble de modifications dans l'historique Git."}
+{"content": "Qu'est-ce que refactoring ?"}
+{"content": "Peux-tu approfondir ? Pourquoi ne pas stocker les mots de passe en clair ?"}
+{"content": "Explique-moi frontend simplement."}
+{"content": "ArrayList est une collection dynamique de la bibliothèque Java."}
+{"content": "Qu'est-ce qu'une file de messages ?"}
+{"content": "Décris une classe."}
+{"content": "Je débute en CSS, qu'est-ce qu'une media query ?"}
+{"content": "Donne un exemple de un objet."}
+{"content": "Comment convertir un texte en nombre ?"}
+{"content": "Un linter analyse le code pour détecter des problèmes ou appliquer des règles de style."}
+{"content": "Explique un test d'intégration."}
+{"content": "Comment sélectionner une classe CSS ?"}
+{"content": "Donne-moi un exemple simple en Java : Comment gérer les exceptions Java ?"}
+{"content": "Donne-moi un exemple simple en Python : Comment parcourir une liste en Python ?"}
+{"content": "Je rencontre ce problème en programmation : Comment diagnostiquer une application qui consomme trop de mémoire ?"}
+{"content": "La commande git branch -m peut renommer la branche courante."}
+{"content": "Qu'est-ce que HTTPS ?"}
+{"content": "Le refactoring améliore la structure du code sans changer son comportement attendu."}
+{"content": "Explique-moi merge simplement."}
+{"content": "Qu'est-ce qu'un log ?"}
+{"content": "grep recherche des motifs dans des textes ou fichiers."}
+{"content": "CORS est un mécanisme de sécurité des navigateurs qui contrôle les requêtes cross-origin."}
+{"content": "Vérifie les risques de sécurité de ce code."}
+{"content": "Une migration décrit une évolution contrôlée du schéma ou des données d'une base."}
+{"content": "Aide-moi à comprendre une boucle."}
+{"content": "L'autorisation détermine quelles actions une identité peut effectuer."}
+{"content": "Peux-tu expliquer comment ajouter de l'espace extérieur ?"}
+{"content": "mkdir crée un répertoire."}
+{"content": "Donne un exemple de une fonction."}
+{"content": "Qu'est-ce qu'une interface Java ?"}
+{"content": "Qu'est-ce qu'une trace distribuée ?"}
+{"content": "On peut utiliser document.querySelector() ou document.getElementById()."}
+{"content": "Donne-moi un exemple simple en SQL : Qu'est-ce qu'une clé primaire ?"}
+{"content": "Peux-tu expliquer avec un vocabulaire technique ?"}
+{"content": "On peut utiliser try, catch et throw."}
+{"content": "Comment déclarer une classe en Java ?"}
+{"content": "Explique une branche Git."}
+{"content": "Décris une coroutine."}
+{"content": "Je rencontre ce problème en programmation : Comment éviter les effets de bord ?"}
+{"content": "Qu'est-ce que framework ?"}
+{"content": "Explique-moi thread simplement."}
+{"content": "Je débute en C++, à quoi sert vector ?"}
+{"content": "Qu'est-ce que HTTP ?"}
+{"content": "La complexité décrit l'évolution des ressources nécessaires en fonction de la taille des données."}
+{"content": "Explique-moi boucle simplement."}
+{"content": "Aide-moi à comprendre un serveur web."}
+{"content": "On utilise une directive #include."}
+{"content": "Héritage : L'héritage permet à une classe de reprendre ou d'étendre les caractéristiques d'une autre classe."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment éviter de modifier une liste pendant son parcours ?"}
+{"content": "Json : JSON est un format textuel léger pour représenter et échanger des données."}
+{"content": "Je débute en C++, qu'est-ce qu'un pointeur ?"}
+{"content": "Peux-tu expliquer comment gérer les exceptions Java ?"}
+{"content": "Je débute en Python, comment créer un dictionnaire en Python ?"}
+{"content": "Une dépendance est un composant externe dont un projet a besoin."}
+{"content": "Explique un serveur web."}
+{"content": "XSS est une vulnérabilité où du contenu malveillant peut être exécuté dans le contexte d'une page web."}
+{"content": "En tant qu'assistant de programmation, explique comment l'API et le frontend communiquent."}
+{"content": "Donne un exemple de un serveur web."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Une variable semble avoir la mauvaise valeur."}
+{"content": "Donne-moi un exemple simple en SQL : Comment trier les résultats SQL ?"}
+{"content": "Résume une recherche binaire."}
+{"content": "Je débute en SQL, à quoi sert JOIN ?"}
+{"content": "Qu'est-ce que CORS ?"}
+{"content": "Explique une revue de code."}
+{"content": "Donne un exemple de une media query CSS."}
+{"content": "Je débute en HTML, comment intégrer un fichier CSS ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'une réplique de base de données ?"}
+{"content": "Je débute en JavaScript, comment écrire une fonction en JavaScript ?"}
+{"content": "Je débute en JavaScript, comment déclarer une variable en JavaScript ?"}
+{"content": "Décris une requête SQL."}
+{"content": "La programmation asynchrone permet de gérer des opérations sans bloquer inutilement l'exécution."}
+{"content": "Je veux comprendre, pas seulement copier le code."}
+{"content": "Machine learning : Le machine learning permet à des modèles d'apprendre des motifs à partir de données."}
+{"content": "Montre-moi un environnement virtuel."}
+{"content": "On peut utiliser System.out.println()."}
+{"content": "Explique-moi DNS simplement."}
+{"content": "Je débute en Java, comment déclarer une classe en Java ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Mon code renvoie None alors que j'attends une valeur."}
+{"content": "Écris un exemple minimal fonctionnel."}
+{"content": "Comment importer un module en Python ?"}
+{"content": "Objet : Un objet est une instance d'une classe qui peut contenir des données et des méthodes."}
+{"content": "Je veux rendre mon projet plus propre."}
+{"content": "Comment éviter de répéter le même code ?"}
+{"content": "Une variable permet de stocker une valeur que le programme peut utiliser."}
+{"content": "Décris un tableau."}
+{"content": "Décris un fichier JSON."}
+{"content": "Comment ajouter une liste ?"}
+{"content": "Propose une structure de fichiers pour ce projet."}
+{"content": "Donne un exemple de une requête SQL."}
+{"content": "Aide-moi à comprendre un framework."}
+{"content": "Résume une media query CSS."}
+{"content": "Donne-moi un exemple simple en Rust : Comment créer un vecteur en Rust ?"}
+{"content": "Je débute en Python, comment créer une liste en Python ?"}
+{"content": "Comment choisir un algorithme ?"}
+{"content": "Peux-tu expliquer comment centrer avec Flexbox ?"}
+{"content": "Comment choisir des outils de développement ?"}
+{"content": "Je débute en PHP, comment afficher du texte en PHP ?"}
+{"content": "Explique-moi constante simplement."}
+{"content": "Qu'est-ce qu'une régression ?"}
+{"content": "Je débute en HTML, à quoi sert l'attribut alt ?"}
+{"content": "Qu'est-ce qu'un index SQL ?"}
+{"content": "Je débute en Rust, qu'est-ce que Result en Rust ?"}
+{"content": "Aide-moi à comprendre une variable d'environnement."}
+{"content": "Aide-moi à comprendre une branche Git."}
+{"content": "Montre-moi un test unitaire."}
+{"content": "Décris un serveur web."}
+{"content": "Comment installer un paquet Python ?"}
+{"content": "Algorithme : Un algorithme est une suite d'étapes précises pour résoudre un problème."}
+{"content": "Résume un test unitaire."}
+{"content": "Qu'est-ce qu'un constructeur Java ?"}
+{"content": "Décris une fonction."}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un log ?"}
+{"content": "À quoi sert git status ?"}
+{"content": "git commit enregistre les changements préparés dans l'historique."}
+{"content": "Explique-moi JSON simplement."}
+{"content": "Aide-moi à comprendre un webhook."}
+{"content": "Peux-tu expliquer comment créer un titre ?"}
+{"content": "Peux-tu expliquer comment afficher une image ?"}
+{"content": "Comment gérer une exception en Python ?"}
+{"content": "Qu'est-ce que Git ?"}
+{"content": "Explique-moi chiffrement simplement."}
+{"content": "Je veux comprendre les licences logicielles."}
+{"content": "Explique une fonction."}
+{"content": "À quoi servent async et await ?"}
+{"content": "Montre-moi une fonction."}
+{"content": "Explique comment lancer ce projet localement."}
+{"content": "Comment initialiser un dépôt Git ?"}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un JWT ?"}
+{"content": "Peux-tu expliquer comment afficher du texte en PHP ?"}
+{"content": "Décris un conteneur Docker."}
+{"content": "Aide-moi à comprendre un conteneur Docker."}
+{"content": "Comment gérer les exceptions Java ?"}
+{"content": "Aide-moi à comprendre une dépendance."}
+{"content": "On utilise le mot-clé function."}
+{"content": "Comment créer un tableau ?"}
+{"content": "Une architecture microservices répartit une application en services autonomes communiquant entre eux."}
+{"content": "Je ne comprends pas : À quoi sert git stash ?"}
+{"content": "Comment fournir suffisamment de contexte pour une question technique ?"}
+{"content": "Qu'est-ce qu'une clé primaire ?"}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Mon programme plante lorsque l'utilisateur saisit du texte inattendu."}
+{"content": "Résume une documentation."}
+{"content": "JOIN combine des données provenant de plusieurs tables selon une relation."}
+{"content": "Dom : Le DOM représente la structure d'un document web sous forme d'objets manipulables."}
+{"content": "Peux-tu expliquer comment parcourir un tableau PHP ?"}
+{"content": "On peut utiliser git branch ou git status."}
+{"content": "Je rencontre ce problème en programmation : Comment isoler la partie du code qui provoque un bug ?"}
+{"content": "Aide-moi à comprendre une migration."}
+{"content": "Donne-moi un exemple simple en C++ : À quoi sert vector ?"}
+{"content": "Explique-moi conteneur simplement."}
+{"content": "Je rencontre ce problème en programmation : Comment éviter de répéter le même code ?"}
+{"content": "On peut utiliser std::cout avec l'opérateur <<."}
+{"content": "Résume un client HTTP."}
+{"content": "PHP peut traiter les données de requêtes dans un environnement serveur configuré."}
+{"content": "Propose un plan de débogage."}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un cache ?"}
+{"content": "Donne-moi un exemple simple en HTML : Comment ajouter une liste ?"}
+{"content": "Aide-moi à comprendre un test d'intégration."}
+{"content": "Décris un test unitaire."}
+{"content": "CSS décrit l'apparence et la mise en page d'un document HTML."}
+{"content": "Explique-moi complexité simplement."}
+{"content": "Comment parcourir un tableau PHP ?"}
+{"content": "Je débute en SQL, à quoi sert GROUP BY ?"}
+{"content": "Optimise cette boucle si cela est pertinent."}
+{"content": "En tant qu'assistant de programmation, propose des noms de variables plus clairs."}
+{"content": "Je débute en HTML, comment ajouter une liste ?"}
+{"content": "Convertis cette logique en pseudo-code."}
+{"content": "Peux-tu approfondir ? Pourquoi verrouiller les versions de dépendances ?"}
+{"content": "Aide-moi à comprendre un commit Git."}
+{"content": "Aide-moi à comprendre une variable."}
+{"content": "Peux-tu expliquer comment afficher du texte en Python ?"}
+{"content": "Aide-moi à comprendre une interface utilisateur."}
+{"content": "Responsive design : Le responsive design adapte une interface à différentes tailles d'écran."}
+{"content": "Peux-tu expliquer comment définir une fonction en Rust ?"}
+{"content": "À quoi sert vector ?"}
+{"content": "Une requête demande une opération ou des données à un système."}
+{"content": "Explique-moi async simplement."}
+{"content": "On préfixe le nom de la classe par un point dans le sélecteur."}
+{"content": "Donne un exemple de un framework."}
+{"content": "En tant qu'assistant de programmation, explique comment installer les dépendances."}
+{"content": "Result représente généralement une réussite ou une erreur."}
+{"content": "Résume une requête SQL."}
+{"content": "Le responsive design adapte une interface à différentes tailles d'écran."}
+{"content": "Explique comment utiliser les branches Git pour cette tâche."}
+{"content": "On utilise généralement let ou const selon que la variable doit être réassignée."}
+{"content": "Décris une recherche binaire."}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'une architecture microservices ?"}
+{"content": "Qu'est-ce que base de données ?"}
+{"content": "Comment déclarer une fonction en PHP ?"}
+{"content": "Montre-moi un paquet."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment vérifier les versions des bibliothèques installées ?"}
+{"content": "Écris un README pour ce projet."}
+{"content": "Explique-moi fuite mémoire simplement."}
+{"content": "En tant qu'assistant de programmation, propose un plan de débogage."}
+{"content": "L'authentification permet de vérifier l'identité d'un utilisateur ou d'un système."}
+{"content": "Aide-moi à comprendre un paquet."}
+{"content": "Peux-tu m'aider à résoudre ce problème ? Comment traiter une valeur nulle ou absente ?"}
+{"content": "Une clé étrangère relie une table à une autre table."}
+{"content": "Peux-tu expliquer comment créer un formulaire ?"}
+{"content": "Aide-moi à comprendre une coroutine."}
+{"content": "Comment mesurer le temps d'exécution d'une fonction ?"}
+{"content": "docker run crée et démarre un conteneur à partir d'une image."}
+{"content": "On utilise les éléments h1 à h6 selon la hiérarchie du contenu."}
+{"content": "Une boucle permet de répéter des instructions selon une condition ou sur une séquence."}
+{"content": "Comment gérer une exception en PHP ?"}
+{"content": "Montre-moi un tableau."}
+{"content": "Peux-tu approfondir ? Qu'est-ce qu'un linter ?"}
+{"content": "Je débute en C++, comment afficher du texte en C++ ?"}
+{"content": "npx permet d'exécuter des outils de paquets npm dans certains contextes."}
+{"content": "Aide-moi à comprendre un module."}
+{"content": "Comment trier les résultats SQL ?"}
+{"content": "Résume une transaction SQL."}
+{"content": "Explique-moi récursivité simplement."}
+{"content": "Montre-moi un webhook."}
+{"content": "Comment apprendre en lisant le code d'autres personnes ?"}
+{"content": "Un constructeur initialise un objet lors de sa création."}
+{"content": "Donne-moi un exemple simple en C++ : Comment déclarer une variable en C++ ?"}
+{"content": "Authentification : L'authentification permet de vérifier l'identité d'un utilisateur ou d'un système."}
+{"content": "Une API définit des règles permettant à des logiciels de communiquer."}
+{"content": "Un framework fournit une structure et des outils pour développer une application."}
+{"content": "Que fait docker run ?"}
+{"content": "Montre-moi une API REST."}
+{"content": "Explique-moi dataset simplement."}
+{"content": "Décris un paquet."}
+{"content": "Comment définir une fonction en Python ?"}
+{"content": "Je débute en JavaScript, à quoi servent async et await ?"}
+{"content": "Donne-moi un exemple simple en C++ : Comment définir une fonction en C++ ?"}
+{"content": "Qu'est-ce qu'un package Java ?"}
+{"content": "Je débute en PHP, qu'est-ce que Composer ?"}
+{"content": "Polymorphisme : Le polymorphisme permet d'utiliser des objets différents via une interface ou un comportement commun."}
+{"content": "Donne-moi un exemple simple en Python : Comment gérer une exception en Python ?"}
