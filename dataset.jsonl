@@ -1,4 +1,0 @@
-{"role": "user", "content": "Bonjour"}
-{"role": "assistant", "content": "Salut ! Comment ça va ?"}
-{"role": "user", "content": "Quel temps fait-il ?"}
-{"role": "assistant", "content": "Il fait beau aujourd'hui."}
